@@ -25,7 +25,7 @@
     "full": "Toutes les sources et licences"
   },
   "locationCard": {
-    "openScreenshot": "Voir la capture du jeu à la source",
+    "openScreenshot": "Voir la capture du jeu sur le site source",
     "screenshotPermission": "Droits d’utilisation",
     "miniMap": "{name} sur la carte",
     "gallery": "Galerie d’images",
@@ -43,7 +43,7 @@
     "search": "Rechercher des lieux ou des catégories",
     "showAll": "Tout afficher",
     "hideAll": "Tout masquer",
-    "only": "Seul",
+    "only": "Uniquement",
     "other": "Autre",
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
@@ -56,17 +56,17 @@
       "robberies": "Hold-ups",
       "activities": "Activités",
       "stunts": "Cascades",
-      "collectibles": "Collection",
+      "collectibles": "Objets à collectionner",
       "cards": "Cartes à collectionner",
       "vehicles": "Voitures et transports",
       "weapons": "Armes",
       "style": "Style",
-      "food": "Nourriture & boissons",
+      "food": "Restauration et boissons",
       "places": "Lieux"
     }
   },
   "errors": {
-    "locations": "Impossible de charger les lieux de la carte.",
+    "locations": "Impossible de charger les repères de la carte.",
     "webgl": "Impossible de démarrer la carte. Vérifiez que votre navigateur prend en charge WebGL 2."
   }
 }

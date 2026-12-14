@@ -364,9 +364,7 @@
     "safehouse-003": {
       "description": "杰森和露西亚在格尔霍恩港、凯利郡的旅馆房间：他们在第二章的安全屋，直到《退房》将他们永久迁至罪恶都市为止。"
     },
-    "food-and-drink-001": {
-      "description": "一家华夫饼餐厅，杰森和露西亚在 Rockstar 扩展外观游戏演示中抢劫该店，其中抢劫场景以闪回形式呈现。"
-    },
+    "food-and-drink-001": {},
     "landmark-002": {
       "description": "Brian Heder 及其妻子 Lori 位于 Leonida Keys 的船厂。Rockstar 将 Brian 描述为一名经典的毒品贩子，他仍通过此处运输货物。"
     },
@@ -406,9 +404,7 @@
     "food-and-drink-002": {
       "description": "Leonida Keys Key Lento 的一家酒吧，可见于 Rockstar Leonida Keys 的截图。"
     },
-    "nightclub-002": {
-      "description": "Port Gellhorn 的一家歌剧院厅（cabaret），可见于 Rockstar Port Gellhorn 的截图。"
-    },
+    "nightclub-002": {},
     "landmark-013": {
       "description": "位于 Leonard County Waning Sands 的一座购物中心。"
     },
@@ -448,9 +444,7 @@
     "ammu-nation-001": {
       "description": "位于汉莱特的菲尔阿米纳顿枪械商店。"
     },
-    "garage-001": {
-      "description": "沃森湾的一处私人车库，配有武器库和一个安全存放赃物以便转卖的地方。属于终极版内容包。"
-    },
+    "garage-001": {},
     "gang-compound-001": {
       "description": "南边《罪恶都市》最臭名昭著帮派之一的据点。突袭它并撤离以获取特殊物品和违禁品。属于终极版内容包。"
     },
@@ -469,9 +463,7 @@
     "marina-001": {
       "description": "位于莱昂尼达群岛凯勒伦托的一处码头俱乐部。"
     },
-    "golf-001": {
-      "description": "位于利夫林克思，维克戴尔县的高尔夫俱乐部。"
-    },
+    "golf-001": {},
     "landmark-025": {
       "description": "在安布罗西亚的联合水晶糖厂。据 Rockstar 所言，它提供就业机会，而当地摩托车帮派则几乎包揽了其他一切。"
     },
@@ -679,9 +671,7 @@
     "vehicle-mod-shop-005": {
       "description": "一家提供各类定制部件和高端化妆品的改装店；专长：豪华型"
     },
-    "food-and-drink-011": {
-      "description": "南边（Southside）的一家快餐餐厅，位于罪恶都市。"
-    },
+    "food-and-drink-011": {},
     "public-transport-011": {
       "description": "安布罗西亚镇（Ambrosia）的一处机场。其位置是根据拖车和截图估算的。"
     },
@@ -706,12 +696,8 @@
     "public-transport-017": {
       "description": "伦纳德县的一个机场。其位置是根据拖车和截图估算的。"
     },
-    "public-transport-018": {
-      "description": "桑德恩，暮光沙丘地区的一个机场。"
-    },
-    "public-transport-019": {
-      "description": "马里亚纳县的一个机场。"
-    },
+    "public-transport-018": {},
+    "public-transport-019": {},
     "convenience-store-008": {
       "description": "汉莱特镇的一家便利店。"
     },
@@ -811,9 +797,7 @@
     "tattoo-002": {
       "description": "Key Lento 一家纹身店；风格：美式传统。"
     },
-    "food-and-drink-013": {
-      "description": "Key Lento 的一家快餐店。"
-    },
+    "food-and-drink-013": {},
     "food-and-drink-014": {
       "description": "Vice City Southside 的一家餐厅。"
     },
@@ -907,12 +891,8 @@
     "bank-006": {
       "description": "小型银行，现场有标记钞票。现在有了染料包干扰器，这是一个可行的抢劫目标。；抢劫：出纳员；安保等级：中等；可取价值：$5,000 - $20,000"
     },
-    "bank-007": {
-      "description": "小型银行，现场有标记钞票。现在有了染料包干扰器，这是一个可行的抢劫目标。；抢劫：出纳员；安保等级：中等；可取价值：$5,000 - $20,000"
-    },
-    "bank-008": {
-      "description": "大型银行，现场有标记钞票。现在有了染料包干扰器，这是一个可行的抢劫目标。；抢劫：出纳员；安保等级：高；可取价值：$10,000 - $30,000"
-    },
+    "bank-007": {},
+    "bank-008": {},
     "bank-009": {
       "description": "小型银行，现场有标记钞票。现在有了染料包干扰器，这是一个可行的抢劫目标。；抢劫：出纳员；安保等级：中等；可取价值：$5,000 - $20,000"
     },
@@ -937,21 +917,15 @@
     "bank-016": {
       "description": "小型银行，现场有标记钞票。现在有了染料包干扰器，这是一个可行的抢劫目标。；抢劫：出纳员；安保等级：低；可取价值：$5,000 - $15,000"
     },
-    "bank-017": {
-      "description": "大型银行，现场有标记钞票。现在有了染料包干扰器，这是一个可行的抢劫目标。；抢劫：出纳员；安保等级：高；可取价值：$15,000 - $45,000"
-    },
-    "bank-018": {
-      "description": "小型银行，现场有标记钞票。现在有了染料包干扰器，这是一个可行的抢劫目标。；抢劫：出纳员；安保等级：中等；可取价值：$5,000 - $15,000"
-    },
+    "bank-017": {},
+    "bank-018": {},
     "bank-019": {
       "description": "设有标记钞票的大型银行。现在有了染料包干扰器，这是一个可行的抢劫目标；抢劫：金库；安保等级：高；可取价值：$100,000 - $150,000"
     },
     "bank-020": {
       "description": "设有标记钞票的小型银行。现在有了染料包干扰器，这是一个可行的抢劫目标；抢劫：金库；安保等级：高；可取价值：$65,000 - $110,000"
     },
-    "bank-021": {
-      "description": "设有标记钞票的大型银行。现在有了染料包干扰器，这是一个可行的抢劫目标；抢劫：金库；安保等级：高；可取价值：$135,000 - $205,000"
-    },
+    "bank-021": {},
     "bank-022": {
       "description": "设有标记钞票的大型银行。现在有了染料包干扰器，这是一个可行的抢劫目标；抢劫：金库；安保等级：高；可取价值：$100,000 - $150,000"
     },
@@ -1240,18 +1214,12 @@
     "fence-005": {
       "description": "布莱恩会支付任何被他藏匿处接收到的毒品、珠宝或标记钞票的费用。；已解锁：第一章；毒品数量：极低；珠宝数量：极低；标记钞票数量：极低"
     },
-    "fence-006": {
-      "description": "第一章的中间人。"
-    },
+    "fence-006": {},
     "fence-007": {
       "description": "摩西会在他的汽车修理店低价收购未追踪车辆，并提供维修和喷漆服务。他还会以收费方式将它们注册为个人车辆。；已解锁：第二章"
     },
-    "fence-008": {
-      "description": "丹克会支付他能支付的任何被他拖车接收到的赃物费用。；已解锁：第二章；毒品数量：低；珠宝数量：低；标记钞票数量：极低"
-    },
-    "fence-009": {
-      "description": "从第三章开始。"
-    },
+    "fence-008": {},
+    "fence-009": {},
     "footwear-001": {
       "description": "一家低端鞋店，销售凉鞋、运动鞋及配件。"
     },
@@ -1318,18 +1286,10 @@
     "garage-009": {
       "description": "价格：$16,800；停车位：1 个"
     },
-    "garage-010": {
-      "description": "停车位：1 个"
-    },
-    "garage-011": {
-      "description": "停车位：2 个"
-    },
-    "garage-012": {
-      "description": "停车位：2 个"
-    },
-    "garage-013": {
-      "description": "停车位：3 个"
-    },
+    "garage-010": {},
+    "garage-011": {},
+    "garage-012": {},
+    "garage-013": {},
     "haircut-004": {
       "description": "以轻松的海滩氛围著称的休闲沙龙；风格：男女通用"
     },
@@ -1375,102 +1335,68 @@
     "haircut-018": {
       "description": "深受摩托车手和叛逆者喜爱的经典理发店；风格：男女通用"
     },
-    "gang-operation-001": {
-      "description": "金雀鸟贩毒团伙利用韦特曼湾这座偏远渔屋的隐蔽性运输可卡因。；帮派：金雀鸟；安保等级：高；物品价值：$4,000 - $16,000"
-    },
+    "gang-operation-001": {},
     "gang-operation-002": {
       "description": "金雀鸟贩毒团伙在日出房车公园处理可卡因 shipments 并繁育珍稀动物。；帮派：金雀鸟；安保等级：高；物品价值：$23,800 - $42,200"
     },
-    "gang-operation-003": {
-      "description": "金雀鸟贩毒团伙利用这家破旧的汽车旅馆进行非法的珍稀动物生意。；帮派：金雀鸟；安保等级：高；物品价值：$2,800 - $6,200"
-    },
-    "gang-operation-004": {
-      "description": "科尔与合伙人公司在废弃的金人保龄球馆藏匿了他们的药物交易业务。；帮派：科尔与合伙人公司；安保等级：高；物品价值：$15,100 - $25,600"
-    },
+    "gang-operation-003": {},
+    "gang-operation-004": {},
     "gang-operation-005": {
       "description": "科尔与合伙人公司将用于运输药物的面包车存放在朱恩仓库内。；帮派：科尔与合伙人公司；安保等级：高；物品价值：$5,800 - $10,200"
     },
     "gang-operation-006": {
       "description": "科尔与合伙人公司以废弃的拉卡斯卡汽车旅馆作为大型药物交易和毒品种植业务的基地。；帮派：科尔与合伙人公司；安保等级：高；物品价值：$21,600 - $47,200"
     },
-    "gang-operation-007": {
-      "description": "科尔与合伙人公司将处方药通过布鲁克斯船厂码头进行运输。；帮派：科尔与合伙人公司；安保等级：高；物品价值：$30,100 - $42,600"
-    },
+    "gang-operation-007": {},
     "gang-operation-008": {
       "description": "维基提到，科尔与合伙人公司在此处贩卖毒品。；帮派：科尔与合伙人公司"
     },
-    "gang-operation-009": {
-      "description": "帮派：M7"
-    },
+    "gang-operation-009": {},
     "gang-operation-010": {
       "description": "泰隆恩提到 M7 在该据点拥有药物交易业务。；帮派：M7"
     },
-    "gang-operation-011": {
-      "description": "帮派：拉波利利亚·内格拉"
-    },
-    "gang-operation-012": {
-      "description": "在最终章解锁。"
-    },
+    "gang-operation-011": {},
+    "gang-operation-012": {},
     "gang-operation-013": {
       "description": "在最终章解锁。"
     },
-    "gang-operation-014": {
-      "description": "终局章节组织将铁恩建筑供应公司用作俱乐部和其可卡因分销网络的枢纽。；已解锁：最终章；安保等级：高；物品价值：$9,400 - $24,600"
-    },
+    "gang-operation-014": {},
     "gang-operation-015": {
       "description": "San4San 利用该工作室录制曲目并顺便运输可卡因。；帮派：San4San；安保等级：高；物品价值：$8,000 - $18,900"
     },
-    "gang-operation-016": {
-      "description": "你在此处目睹了犯罪活动。；帮派：San4San"
-    },
+    "gang-operation-016": {},
     "gang-operation-017": {
       "description": "一名男子溜进了这家商店的后屋。帮派：San4San"
     },
-    "gang-operation-018": {
-      "description": "帮派：San4San"
-    },
+    "gang-operation-018": {},
     "gang-operation-019": {
       "description": "当地居民称，尸体经常出现在这栋公寓楼附近，传闻 San4San 与此有关。帮派：San4San"
     },
-    "gang-operation-020": {
-      "description": "Boobie 提到 PTT Youngin$ 在此社区中心藏匿赃物。帮派：PTT Youngin$"
-    },
-    "gang-operation-021": {
-      "description": "帮派：PTT Youngin$"
-    },
+    "gang-operation-020": {},
+    "gang-operation-021": {},
     "gang-operation-022": {
       "description": "帮派：The Guardia Brothers"
     },
-    "gang-operation-023": {
-      "description": "帮派：The Guardia Brothers"
-    },
+    "gang-operation-023": {},
     "gang-operation-024": {
       "description": "Karim 提到 The Guardia Brothers 在此货运设施贩毒。帮派：The Guardia Brothers"
     },
-    "gang-operation-025": {
-      "description": "这家酒类商店的后屋隐藏着一个非法的异宠经营业务。帮派：独立；安保等级：中等；可获取价值：$5,000 - $7,000"
-    },
+    "gang-operation-025": {},
     "gang-operation-026": {
       "description": "Slator Towing Inc 停车场有一家非法的汽车改装店在运营。帮派：独立；安保等级：高；可获取价值：$5,500 - $7,500"
     },
     "gang-operation-027": {
       "description": "一个犯罪团伙利用 Chatfield Storage & Logistics 码头转运高端赃车。帮派：独立；安保等级：高；可获取价值：$5,500 - $6,500"
     },
-    "gang-operation-028": {
-      "description": "前军事组织正在使用 Leonida Carrier 仓库出口非法枪支。帮派：独立；安保等级：高；可获取价值：$12,000 - $13,600"
-    },
-    "gang-operation-029": {
-      "description": "这家酒类商店是非法雪茄进口业务的掩护场所。帮派：独立；安保等级：低；可获取价值：$9,500 - $10,500"
-    },
+    "gang-operation-028": {},
+    "gang-operation-029": {},
     "gang-operation-030": {
       "description": "罪犯在这家便利店的后屋经营冰毒业务。帮派：独立；安保等级：低；可获取价值：$8,100 - $14,400"
     },
     "gang-operation-031": {
       "description": "一些罪犯利用这家沙龙作为其大麻业务的掩护场所。帮派：独立；安保等级：低；可获取价值：$7,000 - $13,500"
     },
-    "gang-operation-032": {
-      "description": "独立的犯罪组织活动。"
-    },
+    "gang-operation-032": {},
     "liquor-store-001": {
       "description": "售卖啤酒、零食和烟草的酒类商店。安保：低；可获取价值：$100 - $1,000"
     },
@@ -1621,111 +1547,43 @@
     "payday-loan-007": {
       "description": "现场有标记钞票的贷款店。现在你有了染料包干扰器，这是一个可行的抢劫目标；安保：中等；可取价值：$2,000 - $10,000"
     },
-    "smash-n-grab-001": {
-      "description": "小型低端珠宝店，商品种类齐全；安保：低；可取价值：$1,000 - $10,000"
-    },
-    "smash-n-grab-002": {
-      "description": "收购收藏品（如卡片、双宝和陨石）的当铺；安保：中等；可取价值：$4,500 - $12,000"
-    },
-    "smash-n-grab-003": {
-      "description": "小型高端珠宝店，面向富裕客户销售奢侈品；安保：中等；可取价值：$9,000 - $20,000"
-    },
-    "smash-n-grab-004": {
-      "description": "收购收藏品（如卡片、双宝和陨石）的当铺；安保：低；可取价值：$4,500 - $12,000"
-    },
-    "smash-n-grab-005": {
-      "description": "收购收藏品（如卡片、双宝和陨石）的当铺；安保：低；可取价值：$4,500 - $12,000"
-    },
-    "smash-n-grab-006": {
-      "description": "收购收藏品（如卡片、双宝和陨石）的当铺；安保：低；可取价值：$4,500 - $12,000"
-    },
-    "smash-n-grab-007": {
-      "description": "小型高端珠宝店，面向富裕客户销售奢侈品；安保：中等；可取价值：$14,000 - $25,000"
-    },
-    "smash-n-grab-008": {
-      "description": "小型高端珠宝店，面向富裕客户销售奢侈品；安保：中等；可取价值：$9,000 - $20,000"
-    },
-    "smash-n-grab-009": {
-      "description": "收购收藏品（如卡片、双宝和陨石）的当铺；安保：低；可取价值：$1,000 - $10,000"
-    },
-    "smash-n-grab-010": {
-      "description": "大型低端珠宝店，商品种类齐全；安保：中等；可取价值：$14,000 - $25,000"
-    },
+    "smash-n-grab-001": {},
+    "smash-n-grab-002": {},
+    "smash-n-grab-003": {},
+    "smash-n-grab-004": {},
+    "smash-n-grab-005": {},
+    "smash-n-grab-006": {},
+    "smash-n-grab-007": {},
+    "smash-n-grab-008": {},
+    "smash-n-grab-009": {},
+    "smash-n-grab-010": {},
     "smash-n-grab-011": {
       "description": "大型低端珠宝店，商品种类齐全；安保：中等；可取价值：$4,500 - $12,000"
     },
-    "smash-n-grab-012": {
-      "description": "小型低端珠宝店，商品种类齐全；安保：中等；可取价值：$9,000 - $20,000"
-    },
-    "smash-n-grab-013": {
-      "description": "小型低端珠宝店，商品种类齐全；安保：中等；可取价值：$9,000 - $20,000"
-    },
-    "smash-n-grab-014": {
-      "description": "收购收藏品（如卡片、双宝和陨石）的当铺；安保：低；可取价值：$1,000 - $10,000"
-    },
-    "smash-n-grab-015": {
-      "description": "小型低端珠宝店，商品种类齐全。；安保等级：低；可获取价值：$1,000 - $10,000"
-    },
-    "smash-n-grab-016": {
-      "description": "小型低端珠宝店，商品种类齐全。；安保等级：低；可获取价值：$1,000 - $10,000"
-    },
-    "smash-n-grab-017": {
-      "description": "收购收藏品的当铺（如卡片、双金币和陨石）。；安保等级：低；可获取价值：$4,500 - $12,000"
-    },
-    "smash-n-grab-018": {
-      "description": "收购收藏品的当铺（如卡片、双金币和陨石）。；安保等级：中等；可获取价值：$4,500 - $12,000"
-    },
-    "smash-n-grab-019": {
-      "description": "小型低端珠宝店，商品种类齐全。；安保等级：低；可获取价值：$1,000 - $10,000"
-    },
-    "smash-n-grab-020": {
-      "description": "收购收藏品的当铺（如卡片、双金币和陨石）。；安保等级：低；可获取价值：$4,500 - $12,000"
-    },
-    "smash-n-grab-021": {
-      "description": "收购收藏品的当铺（如卡片、双金币和陨石）。；安保等级：低；可获取价值：$4,500 - $12,000"
-    },
-    "smash-n-grab-022": {
-      "description": "小型高端珠宝店，为富裕客户提供奢侈品。；安保等级：中等；可获取价值：$14,000 - $25,000"
-    },
-    "smash-n-grab-023": {
-      "description": "大型高端珠宝店，为富裕客户提供奢侈品。；安保等级：中等；可获取价值：$14,000 - $25,000"
-    },
-    "smash-n-grab-024": {
-      "description": "小型高端珠宝店，为富裕客户提供奢侈品。；安保等级：中等；可获取价值：$14,000 - $25,000"
-    },
-    "smash-n-grab-025": {
-      "description": "大型高端珠宝店，为富裕客户提供奢侈品。；安保等级：中等；可获取价值：$14,000 - $25,000"
-    },
-    "smash-n-grab-026": {
-      "description": "小型高端珠宝店，为富裕客户提供奢侈品。；安保等级：中等；可获取价值：$9,000 - $20,000"
-    },
-    "smash-n-grab-027": {
-      "description": "收购收藏品的当铺（如卡片、双金币和陨石）。；安保等级：中等；可获取价值：$4,500 - $12,000"
-    },
-    "smash-n-grab-028": {
-      "description": "大型低端珠宝店，商品种类齐全。；安保等级：中等；可获取价值：$14,000 - $25,000"
-    },
-    "smash-n-grab-029": {
-      "description": "小型高端珠宝店，为富裕客户提供奢侈品。；安保等级：中等；可获取价值：$14,000 - $25,000"
-    },
-    "smash-n-grab-030": {
-      "description": "小型高端珠宝店，为富裕客户提供奢侈品。；安保等级：中等；可获取价值：$9,000 - $20,000"
-    },
-    "smash-n-grab-031": {
-      "description": "大型低端珠宝店，商品种类丰富。；安保等级：中等；可获取价值：$14,000 - $25,000"
-    },
-    "smash-n-grab-032": {
-      "description": "大型高端珠宝店，提供面向富裕客户的奢侈品。；安保等级：中等；可获取价值：$14,000 - $25,000"
-    },
-    "smash-n-grab-033": {
-      "description": "收购收藏品的当铺（如卡片、双金币和陨石）。；安保等级：低；可获取价值：$1,000 - $10,000"
-    },
-    "smash-n-grab-034": {
-      "description": "收购收藏品的当铺（如卡片、双金币和陨石）。；安保等级：低；可获取价值：$1,000 - $10,000"
-    },
-    "smash-n-grab-035": {
-      "description": "收购收藏品的当铺（如卡片、双金币和陨石）。；安保等级：中等；可获取价值：$4,500 - $12,000"
-    },
+    "smash-n-grab-012": {},
+    "smash-n-grab-013": {},
+    "smash-n-grab-014": {},
+    "smash-n-grab-015": {},
+    "smash-n-grab-016": {},
+    "smash-n-grab-017": {},
+    "smash-n-grab-018": {},
+    "smash-n-grab-019": {},
+    "smash-n-grab-020": {},
+    "smash-n-grab-021": {},
+    "smash-n-grab-022": {},
+    "smash-n-grab-023": {},
+    "smash-n-grab-024": {},
+    "smash-n-grab-025": {},
+    "smash-n-grab-026": {},
+    "smash-n-grab-027": {},
+    "smash-n-grab-028": {},
+    "smash-n-grab-029": {},
+    "smash-n-grab-030": {},
+    "smash-n-grab-031": {},
+    "smash-n-grab-032": {},
+    "smash-n-grab-033": {},
+    "smash-n-grab-034": {},
+    "smash-n-grab-035": {},
     "tattoo-003": {
       "description": "以浅色和阴影技法闻名的纹身店，也提供面部饰品。；风格：黑白灰"
     },
@@ -1864,12 +1722,8 @@
     "arcade-002": {
       "description": "在餐馆侧面发现"
     },
-    "basketball-031": {
-      "description": "拖车移开前无法获取。"
-    },
-    "basketball-039": {
-      "description": "一名成员报告：如果 Y 酒店不再是你的安全屋，你需要直升机才能到达这里。"
-    },
+    "basketball-031": {},
+    "basketball-039": {},
     "basketball-047": {
       "description": "建筑物顶部二楼处。"
     },
@@ -2059,33 +1913,15 @@
     "drone-race-006": {
       "description": "位置：米尔波特"
     },
-    "drone-race-007": {
-      "description": "位置：德雷珀岛"
-    },
-    "drone-race-008": {
-      "description": "位置：德雷珀岛"
-    },
-    "drone-race-009": {
-      "description": "位置：德雷珀岛"
-    },
-    "drone-race-010": {
-      "description": "位置：戈尔霍恩港"
-    },
-    "drone-race-011": {
-      "description": "位置：戈尔霍恩港"
-    },
-    "drone-race-012": {
-      "description": "位置：戈尔霍恩港"
-    },
-    "drone-race-013": {
-      "description": "位置：退潮沙洲"
-    },
-    "drone-race-014": {
-      "description": "位置：退潮沙洲"
-    },
-    "drone-race-015": {
-      "description": "位置：退潮沙洲"
-    },
+    "drone-race-007": {},
+    "drone-race-008": {},
+    "drone-race-009": {},
+    "drone-race-010": {},
+    "drone-race-011": {},
+    "drone-race-012": {},
+    "drone-race-013": {},
+    "drone-race-014": {},
+    "drone-race-015": {},
     "drone-race-016": {
       "description": "位置：安布罗斯"
     },
@@ -2095,24 +1931,14 @@
     "drone-race-018": {
       "description": "位置：安布罗斯"
     },
-    "drone-race-019": {
-      "description": "位置：Vice Beach"
-    },
+    "drone-race-019": {},
     "drone-race-020": {
       "description": "Par 为 1:41。该赛道两次穿过有顶棚的停车场。在后面的庭院之后，向第二个低矮开口处下行，与坡道箭头对齐后再转弯。"
     },
-    "drone-race-021": {
-      "description": "位置：Vice Beach"
-    },
-    "drone-race-022": {
-      "description": "位置：Buckskin Swamp"
-    },
-    "drone-race-023": {
-      "description": "位置：Buckskin Swamp"
-    },
-    "drone-race-024": {
-      "description": "位置：Buckskin Swamp"
-    },
+    "drone-race-021": {},
+    "drone-race-022": {},
+    "drone-race-023": {},
+    "drone-race-024": {},
     "drone-race-025": {
       "description": "位置：Balsero"
     },
@@ -2143,21 +1969,11 @@
     "drone-race-034": {
       "description": "位置：Dalton Island"
     },
-    "drone-race-035": {
-      "description": "位置：达顿岛"
-    },
-    "drone-race-036": {
-      "description": "位置：达顿岛"
-    },
-    "drone-race-037": {
-      "description": "位置：沃森湾"
-    },
-    "drone-race-038": {
-      "description": "位置：沃森湾"
-    },
-    "drone-race-039": {
-      "description": "位置：沃森湾"
-    },
+    "drone-race-035": {},
+    "drone-race-036": {},
+    "drone-race-037": {},
+    "drone-race-038": {},
+    "drone-race-039": {},
     "drone-race-040": {
       "description": "位置：汉莱特村"
     },
@@ -2167,9 +1983,7 @@
     "drone-race-042": {
       "description": "位置：汉莱特村"
     },
-    "fence-010": {
-      "description": "在与布雷特的第一次狩猎任务后，他们会给你一把 Killtelligence SM-69 狙击步枪。"
-    },
+    "fence-010": {},
     "fishing-012": {
       "description": "一名成员报告说这里是大型鲶鱼（卡尔的钓鱼挑战）的淡水水域，而不是石斑鱼：请使用中等大小的淡水诱饵。"
     },
@@ -2182,30 +1996,16 @@
     "footwear-017": {
       "description": "一家专门销售运动鞋和配件的鞋店。"
     },
-    "gang-operation-033": {
-      "description": "帮派：其他罪犯。后方的保险箱里装有现金，并完成藏身处任务。"
-    },
-    "gang-operation-034": {
-      "description": "帮派：最终章 MC；关键物品：Final Chapter 短管左轮霰弹枪、恶魔之绳护腕。"
-    },
-    "gang-operation-036": {
-      "description": "帮派：其他罪犯；关键物品：Kingpin Heathen 突击步枪、Progen Royal Ruby Emerus"
-    },
-    "gang-operation-037": {
-      "description": "帮派：其他罪犯；关键物品：Zodiac Nipper .38 手枪"
-    },
+    "gang-operation-033": {},
+    "gang-operation-034": {},
+    "gang-operation-036": {},
+    "gang-operation-037": {},
     "gang-operation-038": {
       "description": "帮派：其他罪犯；关键物品：Chronic Vatra SMG、Vapid Cultivator Sandking。一名成员报告称，西端 upstairs office（楼上办公室）有一个保险箱。"
     },
-    "gang-operation-039": {
-      "description": "仅限终极版。；帮派：PTT Youngin$；关键物品：Eris Fresh DSG9 SMG、Maibatsu Tropical Manchez"
-    },
-    "gang-operation-041": {
-      "description": "帮派：其他罪犯；关键物品：Hostile Super400 霰弹枪。一名成员报告称，你还需要击毁内部的保险箱才能获取所有关键物品。"
-    },
-    "gang-operation-042": {
-      "description": "帮派：La Polilla Negra（黑毛虫）；关键物品：La Polilla Negra VF-G1 突击步枪、B&G Ark Royal Quantum 手表、Canis Black Moth Kamacho"
-    },
+    "gang-operation-039": {},
+    "gang-operation-041": {},
+    "gang-operation-042": {},
     "magazine-004": {
       "description": "你需要切割工具才能获取它。"
     },
@@ -2242,60 +2042,32 @@
     "safe-001": {
       "description": "代码写在进门时你看到的第二张桌子上的便利贴上。成员报告了代码 0278 和 5594。"
     },
-    "safe-004": {
-      "description": "代码：6823"
-    },
+    "safe-004": {},
     "safe-006": {
       "description": "代码：6823"
     },
-    "safe-009": {
-      "description": "代码：6969"
-    },
-    "safe-011": {
-      "description": "代码：1982"
-    },
-    "safe-012": {
-      "description": "实验室的记事本上，该代码被红笔圈出。; 代码：2121"
-    },
-    "safe-015": {
-      "description": "在东北角的小办公室里。; 代码：0300"
-    },
-    "safe-018": {
-      "description": "代码：4124"
-    },
-    "safe-022": {
-      "description": "代码写在冰箱上的便利贴上。; 代码：4444"
-    },
+    "safe-009": {},
+    "safe-011": {},
+    "safe-012": {},
+    "safe-015": {},
+    "safe-018": {},
+    "safe-022": {},
     "safe-023": {
       "description": "在后办公室：通过屋顶 hatch 进入。该代码也位于安全室后的电脑上。; 代码：9256"
     },
-    "safe-026": {
-      "description": "一名成员报告了代码 1122。"
-    },
-    "safe-027": {
-      "description": "代码：1965"
-    },
-    "safe-028": {
-      "description": "一名成员报告了代码 5800（代码可能不同）。"
-    },
-    "safe-029": {
-      "description": "一名成员报告了代码 8046。"
-    },
-    "safe-034": {
-      "description": "代码：1819。一名成员报告了代码 1819。"
-    },
-    "safe-035": {
-      "description": "代码：1886。"
-    },
+    "safe-026": {},
+    "safe-027": {},
+    "safe-028": {},
+    "safe-029": {},
+    "safe-034": {},
+    "safe-035": {},
     "safe-036": {
       "description": "代码标记在侧室墙壁上。代码：7777"
     },
     "safe-039": {
       "description": "代码：6769"
     },
-    "standout-vehicle-001": {
-      "description": "套装：撕裂与粉碎；生锈的'74 年 Declasse Vamos，曾由匪徒 Martha 和 Lyle 拥有。发现于 Bonanza 的一处废弃棚屋中。"
-    },
+    "standout-vehicle-001": {},
     "standout-vehicle-002": {
       "description": "套装：踏板动力；独一无二的 Del Perro Erode。悬挂在 Bonanza 附近森林中一个奇怪的木制人偶上被发现。"
     },
@@ -2305,603 +2077,261 @@
     "standout-vehicle-004": {
       "description": "套装：执法与秩序；经过改装以适合极端越野追逐的 Bravado Bison 1800，车况极佳。发现于 Moreau 的一处公路巡警站附近（距警察局仅一步之遥）。一名成员报告称其位于警察局的车库内。"
     },
-    "standout-vehicle-006": {
-      "description": "套装：全地形车；属于播客主播 Nancy Buchanan 定制的'82 Canis Crawler。发现于她位于 Moreau 的住所的车库中。它就在车库里。一名成员报告了代码 6156，由电塔处的妇女提供。另一名成员称该车辆仅在打开电塔并阅读电脑上的信息后才会生成。"
-    },
-    "standout-vehicle-007": {
-      "description": "套装：Leonida Man；覆盖着活动家贴纸的定制 Maibatsu Manchez。似乎被遗弃在 Grayson 附近的一座桥上。"
-    },
-    "standout-vehicle-010": {
-      "description": "套装：低底盘车（Lowriders）；一辆风格独特的低底盘车，停放在 Millport 附近的 M7 大麻运营点内。由'65 Albany Buccaneer 改装而成。"
-    },
-    "standout-vehicle-011": {
-      "description": "套装：Leonida Man；'70 Vapid Reclaimer，用于宣传 Finns Diner，停在 Millport 路边。"
-    },
+    "standout-vehicle-006": {},
+    "standout-vehicle-007": {},
+    "standout-vehicle-010": {},
+    "standout-vehicle-011": {},
     "standout-vehicle-012": {
       "description": "套装：艺术品（Fine Art）；属于 Grayson 一位灵媒的定制'74 Bravado Youga。发现停在她家街角处。"
     },
-    "standout-vehicle-014": {
-      "description": "套装：艺术品（Fine Art）；一辆拥有迷幻涂装的独特'86 Declasse Rancher，发现在 Kalaga Reservoir 附近的一座谷仓中。"
-    },
-    "standout-vehicle-015": {
-      "description": "套装：Leonida Man；属于一位怀疑 SERA 真正意图的阴谋论者的'98 Declasse Burrito。停放在 Millport 的一处住宅旁。"
-    },
-    "standout-vehicle-017": {
-      "description": "套装：DriveShaft Famous；由寡妇 Butter Collins 在其位于 North Leonard County 农场的 farmhouse 精心维护的定制'59 Albany Devanity。"
-    },
-    "standout-vehicle-018": {
-      "description": "套装：顶篷（Topper）；一辆改装用于在 Manifest Canyon 宣传旅游景点的'86 Declasse Rancher。停放在 Red Apple Orchard 的车库内。"
-    },
-    "standout-vehicle-019": {
-      "description": "套装：全地形车；经过改装以提升速度和抓地力的'73 BF Injection。发现于 Thrillbilly Mud Club。"
-    },
-    "standout-vehicle-020": {
-      "description": "套装：爱国者；Vapid Marshall 在 Thrillbilly Mud Club 推广 Patriot Beer。停放在 Thrillbilly Mud Club 酒吧旁，几乎就在门口。"
-    },
-    "standout-vehicle-022": {
-      "description": "套装：炫目改装；'96 Pegassi Infernus 经过定制改造。发现位于 Ambrosia 的一座房屋外。"
-    },
-    "standout-vehicle-024": {
-      "description": "套装：艺术品；'79 Bravado Youga XL，采用金属灵感设计，由 Port Gellhorn 的一些撒旦教徒所有。此处的车辆也可能是 Vapid Driveshaft Marshall。"
-    },
-    "standout-vehicle-025": {
-      "description": "套装：全地形车；一辆定制版 Vapid Caracara 4x4，经 Kolts 改装用于越野驾驶。发现于 Port Gellhorn 的 Brooks Boatworks 码头。"
-    },
-    "standout-vehicle-026": {
-      "description": "套装：名望追逐者；Bravado Gauntlet Hellfire，采用 Ambrosia Copperheads 涂装。位于一位超级粉丝的车库内。"
-    },
-    "standout-vehicle-027": {
-      "description": "套装：撕裂与粉碎；经改装的 Bravado Gauntlet Hellfire，拥有定制涂装，由 Final Chapter 保管在 Ambrosia 的一个车库中。"
-    },
+    "standout-vehicle-014": {},
+    "standout-vehicle-015": {},
+    "standout-vehicle-017": {},
+    "standout-vehicle-018": {},
+    "standout-vehicle-019": {},
+    "standout-vehicle-020": {},
+    "standout-vehicle-022": {},
+    "standout-vehicle-024": {},
+    "standout-vehicle-025": {},
+    "standout-vehicle-026": {},
+    "standout-vehicle-027": {},
     "standout-vehicle-028": {
       "description": "套装：撕裂与粉碎；'68 Classique Stallion，经过独特且引人注目的改造。发现位于 Ambrosia 附近的车库内。需要代码才能进入谷仓。两名成员报告车库代码为 120113。一名成员报告的谷仓门代码也是 120113。"
     },
-    "standout-vehicle-029": {
-      "description": "套装：撕裂与粉碎；定制版 Vapid Dominator，发现于一间被 Kolt & Associates 占领的废弃酒店内。经过增压以增强推力。"
-    },
-    "standout-vehicle-030": {
-      "description": "套装：重型摩托车；一辆拥有独特涂装的 LCC Avarus，属于 Final Chapter。发现于 Lake Leonida 附近一家摩托车酒吧外。The Thirsty Wolf 摩托车酒吧就在拐角处。"
-    },
+    "standout-vehicle-029": {},
+    "standout-vehicle-030": {},
     "standout-vehicle-031": {
       "description": "套装：艺术品；被破坏的 Nagasaki Carbon RS。悬挂在 Belville 一家摩托车酒吧附近的树上。"
     },
-    "standout-vehicle-032": {
-      "description": "套装：复古风；保存完好的 '61 Sirius Sungrazer，拥有定制涂装，发现于 Ambrosia 一处工厂扩建区边界的一处住宅内。"
-    },
-    "standout-vehicle-033": {
-      "description": "套装：重型摩托车；由 Final Chapter 执法者拥有的 Western Zombie Bobber。发现于 Belville 附近的一座农村工厂内。"
-    },
-    "standout-vehicle-034": {
-      "description": "套装：Leonida Man；属于 Port Gellhorn 一对新婚夫妇的 '84 Karin Rebel，该夫妇未能尊重誓言而被破坏。需多次返回此处（间隔几天游戏时间），直到车辆出现。"
-    },
-    "standout-vehicle-035": {
-      "description": "套装：顶篷车；'81 Declasse Walton，被 Port Gellhorn 一家水果摊用作广告。位于 Sarena's Bargain Store 附近的一条路上。"
-    },
-    "standout-vehicle-036": {
-      "description": "套装：爱国者；一辆坚固的 Vapid Caracara 4x4，拥有星条旗涂装。由 Kolt & Associates 保管在 Port Gellhorn 的一个车库内。"
-    },
-    "standout-vehicle-037": {
-      "description": "套装：踏板动力；一辆不寻常的白色 Walter Cruiser，作为 Port Gellhorn 路边纪念碑的一部分进行喷漆处理。"
-    },
-    "standout-vehicle-038": {
-      "description": "套装：街头赛车；在贝尔维尔一处富商住宅中发现的赛用猎豹颈动脉。"
-    },
-    "standout-vehicle-039": {
-      "description": "套装：改装跑车；高度定制的'32 威帕德高尔夫，造型酷似迷你改装车。发现于利夫林克的一处车库中。"
-    },
-    "standout-vehicle-040": {
-      "description": "套装：街头小跑；由白金汉温莎降旗改造的独特街头小跑，拥有珍珠光泽漆面。发现于 Sound4Sound 录音棚内。"
-    },
-    "standout-vehicle-041": {
-      "description": "套装：街头小跑；佩加西托罗斯经过改装并定制涂装，停放在拉珀尔一处由 San4San 拥有的宅邸中。距离拉珀尔消防站仅几步之遥。"
-    },
-    "standout-vehicle-042": {
-      "description": "套装：执法行动；独特的佩加西天雷斯塔，发现于维克斯海滩的 VCPD 招募活动中。"
-    },
-    "standout-vehicle-043": {
-      "description": "套装：沼泽风格；拥有定制涂装的独特空气格特气垫船 09 号，归于一位试图在巴克森沼泽驯养鳄鱼的女性所有。"
-    },
-    "standout-vehicle-044": {
-      "description": "套装：超豪华改装；Progen Emerus 经过深度定制，采用独特的血红色设计。发现停放在里亚托群岛某毒枭宅邸内。"
-    },
-    "standout-vehicle-045": {
-      "description": "套装：街头小跑；'72 德克拉斯郁金香被改造成令人惊叹的粉色街头小跑，发现于拉珀尔一处 San4San 车库中。"
-    },
-    "standout-vehicle-046": {
-      "description": "套装：车顶改装车；'70 威帕德加纳多，用于宣传盖尔霍恩一家废弃果汁吧。"
-    },
-    "standout-vehicle-047": {
-      "description": "套装：艺术品收藏；定制'79 布拉瓦多尤嘎 XL，车身喷涂着奇幻艺术作品。发现于盖尔霍恩赛道附近一处派对宅邸外。"
-    },
-    "standout-vehicle-048": {
-      "description": "套装：全地形车；经过改装的卡尼斯·卡马乔，拥有独特涂装。由某些军火商存放在巴尔塞罗仓库内。"
-    },
-    "standout-vehicle-049": {
-      "description": "套装：超豪华改装；安德鲁·诺德所有的特鲁法德特拉克斯，发现停放在其位于星鱼岛的豪宅中。"
-    },
+    "standout-vehicle-032": {},
+    "standout-vehicle-033": {},
+    "standout-vehicle-034": {},
+    "standout-vehicle-035": {},
+    "standout-vehicle-036": {},
+    "standout-vehicle-037": {},
+    "standout-vehicle-038": {},
+    "standout-vehicle-039": {},
+    "standout-vehicle-040": {},
+    "standout-vehicle-041": {},
+    "standout-vehicle-042": {},
+    "standout-vehicle-043": {},
+    "standout-vehicle-044": {},
+    "standout-vehicle-045": {},
+    "standout-vehicle-046": {},
+    "standout-vehicle-047": {},
+    "standout-vehicle-048": {},
+    "standout-vehicle-049": {},
     "standout-vehicle-050": {
       "description": "套装：街头赛车；Benefactor Schafter S 的独一辆车，配备赛车改装套件，由兄弟会保管于小古巴一处旧建筑内。"
     },
-    "standout-vehicle-051": {
-      "description": "套装：超豪华改装；Progen Emerus 被某些窃贼藏匿在瓦克斯曼岛上，附带定制改装和珍珠光泽漆面。"
-    },
-    "standout-vehicle-052": {
-      "description": "套装：复古风格；Pfister Comet S2，由其富有的主人进行了奢华升级改造。发现停放在星鱼岛的一座豪宅内。"
-    },
+    "standout-vehicle-051": {},
+    "standout-vehicle-052": {},
     "standout-vehicle-053": {
       "description": "套装：执法行动；促销用英维托科凯特，陈列于卡普里警察总部外及附近街道上。一名成员报告称该车辆无法登记上牌。"
     },
-    "standout-vehicle-054": {
-      "description": "套装：撕裂与粉碎；'65 邓德里里卡其裤，经过现代肌肉车改造。由警卫兄弟保存在小古巴船厂。"
-    },
-    "standout-vehicle-055": {
-      "description": "套装：莱奥尼达人；'71 德克拉斯公园兰，DIY 喷漆作业灵感源自超自然纪录片。发现于卡普里的住所内。"
-    },
-    "standout-vehicle-056": {
-      "description": "套装：热棒车；标志性的美国热棒车，最初是一辆'32 韦帕迪斯特鲁斯特。发现于卡普里海滨酒店。"
-    },
+    "standout-vehicle-054": {},
+    "standout-vehicle-055": {},
+    "standout-vehicle-056": {},
     "standout-vehicle-058": {
       "description": "套装：莱奥尼达人；改装过的迈巴苏 Boomazoom，拥有额外速度以取得竞争优势。发现于小古巴的车库内。"
     },
     "standout-vehicle-059": {
       "description": "套装：怀旧风；'98 德克拉斯布利托，属于一家成功的杀虫公司。停放在卡普里住所外。"
     },
-    "standout-vehicle-060": {
-      "description": "套装：全地形车；经过重型加固的韦帕迪沙恩金 XT，配有定制涂装，发现于北马里亚纳县的大型工厂内。"
-    },
-    "standout-vehicle-061": {
-      "description": "套装：吉莉波普；'84 德克拉斯鲍勃猫 XL，拥有独特涂装和后备箱里的充气火烈鸟。停放在鲍勃猫钥匙的停车场内。"
-    },
-    "standout-vehicle-062": {
-      "description": "套装：撕裂与粉碎；'77 印蓬特凤凰发现于萨尔通非法改装店。配备定制设计和增压器。"
-    },
+    "standout-vehicle-060": {},
+    "standout-vehicle-061": {},
+    "standout-vehicle-062": {},
     "standout-vehicle-063": {
       "description": "海纳斯·里格韦坦克，秘密总统鲁索地堡任务线的奖励。它等待在这座位于大 Pine 的 IAA 地堡的车辆隔间内：用代码 085355 打开树林里的舱门，开启电源，在办公室播放录音并按下控制室的按钮。它无法停放在车库中，但会永远在此重生。"
     },
     "standout-vehicle-064": {
       "description": "套装：赛车自行车；独特的迈巴苏曼切斯，由 PTT Youngin$ 定制并保存在南区的仓库内。终极版奖励。"
     },
-    "standout-vehicle-065": {
-      "description": "套装：热棒车；用'72 德克拉斯皮卡多改装而成的热棒车，配有自定义火焰贴纸和改装件。发现于北马里亚纳县的老火车站。它位于一个被其他集装箱阻挡的 SCOOP 容器内：先使用附近的推土机移开这些障碍物。"
-    },
-    "standout-vehicle-066": {
-      "description": "套装：复古风；拉平鸟 300-H，发现于鲍勃猫钥匙机场。改装后 somewhat  resemble（somewhat）一辆军用车辆。"
-    },
+    "standout-vehicle-065": {},
+    "standout-vehicle-066": {},
     "standout-vehicle-067": {
       "description": "套装：顶盖车；Brute Boxville 被一家 Grassrivers 甜品店用于送货。停放在 The Cherry Popper 附近几步远的地方。"
     },
-    "standout-vehicle-068": {
-      "description": "套装：街头赛车手；独一无二的格兰福尔马·佐鲁索，改装为赛车规格，发现于孔雀庄园的豪华住宅内。"
-    },
-    "standout-vehicle-070": {
-      "description": "套装：复古风；'72 西部悬崖车，拥有独特涂装，发现于沃森湾水边小屋外。"
-    },
+    "standout-vehicle-068": {},
+    "standout-vehicle-070": {},
     "standout-vehicle-071": {
       "description": "套装：全地形车；引人注目的卡尼斯·卡马乔，由 La Polilla Negra 定制并发现于沃森湾的偏远地产内。"
     },
-    "standout-vehicle-073": {
-      "description": "套装：全地形；'67 年 Declasse Yosemite，配备越野改装。发现于 Watson Bay 的一处住宅外。"
-    },
-    "standout-vehicle-074": {
-      "description": "套装：踏板动力；Tuff BMX，原主为一名特技骑行爱好者。发现于 Hamlet 一处废弃泳池旁。"
-    },
-    "standout-vehicle-075": {
-      "description": "套装：直升机；独特的 LCC Avarus，采用一次性设计，发现于 Hamlet 的一处车库内。"
-    },
-    "standout-vehicle-076": {
-      "description": "套装：低底盘车；豪华改装的低底盘车，源自'77 年 Albany Manana，由 M7 保管在 Hamlet 一处废品场中。"
-    },
-    "standout-vehicle-077": {
-      "description": "套装：全地形；'77 BF Bandito，专为卓越越野性能定制。发现于 Boone Speedway。"
-    },
-    "standout-vehicle-078": {
-      "description": "套装：Leonida Man；Custom Seashark Azure，配色引人注目。发现于 Pelican Valley 其主人附近。"
-    },
-    "standout-vehicle-079": {
-      "description": "套装：沼泽风格；Custom Airgator Airboat 09，由一名在 Pelican Valley 偏远研究站工作的生物学家使用。"
-    },
-    "standout-vehicle-081": {
-      "description": "套装：名望追逐者；Lure Predator L20S，归直播主 Merman Ray 所有，发现于 Gambit Bay 的一座小岛旁。"
-    },
-    "standout-vehicle-082": {
-      "description": "套装：艺术品；喷涂的'79 Bravado Youga XL，描绘海上一艘帆船。发现于 Key Lento 一家船修店中。"
-    },
-    "standout-vehicle-083": {
-      "description": "套装：Leonida Man；独特改装的 Nagasaki Tao，充满节日气氛。发现于 Key Lento 一处房屋外。"
-    },
-    "standout-vehicle-084": {
-      "description": "套装：顶篷车；Vapid Shifter，由 Key Lento 一家虾餐厅用于餐饮配送服务。正停在虾 & Save（即其车身广告所示店铺）门外等待。"
-    },
-    "standout-vehicle-085": {
-      "description": "套装：顶篷车；Declasse Akane，由 Key Lento 一家披萨店用于配送服务。"
-    },
-    "stunt-jump-002": {
-      "description": "挑战：成功越过渔屋的跳跃。"
-    },
-    "stunt-jump-003": {
-      "description": "挑战：在收听 Back Country Radio 时与搭档一起完成跳跃落地。"
-    },
-    "stunt-jump-004": {
-      "description": "挑战：完成双后空翻落地。"
-    },
-    "stunt-jump-005": {
-      "description": "挑战：在对面铁轨上完成跳跃落地。"
-    },
-    "stunt-jump-006": {
-      "description": "挑战：在铁轨上空完成后空翻。"
-    },
-    "stunt-jump-007": {
-      "description": "挑战：在对面铁轨上落地跳跃。"
-    },
-    "stunt-jump-008": {
-      "description": "挑战：完成一个后空翻。一名成员说跳上第一条高速公路（朝东方向）。"
-    },
-    "stunt-jump-009": {
-      "description": "挑战：从火车上方起跳并安全着陆。"
-    },
+    "standout-vehicle-073": {},
+    "standout-vehicle-074": {},
+    "standout-vehicle-075": {},
+    "standout-vehicle-076": {},
+    "standout-vehicle-077": {},
+    "standout-vehicle-078": {},
+    "standout-vehicle-079": {},
+    "standout-vehicle-081": {},
+    "standout-vehicle-082": {},
+    "standout-vehicle-083": {},
+    "standout-vehicle-084": {},
+    "standout-vehicle-085": {},
+    "stunt-jump-002": {},
+    "stunt-jump-003": {},
+    "stunt-jump-004": {},
+    "stunt-jump-005": {},
+    "stunt-jump-006": {},
+    "stunt-jump-007": {},
+    "stunt-jump-008": {},
+    "stunt-jump-009": {},
     "stunt-jump-010": {
       "description": "挑战：使用“拾取”类别中的车辆进行跳跃落地。"
     },
-    "stunt-jump-011": {
-      "description": "挑战：在游客中心上空完成前空翻。"
-    },
-    "stunt-jump-012": {
-      "description": "挑战：完成一个前空翻。"
-    },
-    "stunt-jump-013": {
-      "description": "挑战：以超过 75 英里的速度起跳并安全着陆。"
-    },
-    "stunt-jump-014": {
-      "description": "挑战：使用迈巴苏·桑切斯（Maibatsu Sanchez）车辆进行双后空翻落地。"
-    },
-    "stunt-jump-015": {
-      "description": "挑战：从房车上方起跳并安全着陆。"
-    },
-    "stunt-jump-016": {
-      "description": "挑战：与搭档一起完成跳跃落地。"
-    },
-    "stunt-jump-017": {
-      "description": "挑战：在国家公园小径中连续完成两次跳跃。"
-    },
-    "stunt-jump-018": {
-      "description": "挑战：在国家公园小径中连续完成两次跳跃。"
-    },
-    "stunt-jump-019": {
-      "description": "挑战：完成一个前空翻。"
-    },
-    "stunt-jump-020": {
-      "description": "挑战：以超过 70 英里的速度起跳并完成一个后空翻落地。"
-    },
-    "stunt-jump-021": {
-      "description": "挑战：使用“肌肉”类别中的车辆，以超过 70 英里的速度进行跳跃并安全着陆。"
-    },
-    "stunt-jump-022": {
-      "description": "挑战：在 27 号州际公路上完成跳跃落地。"
-    },
-    "stunt-jump-023": {
-      "description": "挑战：完成前空翻落地。"
-    },
-    "stunt-jump-024": {
-      "description": "挑战：使用 Mer-Can Blast 完成跳跃落地。"
-    },
-    "stunt-jump-025": {
-      "description": "挑战：在 45 号州际公路上完成跳跃落地。"
-    },
-    "stunt-jump-026": {
-      "description": "挑战：使用“拾取”类别中的车辆完成跳跃落地。"
-    },
-    "stunt-jump-027": {
-      "description": "挑战：连续两次在 Manifest Canyon Trail 上完成跳跃落地。"
-    },
-    "stunt-jump-028": {
-      "description": "挑战：从火车上方前空翻落地。"
-    },
-    "stunt-jump-029": {
-      "description": "挑战：连续两次在 Manifest Canyon Trail 上完成跳跃落地。"
-    },
+    "stunt-jump-011": {},
+    "stunt-jump-012": {},
+    "stunt-jump-013": {},
+    "stunt-jump-014": {},
+    "stunt-jump-015": {},
+    "stunt-jump-016": {},
+    "stunt-jump-017": {},
+    "stunt-jump-018": {},
+    "stunt-jump-019": {},
+    "stunt-jump-020": {},
+    "stunt-jump-021": {},
+    "stunt-jump-022": {},
+    "stunt-jump-023": {},
+    "stunt-jump-024": {},
+    "stunt-jump-025": {},
+    "stunt-jump-026": {},
+    "stunt-jump-027": {},
+    "stunt-jump-028": {},
+    "stunt-jump-029": {},
     "stunt-jump-030": {
       "description": "挑战：使用 JoBuilt Rubble 完成跳跃落地。"
     },
-    "stunt-jump-031": {
-      "description": "挑战：使用 Vapid Marshall 完成跳跃落地。"
-    },
+    "stunt-jump-031": {},
     "stunt-jump-032": {
       "description": "挑战：使用 Interstate Yankee 完成跳跃落地。"
     },
-    "stunt-jump-033": {
-      "description": "挑战：在 3 星通缉状态下，以超过 50mph 的速度完成跳跃落地。"
-    },
-    "stunt-jump-034": {
-      "description": "挑战：从 Thundergolf 上方后空翻落地。"
-    },
-    "stunt-jump-035": {
-      "description": "挑战：在 Lake Leonida 以南区域连续两次完成跳跃落地。"
-    },
-    "stunt-jump-036": {
-      "description": "挑战：使用越野摩托车完成跳跃落地。"
-    },
-    "stunt-jump-037": {
-      "description": "挑战：从 Center Of Praise & Purpose 上方后空翻落地。"
-    },
-    "stunt-jump-038": {
-      "description": "挑战：完成莱奥尼达湖以南的两个连续跳跃。"
-    },
-    "stunt-jump-039": {
-      "description": "挑战：使用迈巴苏·桑切斯车辆，在 2 星通缉等级下成功落地。"
-    },
+    "stunt-jump-033": {},
+    "stunt-jump-034": {},
+    "stunt-jump-035": {},
+    "stunt-jump-036": {},
+    "stunt-jump-037": {},
+    "stunt-jump-038": {},
+    "stunt-jump-039": {},
     "stunt-jump-040": {
       "description": "挑战：在 Aggro Feed & Farm Supply 屋顶上成功落地。"
     },
-    "stunt-jump-041": {
-      "description": "特技跳跃挑战：使用迈巴苏·桑切斯车辆在 2 星通缉等级下完成跳跃。挑战：使用迈巴苏·桑切斯车辆，在 2 星通缉等级下成功落地。"
-    },
-    "stunt-jump-042": {
-      "description": "挑战：使用迈巴苏·桑切斯车辆完成双后空翻并安全落地。"
-    },
-    "stunt-jump-043": {
-      "description": "挑战：使用迈巴苏·桑切斯车辆，在 2 星通缉等级下成功落地。"
-    },
-    "stunt-jump-044": {
-      "description": "挑战：完成一个后空翻并安全落地。"
-    },
+    "stunt-jump-041": {},
+    "stunt-jump-042": {},
+    "stunt-jump-043": {},
+    "stunt-jump-044": {},
     "stunt-jump-045": {
       "description": "挑战：播放 Gloriana Blues Radio 时，从 Howe Dairy 谷仓上方跳跃并安全落地。"
     },
-    "stunt-jump-046": {
-      "description": "挑战：完成一个前空翻并安全落地。"
-    },
-    "stunt-jump-047": {
-      "description": "挑战：在 97 号州际公路上成功落地。"
-    },
-    "stunt-jump-048": {
-      "description": "挑战：使用个人车辆，以超过 80 英里的速度进行跳跃并安全落地。"
-    },
-    "stunt-jump-049": {
-      "description": "挑战：使用“载具”类别中的车辆，以超过 75 英里的速度进行跳跃并安全落地。"
-    },
+    "stunt-jump-046": {},
+    "stunt-jump-047": {},
+    "stunt-jump-048": {},
+    "stunt-jump-049": {},
     "stunt-jump-050": {
       "description": "挑战：使用 Mer-Can Outlaw 车辆成功落地。"
     },
-    "stunt-jump-051": {
-      "description": "挑战：使用“肌肉车”类别中的车辆，在 3 星通缉等级下进行跳跃并安全落地。"
-    },
-    "stunt-jump-052": {
-      "description": "挑战：播放 Symphony FM 时完成前空翻并安全落地。"
-    },
-    "stunt-jump-053": {
-      "description": "挑战：使用个人车辆成功落地。"
-    },
-    "stunt-jump-054": {
-      "description": "挑战：连续完成 Waste Transfer Services 两侧的跳跃。"
-    },
-    "stunt-jump-055": {
-      "description": "挑战：使用个人载具与搭档一起落地。"
-    },
-    "stunt-jump-056": {
-      "description": "挑战：完成前空翻。"
-    },
-    "stunt-jump-057": {
-      "description": "挑战：连续完成 Waste Transfer Services 两侧的跳跃。"
-    },
-    "stunt-jump-058": {
-      "description": "挑战：在 Interstate 97 上完成跳跃落地。"
-    },
-    "stunt-jump-059": {
-      "description": "挑战：使用黄色出租车完成跳跃落地。"
-    },
-    "stunt-jump-060": {
-      "description": "挑战：完成的跳跃距离超过 350 英尺。"
-    },
-    "stunt-jump-061": {
-      "description": "挑战：与搭档一起完成跳跃落地。"
-    },
-    "stunt-jump-062": {
-      "description": "挑战：穿过 Black Holes 标志完成后空翻落地。"
-    },
-    "stunt-jump-063": {
-      "description": "挑战：使用被盗车辆，与搭档一起完成跳跃落地。"
-    },
-    "stunt-jump-064": {
-      "description": "挑战：使用被盗车辆完成跳跃落地。"
-    },
-    "stunt-jump-065": {
-      "description": "挑战：在收听 Honey FM 的同时，连续完成从 7777 Ocean Beach 到 Nolan Center 的两次跳跃并落地。"
-    },
-    "stunt-jump-066": {
-      "description": "挑战：与搭档一起完成跳跃落地。"
-    },
-    "stunt-jump-067": {
-      "description": "挑战：越过 Gellhorn International Raceway 完成后空翻落地。"
-    },
-    "stunt-jump-068": {
-      "description": "挑战：在收听 Honey FM 的同时，连续完成从 7777 Ocean Beach 到 Nolan Center 的两次跳跃并落地。"
-    },
-    "stunt-jump-069": {
-      "description": "挑战：使用 Pickup 类别中的载具完成跳跃落地。"
-    },
-    "stunt-jump-070": {
-      "description": "挑战：使用偷来的车辆完成跳跃落地。"
-    },
-    "stunt-jump-071": {
-      "description": "挑战：在废弃谷仓上方完成跳跃落地。"
-    },
-    "stunt-jump-072": {
-      "description": "挑战：使用个人车辆完成跳跃落地。"
-    },
-    "stunt-jump-073": {
-      "description": "挑战：使用个人车辆完成跳跃落地。"
-    },
-    "stunt-jump-074": {
-      "description": "挑战：使用执法车辆（开启警笛）完成火车上方的跳跃落地。"
-    },
-    "stunt-jump-075": {
-      "description": "挑战：使用偷来的车辆完成跳跃落地。"
-    },
+    "stunt-jump-051": {},
+    "stunt-jump-052": {},
+    "stunt-jump-053": {},
+    "stunt-jump-054": {},
+    "stunt-jump-055": {},
+    "stunt-jump-056": {},
+    "stunt-jump-057": {},
+    "stunt-jump-058": {},
+    "stunt-jump-059": {},
+    "stunt-jump-060": {},
+    "stunt-jump-061": {},
+    "stunt-jump-062": {},
+    "stunt-jump-063": {},
+    "stunt-jump-064": {},
+    "stunt-jump-065": {},
+    "stunt-jump-066": {},
+    "stunt-jump-067": {},
+    "stunt-jump-068": {},
+    "stunt-jump-069": {},
+    "stunt-jump-070": {},
+    "stunt-jump-071": {},
+    "stunt-jump-072": {},
+    "stunt-jump-073": {},
+    "stunt-jump-074": {},
+    "stunt-jump-075": {},
     "stunt-jump-076": {
       "description": "挑战：在收听《罪恶都市 FM》时，驾驶 Grotti Cheetah 完成跳跃落地。"
     },
-    "stunt-jump-077": {
-      "description": "挑战：以超过 250 英尺的距离完成跳跃落地。"
-    },
-    "stunt-jump-078": {
-      "description": "挑战：完成前空翻落地。"
-    },
-    "stunt-jump-079": {
-      "description": "挑战：连续从 Sixth & Harper 到 Ocean Beach Plus 完成两次跳跃落地。"
-    },
-    "stunt-jump-080": {
-      "description": "挑战：使用开启警笛的执法车辆完成跳跃落地。"
-    },
-    "stunt-jump-081": {
-      "description": "挑战：连续从 Sixth & Hammer 到 Ocean Beach Plus 完成两次跳跃落地，需要击碎玻璃。"
-    },
-    "stunt-jump-082": {
-      "description": "挑战：使用开启警笛的执法车辆完成跳跃落地。"
-    },
-    "stunt-jump-083": {
-      "description": "挑战：在 Interstate 404 上方完成后空翻落地。"
-    },
-    "stunt-jump-084": {
-      "description": "挑战：使用偷来的车辆完成跳跃落地。"
-    },
-    "stunt-jump-085": {
-      "description": "挑战：在 Cargo Road 上方完成跳跃落地。"
-    },
-    "stunt-jump-086": {
-      "description": "挑战：在 4 星通缉等级下完成跳跃。"
-    },
-    "stunt-jump-087": {
-      "description": "挑战：使用 Declasse Burrito 完成跳跃。"
-    },
-    "stunt-jump-088": {
-      "description": "挑战：使用个人车辆完成跳跃。"
-    },
+    "stunt-jump-077": {},
+    "stunt-jump-078": {},
+    "stunt-jump-079": {},
+    "stunt-jump-080": {},
+    "stunt-jump-081": {},
+    "stunt-jump-082": {},
+    "stunt-jump-083": {},
+    "stunt-jump-084": {},
+    "stunt-jump-085": {},
+    "stunt-jump-086": {},
+    "stunt-jump-087": {},
+    "stunt-jump-088": {},
     "stunt-jump-089": {
       "description": "挑战：在西罗亚尔街（West Royale Street）完成跳跃。"
     },
-    "stunt-jump-090": {
-      "description": "挑战：与搭档一起完成跳跃。"
-    },
-    "stunt-jump-091": {
-      "description": "挑战：以超过 150 英尺的距离完成跳跃。"
-    },
+    "stunt-jump-090": {},
+    "stunt-jump-091": {},
     "stunt-jump-092": {
       "description": "挑战：使用被盗车辆，在 3 星通缉等级下完成跳跃。一名成员报告你需要带上你的搭档。"
     },
     "stunt-jump-093": {
       "description": "挑战：在马林纳高速公路（Mariner's Highway）上完成跳跃。"
     },
-    "stunt-jump-094": {
-      "description": "挑战：使用个人车辆完成跳跃。"
-    },
-    "stunt-jump-095": {
-      "description": "挑战：与搭档一起，使用个人车辆完成跳跃。"
-    },
+    "stunt-jump-094": {},
+    "stunt-jump-095": {},
     "stunt-jump-096": {
       "description": "挑战：在哥利亚全球大厦屋顶（Goliath Global roof）完成跳跃。"
     },
-    "stunt-jump-097": {
-      "description": "挑战：使用个人车辆完成跳跃。"
-    },
+    "stunt-jump-097": {},
     "stunt-jump-098": {
       "description": "挑战：在 LPL 停车场内完成跳跃。"
     },
-    "stunt-jump-099": {
-      "description": "挑战：驾驶黄色出租车，以超过 40 英里/小时的速度完成跳跃。"
-    },
-    "stunt-jump-100": {
-      "description": "挑战：使用黄色出租车完成跳跃。"
-    },
-    "stunt-jump-101": {
-      "description": "挑战：与搭档一起，使用被盗车辆完成跳跃。"
-    },
-    "stunt-jump-102": {
-      "description": "挑战：驾驶任何偷来的 Bravado Bison 完成跳跃。"
-    },
-    "stunt-jump-103": {
-      "description": "挑战：以超过 100mph 的速度完成跳跃。"
-    },
-    "stunt-jump-104": {
-      "description": "挑战：在 Interstate 35 上完成跳跃。"
-    },
-    "stunt-jump-105": {
-      "description": "挑战：与搭档一起完成后空翻落地。"
-    },
-    "stunt-jump-106": {
-      "description": "挑战：以超过 50mph 的速度完成跳跃。"
-    },
-    "stunt-jump-107": {
-      "description": "挑战：完成距离超过 80ft 的跳跃。"
-    },
+    "stunt-jump-099": {},
+    "stunt-jump-100": {},
+    "stunt-jump-101": {},
+    "stunt-jump-102": {},
+    "stunt-jump-103": {},
+    "stunt-jump-104": {},
+    "stunt-jump-105": {},
+    "stunt-jump-106": {},
+    "stunt-jump-107": {},
     "stunt-jump-108": {
       "description": "挑战：在 4 星通缉状态下，从下层屋顶起跳并完成落地。"
     },
-    "stunt-jump-109": {
-      "description": "挑战：驾驶 Vans 类别的车辆完成跳跃。"
-    },
-    "stunt-jump-110": {
-      "description": "挑战：播放 Dirty South Classics 时，完成距离超过 350ft 的跳跃。"
-    },
-    "stunt-jump-111": {
-      "description": "挑战：在地铁列车上方起跳并完成落地。"
-    },
+    "stunt-jump-109": {},
+    "stunt-jump-110": {},
+    "stunt-jump-111": {},
     "stunt-jump-112": {
       "description": "挑战：驾驶车顶敞开的软顶车完成跳跃。"
     },
-    "stunt-jump-113": {
-      "description": "挑战：驾驶偷来的 Bravado Bison 完成跳跃。"
-    },
-    "stunt-jump-114": {
-      "description": "挑战：在船体上方起跳并完成落地。"
-    },
-    "stunt-jump-115": {
-      "description": "挑战：在桥梁上方起跳并完成落地。"
-    },
-    "stunt-jump-116": {
-      "description": "挑战：驾驶偷来的 Vapid Dominator GT 完成跳跃。"
-    },
+    "stunt-jump-113": {},
+    "stunt-jump-114": {},
+    "stunt-jump-115": {},
+    "stunt-jump-116": {},
     "stunt-jump-117": {
       "description": "挑战：在船体上方起跳并完成落地。"
     },
-    "stunt-jump-118": {
-      "description": "挑战：在卡尔德罗内大道上空完成后空翻。"
-    },
-    "stunt-jump-119": {
-      "description": "挑战：从船只上方起跳落地。"
-    },
-    "stunt-jump-120": {
-      "description": "挑战：在 LPL 停车场起跳并安全着陆。"
-    },
-    "stunt-jump-121": {
-      "description": "挑战：从重型推土机（HVY Bulldozer）上方起跳并安全着陆。"
-    },
-    "stunt-jump-122": {
-      "description": "挑战：驾驶摩托车以超过 70 英里的时速完成跳跃落地。"
-    },
-    "stunt-jump-123": {
-      "description": "挑战：驾驶全地形车（quad bike）完成跳跃落地。"
-    },
-    "stunt-jump-124": {
-      "description": "挑战：在空中完成后空翻。"
-    },
-    "stunt-jump-125": {
-      "description": "挑战：在 Key Lento Bridge 连续完成两次跳跃。"
-    },
-    "stunt-jump-126": {
-      "description": "挑战：在 Saltrock Bridge 连续完成两次跳跃。"
-    },
+    "stunt-jump-118": {},
+    "stunt-jump-119": {},
+    "stunt-jump-120": {},
+    "stunt-jump-121": {},
+    "stunt-jump-122": {},
+    "stunt-jump-123": {},
+    "stunt-jump-124": {},
+    "stunt-jump-125": {},
+    "stunt-jump-126": {},
     "stunt-jump-127": {
       "description": "6. 挑战：边听 The Chamber 106.6 的广播，边完成一次跳跃落地。"
     },
-    "stunt-jump-128": {
-      "description": "挑战：在 Key Lento Bridge 连续完成两次跳跃。"
-    },
+    "stunt-jump-128": {},
     "stunt-jump-129": {
       "description": "挑战：驾驶 Mammoth Patriot 车辆，在有四颗星星通缉令的情况下完成一次跳跃并安全着陆。"
     },
-    "stunt-jump-130": {
-      "description": "挑战：在 Saltrock Bridge 连续完成两次跳跃。"
-    },
+    "stunt-jump-130": {},
     "towable-atm-083": {
       "description": "停车场内部。"
     },
@@ -2956,18 +2386,10 @@
     "waink-curiosity-002": {
       "description": "旁边有一块陨石碎片。"
     },
-    "waink-curiosity-012": {
-      "description": "外星人弗朗奇也在这里。"
-    },
-    "waink-curiosity-023": {
-      "description": "在车库里，爬行动物饲养箱后面，脏塑料窗帘之后，《Style》杂志更深处。一名成员报告说通过屋顶的陷阱门进入。"
-    },
-    "waink-curiosity-034": {
-      "description": "扫描建筑物后墙（看起来像一幅壁画）。"
-    },
-    "waink-landmark-001": {
-      "description": "一名成员报告壁炉中有一种武器变体。"
-    },
+    "waink-curiosity-012": {},
+    "waink-curiosity-023": {},
+    "waink-curiosity-034": {},
+    "waink-landmark-001": {},
     "waink-landmark-017": {
       "description": "在主入口前扫描\"Let's Go Manatees\"标志，而不是体育场本身。"
     },
@@ -2986,9 +2408,7 @@
     "collectible-card-092": {
       "description": "维克多·马拉维利亚卡片"
     },
-    "safe-041": {
-      "description": "代码：44017"
-    },
+    "safe-041": {},
     "random-event-006": {
       "description": "一辆废弃的汽车停在路边，所有车门大开，发出奇怪的电子噪音。一条丢弃的衣物痕迹通向附近的树林。跟随它深入森林以揭开一个……古怪的经历。"
     },
@@ -3307,9 +2727,7 @@
     "random-event-023": {
       "description": "你听到枪声并发现两名猎人正在争吵。他们要求你将他们带到村庄医院。"
     },
-    "hidden-package-026": {
-      "description": "$398 装在一个箱子里，位于废弃的白色小船上，岛屿西侧面向城镇的一侧。"
-    },
+    "hidden-package-026": {},
     "weapon-spawn-016": {
       "description": "在与那两名猎人的随机事件后获得这把步枪，前提是你在将受伤的猎人送到医院之前完成了该任务。"
     },
@@ -3421,9 +2839,7 @@
     "card-delights-008": {
       "description": "位于房屋外街道上的邮箱内。"
     },
-    "safe-045": {
-      "description": "组合物品位于画作后面。"
-    },
+    "safe-045": {},
     "card-vice-city-flamingos-003": {
       "description": "停车场尽头右侧处。"
     },
@@ -3571,9 +2987,7 @@
     "card-backyard-wrestling-006": {
       "description": "进入时在左侧黄色箱子里"
     },
-    "standout-vehicle-096": {
-      "description": "橙色农舍发现款手套"
-    },
+    "standout-vehicle-096": {},
     "card-liberty-city-penetrators-003": {
       "description": "房屋左侧黄色箱子里"
     },
@@ -3607,9 +3021,7 @@
     "random-event-037": {
       "description": "抗议者封锁街道以从面包车后部释放一只熊。说服司机让它出来：这是一只北极熊，你可以射击它并送给 Bret。"
     },
-    "hidden-package-038": {
-      "description": "在厕所内，QR 码旁边（NoFlushers彩蛋）。"
-    },
+    "hidden-package-038": {},
     "meteorite-016": {
       "description": "在湖边。"
     },
@@ -3655,9 +3067,7 @@
     "random-event-044": {
       "description": "找到车牌为 PRTYGRL 的粉色车（停在另一辆车下），打开后备箱即可发现尸体。"
     },
-    "hidden-package-040": {
-      "description": "待售毒品：一个秘密大麻种植在卷帘门后的底层，更多则在座位区顶层的生锈走道上。"
-    },
+    "hidden-package-040": {},
     "card-vice-city-flamingos-005": {
       "description": "烟囱顶部。"
     },
@@ -3673,9 +3083,7 @@
     "card-backyard-wrestling-007": {
       "description": "商店后面：走上阳台并打开地板上的小白盒。"
     },
-    "random-event-046": {
-      "description": "警察封锁道路并对一户人家进行突袭。"
-    },
+    "random-event-046": {},
     "card-vice-city-flamingos-006": {
       "description": "在一个黄色盒子旁，靠近一个电箱。"
     },
@@ -3916,9 +3324,7 @@
     "weapon-spawn-035": {
       "description": "在脱轨的火车车厢内。"
     },
-    "safe-051": {
-      "description": "在房子里，靠近卧室。"
-    },
+    "safe-051": {},
     "card-delights-011": {
       "description": "在流浪汉旁边的门廊锁箱中。"
     },
@@ -3976,9 +3382,7 @@
     "random-event-066": {
       "description": "在高速公路上行驶时看到一架拖着黑烟的小型飞机跟随其后。追踪它直到它在附近的山坡上坠毁。"
     },
-    "standout-vehicle-106": {
-      "description": "埃米利奥车库中的一辆普里恩科莱克托变体车型。"
-    },
+    "standout-vehicle-106": {},
     "card-liberty-city-penetrators-005": {
       "description": "一辆报废的白色皮卡车旁的黄色箱子里面。"
     },
@@ -3988,9 +3392,7 @@
     "random-event-067": {
       "description": "一名男子站在他的皮卡引擎盖上与你谈论不明飞行物。可能在附近的 UFO 遭遇事件后才会出现。"
     },
-    "safe-052": {
-      "description": "密码就在收藏卡片下方。"
-    },
+    "safe-052": {},
     "ahol-street-art-004": {
       "description": "阿霍尔街头艺术的一部分。"
     },
@@ -4099,9 +3501,7 @@
     "meditation-007": {
       "description": "在卡拉加国家公园，一座俯瞰矿山的塔楼悬崖边，卡拉加水库以北。以杰森和露西娅的身份各进行一次冥想。"
     },
-    "meditation-008": {
-      "description": "塔尔拉科西北方，河流上俯瞰瀑布处。以杰森和露西娅的身份各进行一次冥想。"
-    },
+    "meditation-008": {},
     "meditation-009": {
       "description": "在韦宁沙德东边的海滩岩石突出部上。以杰森和露西娅的身份各进行一次冥想。"
     },
@@ -4126,18 +3526,14 @@
     "card-liberty-city-penetrators-007": {
       "description": "在一个盒子里面。"
     },
-    "random-event-076": {
-      "description": "一名穿着美人鱼尾巴的人躺在海滩上直播。他允许至少拍摄 2 张自拍；多拍几张会有惊喜。"
-    },
+    "random-event-076": {},
     "hidden-package-047": {
       "description": "在 Keyline Paint Shop 内部的公告栏旁边的一个箱子里。"
     },
     "random-event-077": {
       "description": "一座由木材和植物制成的部落雕像，涂有鲜艳的颜色。"
     },
-    "safe-053": {
-      "description": "安全代码：7869。"
-    },
+    "safe-053": {},
     "collectible-card-116": {
       "description": "挂在墙上。"
     },
@@ -4225,9 +3621,7 @@
     "card-vice-city-flamingos-012": {
       "description": "房屋旁边的黄色箱子里。"
     },
-    "hidden-package-049": {
-      "description": "窗户下方地板上。你看到的东西不会让你喜欢。"
-    },
+    "hidden-package-049": {},
     "card-vice-city-flamingos-013": {
       "description": "棒球棍旁边。"
     },
@@ -4327,9 +3721,7 @@
     "random-event-089": {
       "description": "你被注射镇静剂后醒来在一个储物容器中，必须为生存而战。"
     },
-    "safe-055": {
-      "description": "安全代码：4242。"
-    },
+    "safe-055": {},
     "fishing-036": {
       "description": "Cal 钓鱼任务的一部分。"
     },
@@ -4381,9 +3773,7 @@
     "weapon-spawn-049": {
       "description": "在一箱莫洛托夫鸡尾酒炸弹中。"
     },
-    "standout-vehicle-115": {
-      "description": "在满是油漆的房屋前。"
-    },
+    "standout-vehicle-115": {},
     "standout-vehicle-116": {
       "description": "车库里的漂移专用版 Elegy。"
     },
@@ -4396,12 +3786,8 @@
     "ahol-street-art-007": {
       "description": "通往房屋的楼梯前，道路一侧。"
     },
-    "safe-056": {
-      "description": "爬上废弃房屋，穿过屋顶的洞。"
-    },
-    "safe-057": {
-      "description": "在沉船内部。"
-    },
+    "safe-056": {},
+    "safe-057": {},
     "ahol-street-art-008": {
       "description": "道路汇入停车场的拐角处。"
     },
@@ -4528,9 +3914,7 @@
     "meteorite-034": {
       "description": "在码头下方。"
     },
-    "standout-vehicle-121": {
-      "description": "一辆独特的青绿色复古热棒车，带有黑色火焰贴纸，来自 DriveShaft Famous 系列。"
-    },
+    "standout-vehicle-121": {},
     "hidden-package-054": {
       "description": "在码头下方。"
     },
@@ -4612,9 +3996,7 @@
     "card-right-wing-011": {
       "description": "在沙发上。"
     },
-    "vehicle-request-017": {
-      "description": "在停车场内。"
-    },
+    "vehicle-request-017": {},
     "hidden-package-058": {
       "description": "在被废弃的火车车厢内（入口处的沙发椅）：毒品，大麻位于其旁边的建筑物角落处。"
     },
@@ -4711,9 +4093,7 @@
     "random-event-116": {
       "description": "一名前 Final Chapter 成员正遭受殴打和威胁。帮助他并解开他即可完成任务。"
     },
-    "random-event-117": {
-      "description": "偷听一对刚刚结婚的情侣的对话。"
-    },
+    "random-event-117": {},
     "random-event-122": {
       "description": "代码：00-00-02。"
     },
@@ -4873,9 +4253,7 @@
     "ahol-street-art-031": {
       "description": "在 VCA 角落，由电线杆支撑着。"
     },
-    "hidden-package-061": {
-      "description": "药片（$260）在后卧室，另一套在后浴室。"
-    },
+    "hidden-package-061": {},
     "yellow-loot-box-001": {
       "description": "随机物品（卡片、现金、珠宝等）。在未建成的建筑物顶部，发电机旁边。"
     },
@@ -4900,9 +4278,7 @@
     "hidden-package-062": {
       "description": "在商店储藏室。"
     },
-    "standout-vehicle-128": {
-      "description": "纯金，位于车库内两艘金色摩托艇旁。需要钥匙克隆器，并配有标准追踪器。"
-    },
+    "standout-vehicle-128": {},
     "magazine-053": {
       "description": "二楼顶部。"
     },
@@ -5026,9 +4402,7 @@
     "yellow-loot-box-019": {
       "description": "随机物品（一张卡片、现金、珠宝等）。一个黄色的电话亭。一名成员发现了 Delord Nathan Alford 的卡片。"
     },
-    "standout-vehicle-130": {
-      "description": "在车库里。"
-    },
+    "standout-vehicle-130": {},
     "hidden-package-070": {
       "description": "在路边的小洞穴里。"
     },
@@ -5050,9 +4424,7 @@
     "magazine-058": {
       "description": "在酒吧角落，逃离杰森家时（第一章）。"
     },
-    "random-event-135": {
-      "description": "一群人正在观看 ATV 表演特技跳跃，并邀请你参与参加：有人向你挑战，让你跳越补给站建筑以换取$500。"
-    },
+    "random-event-135": {},
     "luxury-watch-003": {
       "description": "在卧室里，床对面的梳妆台上。"
     },
@@ -5071,9 +4443,7 @@
     "vehicle-spawn-029": {
       "description": "法拉利风格的复制品。"
     },
-    "safe-058": {
-      "description": "代码：9790。"
-    },
+    "safe-058": {},
     "yellow-loot-box-003": {
       "description": "随机物品（卡片、现金、珠宝等）。在主建筑左侧门内。"
     },
@@ -5119,15 +4489,11 @@
     "magazine-063": {
       "description": "收银机旁边的书架上的杂志：¡Bombazo!、Special Friends Force 和 Body Copy（与杰森家的那本相同）。"
     },
-    "standout-vehicle-140": {
-      "description": "金色佩加西托罗斯。"
-    },
+    "standout-vehicle-140": {},
     "random-event-139": {
       "description": "一名女子在快餐店窗口抱怨奶酪。"
     },
-    "weapon-spawn-062": {
-      "description": "门附近有一把独特的冲锋枪。"
-    },
+    "weapon-spawn-062": {},
     "card-backyard-wrestling-016": {
       "description": "一名成员获得了金钱，另一名成员获得了一张后院摔跤卡片：丹尼·麦克林。"
     },
@@ -5248,9 +4614,7 @@
     "card-liberty-city-penetrators-014": {
       "description": "在屋顶上，靠近食品手推车爬梯子处。"
     },
-    "safe-060": {
-      "description": "在游戏室中。"
-    },
+    "safe-060": {},
     "weapon-spawn-067": {
       "description": "进入房子并搜索烤箱。"
     },
@@ -5263,9 +4627,7 @@
     "weapon-spawn-068": {
       "description": "在一个金属盒子里面。"
     },
-    "standout-vehicle-141": {
-      "description": "位于停车场二楼的中部区域。"
-    },
+    "standout-vehicle-141": {},
     "safe-061": {
       "description": "听鹦鹉的话去检查发电机：在它身后有一道墙上的通风口。"
     },
@@ -5449,9 +4811,7 @@
     "parachuting-004": {
       "description": "位于塔楼顶部。"
     },
-    "luxury-watch-006": {
-      "description": "在一个保龄球馆的后房间里。"
-    },
+    "luxury-watch-006": {},
     "random-event-160": {
       "description": "一群活动人士在高速公路上抗议，要求释放一只北极熊。"
     },
@@ -5593,9 +4953,7 @@
     "standout-vehicle-145": {
       "description": "在车库内，靠近台球桌。"
     },
-    "standout-vehicle-146": {
-      "description": "停在院子里。"
-    },
+    "standout-vehicle-146": {},
     "meteorite-048": {
       "description": "在办公室内，台球桌旁。"
     },
@@ -5674,9 +5032,7 @@
     "card-los-santos-panic-013": {
       "description": "在汽车旅馆：按住 L3 和 R3 以接收信号，进入室内并将浴室里的那个人给你的代码（4242）输入保险箱。"
     },
-    "random-event-173": {
-      "description": "三辆或四辆警车及一支防暴队突袭该建筑。"
-    },
+    "random-event-173": {},
     "hidden-package-079": {
       "description": "一名守卫俯身越过栏杆附近有一个大箱子。里面装有可卡因。"
     },
@@ -5749,9 +5105,7 @@
     "yellow-loot-box-063": {
       "description": "随机物品（卡片、现金、珠宝等）。一名成员在此发现了卢克·X 的卡片（后院摔跤）。在闪电 FM 建筑屋顶上的应急电话亭内。"
     },
-    "random-event-176": {
-      "description": "一名男子开枪击倒对手并逃跑。"
-    },
+    "random-event-176": {},
     "magazine-070": {
       "description": "柜台左侧杂志架上。"
     },
@@ -5791,9 +5145,7 @@
     "random-event-180": {
       "description": "一名吸毒男子在便利店持刀挟持了他的朋友。"
     },
-    "safe-062": {
-      "description": "在屋内；需要密码。"
-    },
+    "safe-062": {},
     "yellow-loot-box-069": {
       "description": "随机物品（卡片、现金、珠宝等）。"
     },
@@ -5917,36 +5269,24 @@
     "unique-weapon-010": {
       "description": "独特双管霰弹枪，位于 Bonanza 沿海公路旁一处泥石流处蓝色卡车的后备箱里。攀爬岸边到达它。"
     },
-    "unique-weapon-011": {
-      "description": "独特微型冲锋手枪，位于 Ocean Beach Shore Drive 旁的 Sunlite Motel 二楼房间地板上。走红色雨篷下的楼梯：它在右侧溅满血迹的房间内。"
-    },
+    "unique-weapon-011": {},
     "unique-weapon-012": {
       "description": "独特突击步枪，就在 North Mariana County Big Pine 的一个掩体内部。从西南侧进入：它靠在后方左侧的木箱上。"
     },
     "unique-weapon-013": {
       "description": "独特运动狙击步枪，位于 Kalaga Reservoir Lummox County 东侧树林里一处小型狩猎平台下方的地面上，地点为一起狩猎事故现场。"
     },
-    "unique-weapon-014": {
-      "description": "独特先进狙击步枪，位于 Northside Ave Washington Beach Aichi Condominiums 屋顶的最顶端。"
-    },
-    "unique-weapon-015": {
-      "description": "独特狙击步枪，位于 Northside Ave Washington Beach 最高建筑（带直升机停机坪的摩天大楼）屋顶西北边缘处。"
-    },
-    "unique-weapon-016": {
-      "description": "独特狙击步枪，位于 Vice Beach Washington Beach 两间医院之间的一座摩天大楼顶部。"
-    },
+    "unique-weapon-014": {},
+    "unique-weapon-015": {},
+    "unique-weapon-016": {},
     "unique-weapon-017": {
       "description": "独特武器，位于存放 Cockroach Xtreme 556 的同一车库内。"
     },
-    "unique-weapon-018": {
-      "description": "独特武器，位于 Lake Tallaloko 西岸一座小屋的上层，锁门之后。"
-    },
+    "unique-weapon-018": {},
     "unique-weapon-019": {
       "description": "独特武器，位于 Saint Attaway Islands 以北的一处水下峡谷底部，卡在海底鲨鱼笼旁。"
     },
-    "unique-weapon-020": {
-      "description": "独特武器，位于 Port Vice City 货运岛的北端，黄色集装箱旁边。"
-    },
+    "unique-weapon-020": {},
     "unique-weapon-021": {
       "description": "独特武器，位于 Bobcat Bight 和 Bobcat Key 之间的西部海滩上，半淹没的坦克旁。"
     },
@@ -6037,9 +5377,7 @@
     "luxury-watch-010": {
       "description": "在上楼卧室的桌子上。"
     },
-    "magazine-072": {
-      "description": "在 Andy 车库的桌子上。"
-    },
+    "magazine-072": {},
     "yellow-loot-box-081": {
       "description": "在车库内。"
     },
@@ -6094,9 +5432,7 @@
     "random-event-188": {
       "description": "一名瘾君子因未付债务被赶出陷阱屋，这提供了一个抢劫该地点的机会。"
     },
-    "hidden-package-095": {
-      "description": "踢或击打邮箱以打开它。聚焦模式会显示其位置。"
-    },
+    "hidden-package-095": {},
     "weapon-spawn-085": {
       "description": "在建筑物的顶层中间位置。"
     },
@@ -6292,9 +5628,7 @@
     "meteorite-055": {
       "description": "在水边附近。"
     },
-    "safe-071": {
-      "description": "船上的加固保险柜。"
-    },
+    "safe-071": {},
     "yellow-loot-box-107": {
       "description": "在屋顶上。"
     },
@@ -6304,9 +5638,7 @@
     "hidden-package-104": {
       "description": "蓝黄小屋前门左侧：大麻袋。"
     },
-    "hidden-package-105": {
-      "description": "房屋侧面的地下室：下去查看一下。"
-    },
+    "hidden-package-105": {},
     "weapon-spawn-091": {
       "description": "在建筑物侧面：砸开箱子以获取几瓶 Molotov 鸡尾酒。"
     },
@@ -6526,9 +5858,7 @@
     "meteorite-062": {
       "description": "在岩石半岛的尖端，藏在一个半掩埋在水泥管下。"
     },
-    "standout-vehicle-290": {
-      "description": "套装：赛车；赛道就绪的 Grotti Itali RSX，带有赛车涂装。发现于 Gelhorn 国际赛道。一名成员在此从一辆回收卡车的后部发现了它。"
-    },
+    "standout-vehicle-290": {},
     "yellow-loot-box-128": {
       "description": "在酒店屋顶上。一名成员在里面找到了现金。"
     },
@@ -6577,69 +5907,41 @@
     "standout-vehicle-153": {
       "description": "套装：Mudder；一辆独一无二的 Vapid Marshall，拥有鲜艳的自定义涂装，发现于 Mount Kalaga National Park（卡拉加山国家公园）的一座谷仓内。"
     },
-    "standout-vehicle-154": {
-      "description": "套装：All-Terrain；Maibatsu Caddy 经过独特改装以应对崎岖地形并配有定制外观。发现在 Moreau 一家汽车旅馆外。"
-    },
-    "standout-vehicle-155": {
-      "description": "套装：All-Terrain；一辆独一无二的 Western Zombie Bobber，发现于 Mount Kalaga 附近的一座小屋外。配备了超厚轮胎以适应越野驾驶。"
-    },
-    "standout-vehicle-156": {
-      "description": "套装：DriveShaft Famous；严重生锈的'69 Bravado Gauntlet Custom。一件家族遗物，发现在 Grayson 的 Sid Thompson 家中。"
-    },
-    "standout-vehicle-157": {
-      "description": "套装：Chopper；一辆外观独特的绿色 Western Zombie Bobber。发现于 Grayson 一处住宅后方。"
-    },
+    "standout-vehicle-154": {},
+    "standout-vehicle-155": {},
+    "standout-vehicle-156": {},
+    "standout-vehicle-157": {},
     "standout-vehicle-158": {
       "description": "套装：Demolition Derby；'81 Declasse Walton，外形阴森恐怖。发现于一座位于 Grayson 的房屋后部。"
     },
-    "standout-vehicle-159": {
-      "description": "套装：Chopper；一辆外观独特、独一无二的 LCC Avaris，配有定制涂装。发现在 Millport 一家酒吧外。"
-    },
+    "standout-vehicle-159": {},
     "standout-vehicle-160": {
       "description": "套装：DriveShaft Famous；'79 Bravado Youga XL，拥有自定义涂装。由 Jillian Jones 收藏于其位于 Millport 的住所中，并经历了大量使用。"
     },
     "standout-vehicle-161": {
       "description": "套装：Hot Rods；一辆独一无二的'55 Declasse Bobcat 500，经过改装赛车改造并具有独特外观，发现于 North Leonard County（北伦纳德县）的一座牧场外。"
     },
-    "standout-vehicle-162": {
-      "description": "套装：Retro；一辆独一无二、拥有独特涂装的 Bottcher Duster。发现在 North Kelly County（北凯利县）的一处机场内。"
-    },
-    "standout-vehicle-163": {
-      "description": "套装：Swamp Style；Maibatsu Boomazoom 经过改装以适应丛林战争。发现于 Manifest Canyon（曼尼费斯特峡谷）的一条徒步小径旁。"
-    },
-    "standout-vehicle-164": {
-      "description": "套装：莱奥尼达人；难以错过的马伊巴茨卡迪，装饰着巨大的气球。发现于哈尔斯山国家俱乐部的车库中。"
-    },
-    "standout-vehicle-165": {
-      "description": "套装：过度炫富；定制版本菲克特·杜布斯塔，存放于弗雷迪的掩体中，以备社会崩溃之用。"
-    },
-    "standout-vehicle-166": {
-      "description": "套装：莱奥尼达人；外观华丽的马伊巴茨卡迪，拥有独特涂装和超大轮毂。发现于哈尔斯山国家俱乐部。"
-    },
+    "standout-vehicle-162": {},
+    "standout-vehicle-163": {},
+    "standout-vehicle-164": {},
+    "standout-vehicle-165": {},
+    "standout-vehicle-166": {},
     "standout-vehicle-167": {
       "description": "套装：泥泞行者；限量版瓦皮德·玛尔什，配有鲜艳的定制车身图案，发现于卡拉加山的国家公园谷仓中。"
     },
-    "standout-vehicle-168": {
-      "description": "套装：名望追逐者；马伊巴茨·桑切斯，采用卡普里市野狗的车身涂装。发现于韦宁沙斯的越野赛道上。"
-    },
-    "standout-vehicle-169": {
-      "description": "套装：过度炫富；限量版马伊巴茨卡迪，拥有闪亮的金色涂装。发现于哈尔斯山国家俱乐部。"
-    },
+    "standout-vehicle-168": {},
+    "standout-vehicle-169": {},
     "standout-vehicle-170": {
       "description": "套装：赛车车款；改装用于比赛的'72 年德克拉斯·皮卡多尔。发现于南凯利县谷仓中。"
     },
     "standout-vehicle-171": {
       "description": "套装：莱奥尼达人；使用痕迹明显的'78 年奥斯普雷·杰里，显示出性冒险的迹象。发现于沃森湾的房车公园内。"
     },
-    "standout-vehicle-172": {
-      "description": "套装：赛车车款；定制涂装的马伊巴茨·潘努布拉，已准备就绪用于赛道比赛。发现于安布罗西亚赛道上。"
-    },
+    "standout-vehicle-172": {},
     "standout-vehicle-173": {
       "description": "套装：赛车车款；瓦皮德·多米纳托尔 ASP 经过优化以适合赛车运动，并配有爱国主题涂装。发现于安布罗西亚赛道公园内。"
     },
-    "standout-vehicle-174": {
-      "description": "套装：爱国者；限量版鲁格勒·罗德，为支持埃琳·亨肖竞选安布罗西亚市长而代言。发现于莱奥尼达湖上。"
-    },
+    "standout-vehicle-174": {},
     "standout-vehicle-175": {
       "description": "套装：莱奥尼达人；独特的马伊巴茨·桑切斯，由狂战士赠送，以表彰其完成特技跳跃并为品牌做广告。"
     },
@@ -6652,12 +5954,8 @@
     "standout-vehicle-178": {
       "description": "套装：拆车大赛；'92 年威尔拉德·格鲁斯改装用于拆除比赛，发现于安布罗西亚的车库中。"
     },
-    "standout-vehicle-179": {
-      "description": "套装：爱国者；独特的爱国主题希茨乌·斯卡沃，由科尔与协会公司保管在格尔霍恩港的码头内。"
-    },
-    "standout-vehicle-180": {
-      "description": "套装：直升机；LCC Avarus，悬挂最终篇章旗帜。停放在 Ambrosia 郊区住宅外。"
-    },
+    "standout-vehicle-179": {},
+    "standout-vehicle-180": {},
     "standout-vehicle-181": {
       "description": "套装：改装热棒车；'68 Classique Stallion，发现于 Waning Sands 的车库内。经过改装，配备外露发动机和增压器。"
     },
@@ -6667,102 +5965,54 @@
     "standout-vehicle-183": {
       "description": "套装：爱国者主题；定制 Bravado Dorado，拥有独特的车顶涂装方案，发现于 Ambrosia 的一家洗车店。"
     },
-    "standout-vehicle-184": {
-      "description": "套装：复古风格；Lapwing Mallard，由 Kyle McKittrick 用于清理作物灰尘。发现于其位于 Frogswater 的农场。"
-    },
+    "standout-vehicle-184": {},
     "standout-vehicle-185": {
       "description": "套装：拆车大赛主题；'84 Karin Rebel，经过加固以承受更多撞击，发现于一辆停放在 Ambrosia 的车厢内。"
     },
     "standout-vehicle-186": {
       "description": "套装：爱国者主题；独一无二的 Vapid Caracara 4x4，采用鲜艳的星条旗涂装方案。停放于 Allied Crystal（Ambrosia）。"
     },
-    "standout-vehicle-187": {
-      "description": "套装：Leonida Man 系列；定制 Maibatsu Boomazoom，外形类似低底盘车。发现停放在 Dwindle Wood。"
-    },
+    "standout-vehicle-187": {},
     "standout-vehicle-188": {
       "description": "套装：爱国者主题；标志性的 '81 JoBuilt Phantom Custom，拥有定制的星条旗涂装方案。发现于 Allied Crystal（Ambrosia）。"
     },
-    "standout-vehicle-189": {
-      "description": "套装：Leonida Man 系列；经过深度改装的 Maibatsu Caddy，配备升高悬挂和 XL 轮毂。发现停放在 Dwindle Wood Retirement Community。"
-    },
-    "standout-vehicle-190": {
-      "description": "套装：踏板动力主题；定制 Del Perro Erode，采用闪亮的蓝色涂装。发现于 Port Gellhorn 某商店的后部区域。"
-    },
-    "standout-vehicle-191": {
-      "description": "套装：Leonida Man 系列；独一无二的 Maibatsu Boomazoom，经过 Donk 改装。发现停放在 Vice Beach 的海岸边。"
-    },
-    "standout-vehicle-192": {
-      "description": "套装：Leonida Man 系列；Maibatsu Caddy，外形类似低底盘车，拥有定制涂装和 Swangaz（摇摆装置）。发现停放在 Dwindle Wood 的一处住宅外。"
-    },
-    "standout-vehicle-193": {
-      "description": "套装：爱国者主题；不寻常的 Maibatsu Caddy，采用鲜艳的爱国主义风格涂装。发现停放于 Ambrosia 的一个跳蚤市场旁。"
-    },
-    "standout-vehicle-194": {
-      "description": "套装：Girlypop（少女风）系列；粉色 Maibatsu Caddy，配备定制轮毂和深色挡风玻璃。停放在 Waning Sands 的一处郊区住宅外。"
-    },
-    "standout-vehicle-195": {
-      "description": "套装：Race Bikes（赛车摩托车）系列；经过改装的 Maibatsu Sanchez，专为性能优化。原属于一名在 Waning Sands 发现的谋杀受害者。"
-    },
-    "standout-vehicle-196": {
-      "description": "套装：Blinged Up；Ascot Paragon，采用醒目的玫瑰金涂装。发现于 Waning Sands 的一处大型地产外。"
-    },
-    "standout-vehicle-197": {
-      "description": "套装：Ultra-Luxe；Cecilia（Cellerica 组织首领）拥有的 Buckingham Shamal。品味高雅且优雅。"
-    },
-    "standout-vehicle-198": {
-      "description": "套装：Girlypop；'59 Albany Devanity，采用时尚定制涂装。停放在 Waning Sands 一处大型地产的车库内。"
-    },
+    "standout-vehicle-189": {},
+    "standout-vehicle-190": {},
+    "standout-vehicle-191": {},
+    "standout-vehicle-192": {},
+    "standout-vehicle-193": {},
+    "standout-vehicle-194": {},
+    "standout-vehicle-195": {},
+    "standout-vehicle-196": {},
+    "standout-vehicle-197": {},
+    "standout-vehicle-198": {},
     "standout-vehicle-199": {
       "description": "套装：Retro；Custom Lapwing Mallard，采用闪耀银色涂装。发现于 Wild Hog Point 的一个机库中。"
     },
-    "standout-vehicle-200": {
-      "description": "套装：Street Racer；Custom Emperor Sultan。Moses Watkins 为协助其汽车生意而赠送的礼物。"
-    },
+    "standout-vehicle-200": {},
     "standout-vehicle-201": {
       "description": "套装：Ultra-Luxe；豪华装修的 Buckingham Jubilee，发现于 Leaf Links 的一座巨型豪宅内。"
     },
     "standout-vehicle-202": {
       "description": "套装：Girlypop；独特的 Übermacht APOC，采用闪亮定制涂装，发现于 Belville 的一处郊区住宅中。"
     },
-    "standout-vehicle-203": {
-      "description": "套装：Retro；Sal（一位年长的义警）拥有的 Custom '65 Dundreary Chino。为协助其对抗 Kolts 的战争而赠送的礼物。"
-    },
-    "standout-vehicle-204": {
-      "description": "套装：Stock Car；Vapid Dominator，发现于 Gellhorn International Raceway。经过改装用于赛道竞速，采用虹彩涂装。"
-    },
-    "standout-vehicle-205": {
-      "description": "套装：Blinged Up；奢华大气的 Benefactor Dubsta，拥有引人注目的红金配色设计。发现于 Leaf Links 一处大型地产的车库内。"
-    },
-    "standout-vehicle-206": {
-      "description": "套装：Blinged Up；Gallivanter Baller ST-D，配备 XL 金色轮毂。发现于 Washington Beach 的一座豪华公寓楼旁。"
-    },
+    "standout-vehicle-203": {},
+    "standout-vehicle-204": {},
+    "standout-vehicle-205": {},
+    "standout-vehicle-206": {},
     "standout-vehicle-207": {
       "description": "套装：Swamp Style；定制改装的 Airgator Airboat 09，带有引人注目的火焰图案贴纸。发现于 Buckskin Swamp 的一个码头处。"
     },
-    "standout-vehicle-208": {
-      "description": "套装：Race Bikes；Dinka Double-T，采用独特设计且已准备就绪用于赛道竞速，停放在 Stockyard 的 Sound4Sound 录音棚附近。"
-    },
-    "standout-vehicle-209": {
-      "description": "套装：Hot Rods；复古风格的 Western Zombie Bobber，配备双排气管，发现于 Washington Beach 的一个停车场内。"
-    },
-    "standout-vehicle-210": {
-      "description": "套装：Clout Chaser；Vice City rapper DWNPLY 拥有的 Benefactor Schutzen。发现于 Stockyard 一家 Pay 'n' Spray 店外。"
-    },
-    "standout-vehicle-211": {
-      "description": "套装：Hot Rods；经过热棒改装并拥有专属涂装的 Western Sovereign 107，发现于 La Perle 的一个车库内。"
-    },
-    "standout-vehicle-212": {
-      "description": "套装：超豪华"
-    },
+    "standout-vehicle-208": {},
+    "standout-vehicle-209": {},
+    "standout-vehicle-210": {},
+    "standout-vehicle-211": {},
+    "standout-vehicle-212": {},
     "standout-vehicle-213": {
       "description": "套装：沼泽风格；Airgator 气垫船 09，广告 Kowaachobee 原住民村庄。发现于 Buckskin Swamp 的观景台。"
     },
-    "standout-vehicle-214": {
-      "description": "套装：艺术品；引人注目的'81 Declasse Walton，覆盖海地民间艺术。在 La Perle 的一家加油站被发现。"
-    },
-    "standout-vehicle-215": {
-      "description": "套装：超豪华；独特的 Piccia Furia，设计引人注目，由 Y Hotel 的一位客人拥有。"
-    },
+    "standout-vehicle-214": {},
+    "standout-vehicle-215": {},
     "standout-vehicle-216": {
       "description": "套装：撕裂与粉碎；'65 Vapid Dominator，配备现代升级和哑光漆面。在 Balsero 停车场被发现。"
     },
@@ -6772,63 +6022,31 @@
     "standout-vehicle-218": {
       "description": "套装：沼泽风格；爱国 Airgator 气垫船 09，装载着鳄鱼尸体。在 Swampy Sal's 外的水域发现。"
     },
-    "standout-vehicle-219": {
-      "description": "套装：艺术品；独特的 Calder Dibnah，采用彩色波普艺术涂装定制。停靠在 Rialto Islands。"
-    },
-    "standout-vehicle-220": {
-      "description": "套装：沼泽风格；独特的 Maibatsu Caddy，丛林迷彩涂装，装饰有美国国旗。在 Buckskin Swamp 的一座小屋旁发现。"
-    },
-    "standout-vehicle-221": {
-      "description": "套装：Leonida Man；独一无二的 Dinka Chavos XS，DIY 喷漆作业。停在 La Perle 一栋公寓楼外。"
-    },
-    "standout-vehicle-222": {
-      "description": "套装：沼泽风格；Swampy Sal's 员工使用的 Maibatsu Caddy，改装用于越野驾驶。"
-    },
+    "standout-vehicle-219": {},
+    "standout-vehicle-220": {},
+    "standout-vehicle-221": {},
+    "standout-vehicle-222": {},
     "standout-vehicle-223": {
       "description": "套装：街头赛车者；特殊 GTA+ 奖励。"
     },
-    "standout-vehicle-224": {
-      "description": "套装：超豪华；定制改装的 Grotti Itali RSX，具有独特的意大利设计，在 Rialto Islands 的一座豪华别墅处发现。"
-    },
-    "standout-vehicle-225": {
-      "description": "套装：Donks；由'98 Vapid Stanier 组装而成的 Donk，配备 XL 轮毂和珍珠漆面。停在 La Perle 一家商店外。"
-    },
-    "standout-vehicle-226": {
-      "description": "套装：Blinged Up；不寻常的金色 Maibatsu Boomazoom，在 Rialto Islands 的一座豪宅外发现。"
-    },
-    "standout-vehicle-227": {
-      "description": "套装：Donks；由'81 Declasse Walton 制成的 Donk，具有珍珠漆面和金色装饰条，在 Rockridge 停车场被发现。"
-    },
+    "standout-vehicle-224": {},
+    "standout-vehicle-225": {},
+    "standout-vehicle-226": {},
+    "standout-vehicle-227": {},
     "standout-vehicle-228": {
       "description": "套装：低底盘车；由'72 年 Declasse Picador 改装而成的定制低底盘车，发现于 Ocean Beach 的停车场。"
     },
-    "standout-vehicle-229": {
-      "description": "套装：Girlypop；带有亮粉色点缀的 Pfister Astron。发现于 Belville 某住宅的车库内。"
-    },
-    "standout-vehicle-230": {
-      "description": "套装：Girlypop；经过亮粉色改装的 Pfister Growler。停放在 Rialto Islands 上富裕住宅的车库中。"
-    },
-    "standout-vehicle-231": {
-      "description": "套装：街头赛车手；准备参赛的光泽'90 Annis Elegy，发现于 Ocean Beach 某公寓楼后方。"
-    },
-    "standout-vehicle-232": {
-      "description": "套装：街头赛车手；经过改装用于街头赛车的独特 Übermacht Cypher（引擎外露）。发现于 Crosstown 的车库内。"
-    },
-    "standout-vehicle-233": {
-      "description": "套装：街头赛车手；拥有定制车漆、按赛车规格改装的 Vapid Dominator。发现于 Rockridge 的停车场中。"
-    },
-    "standout-vehicle-234": {
-      "description": "套装：沼泽风格；Nagasaki Sea Sparrow 直升机，采用独特的沼泽主题配色方案。发现于 Buckskin Swamp 码头处。"
-    },
+    "standout-vehicle-229": {},
+    "standout-vehicle-230": {},
+    "standout-vehicle-231": {},
+    "standout-vehicle-232": {},
+    "standout-vehicle-233": {},
+    "standout-vehicle-234": {},
     "standout-vehicle-235": {
       "description": "套装：超豪华版；带有蜂巢设计的改装 Progen Emerus，发现于 Dolos Exotic Car Rental（多洛斯 exotic 汽车租赁公司）。"
     },
-    "standout-vehicle-236": {
-      "description": "套装：Girlypop；拥有华丽定制设计的 Pegassi Vitello。发现于 Dolos Exotic Car Rental（多洛斯 exotic 汽车租赁公司）内。"
-    },
-    "standout-vehicle-237": {
-      "description": "套装：DriveShaft Famous；风格化的 Western Sovereign 107，由 Gellhorn 居民 Hunter Bradley 精心改装。"
-    },
+    "standout-vehicle-236": {},
+    "standout-vehicle-237": {},
     "standout-vehicle-238": {
       "description": "套装：Topper；Brute Boxville，被 Grassrivers 甜品店用于送货服务。"
     },
@@ -6838,147 +6056,79 @@
     "standout-vehicle-240": {
       "description": "套装：奢华改装版；引人注目的 Pegassi Tempesta，发现于 Ocean Beach 一家餐厅外。"
     },
-    "standout-vehicle-241": {
-      "description": "套装：艺术品；独一无二的 Übermacht Cypher，采用鲜艳、受波普艺术启发的设计。发现于 Bayside（海湾区）的停车场内。"
-    },
+    "standout-vehicle-241": {},
     "standout-vehicle-242": {
       "description": "套装：赛车自行车；在 Starfish Island（海星岛）车库中发现的唯一一辆 Principe Alvino V1。配备闪耀的金属漆面。"
     },
-    "standout-vehicle-243": {
-      "description": "套装：Clout Chaser；Albany Cavalcade XL，用于推广 Vice City Narcos（罪恶都市黑帮）。发现于 Downtown（市中心）的停车场内。"
-    },
-    "standout-vehicle-244": {
-      "description": "套装：踏板动力；配备独特金色涂装的 Tuff BMX。发现于小古巴的一家 payday loans 商店后方。"
-    },
-    "standout-vehicle-245": {
-      "description": "套装：超豪华版；为劳尔量身定制的 Pegassi Tempesta，现已改装并采用全新配色方案。"
-    },
+    "standout-vehicle-243": {},
+    "standout-vehicle-244": {},
+    "standout-vehicle-245": {},
     "standout-vehicle-246": {
       "description": "套装：低底盘车；经典低底盘车，位于海洋海滩的一处犯罪现场。由'77 年 Albany Manana 改造而成。"
     },
     "standout-vehicle-247": {
       "description": "套装：少女风；定制 Maibatsu Boomazoom，加装大轮胎并采用引人注目的涂装方案。"
     },
-    "standout-vehicle-248": {
-      "description": "套装：超豪华版；独特的 Pegassi Vitello，配备定制配色方案，发现于星鱼岛丹泰·弗雷什的豪宅中。"
-    },
+    "standout-vehicle-248": {},
     "standout-vehicle-249": {
       "description": "套装：炫金风；'88 年 Pfister Comet，采用大胆的金白双色设计。发现于卡普里海岸的一座豪宅内。"
     },
-    "standout-vehicle-250": {
-      "description": "套装：超豪华版；令人印象深刻的 Benefactor Dubsta，位于星鱼岛的一处豪华住宅中。"
-    },
-    "standout-vehicle-251": {
-      "description": "套装：摩托车；定制 Western Nightblade，配备独特的绿色涂装，发现于萨尔顿仓库内。"
-    },
-    "standout-vehicle-252": {
-      "description": "套装：少女风；Maibatsu Penumbra，带有亮粉色点缀和底盘灯效。发现于卡普里的一家酒店停车场内。"
-    },
-    "standout-vehicle-253": {
-      "description": "套装：复古风；'61 年 Sirius Sungrazer，经过精心修复并采用优雅的定制配色方案。发现于卡普里一家古董店外。"
-    },
+    "standout-vehicle-250": {},
+    "standout-vehicle-251": {},
+    "standout-vehicle-252": {},
+    "standout-vehicle-253": {},
     "standout-vehicle-254": {
       "description": "套装：莱奥尼达人；配备额外加速的 Maibatsu Boomazoom，旨在提升竞技表现。发现于小古巴的一处车库内。"
     },
-    "standout-vehicle-255": {
-      "description": "套装：名望追逐者；属于成人娱乐公司 Booty Bang 的 Lapwing Nimbus。发现于 VCIA 机库内。"
-    },
-    "standout-vehicle-256": {
-      "description": "套装：怀旧风；Buckingham Shamal，覆盖着传奇摇滚乐队 Love Fist 的品牌标识。发现于 VCIA 机库内。"
-    },
+    "standout-vehicle-255": {},
+    "standout-vehicle-256": {},
     "standout-vehicle-257": {
       "description": "套装：撕裂与粉碎；改装的'70 年 Vapid Ganado，采用独特的车身涂装和裸露的空气滤清器。发现于一处靠近卡普里的住宅附近。"
     },
-    "standout-vehicle-258": {
-      "description": "套装：怀旧风；'74 年 Bravado Youga，描绘了一支长期活跃的苏格兰重金属乐队。发现于 VCIA 机库内。"
-    },
-    "standout-vehicle-259": {
-      "description": "套装：撕裂与粉碎"
-    },
-    "standout-vehicle-260": {
-      "description": "套装：爱国者"
-    },
-    "standout-vehicle-261": {
-      "description": "套装：复古"
-    },
-    "standout-vehicle-262": {
-      "description": "套装：复古"
-    },
-    "standout-vehicle-263": {
-      "description": "套装：全地形"
-    },
-    "standout-vehicle-264": {
-      "description": "套装：名流追逐者；Vapid Caracara 4x4，拥有独特的涂装广告 Capri City Jackals。发现于其家乡体育场内。"
-    },
-    "standout-vehicle-265": {
-      "description": "套装：超豪华；Buckingham Volatus，具有珍珠光泽的饰面，位于 Downtown New Quay Plaza 顶端。"
-    },
-    "standout-vehicle-266": {
-      "description": "套装：超豪华；独一无二的 Buckingham Volatus，拥有独特的海洋迷彩饰面，发现于 VCIA 机库内。"
-    },
+    "standout-vehicle-258": {},
+    "standout-vehicle-259": {},
+    "standout-vehicle-260": {},
+    "standout-vehicle-261": {},
+    "standout-vehicle-262": {},
+    "standout-vehicle-263": {},
+    "standout-vehicle-264": {},
+    "standout-vehicle-265": {},
+    "standout-vehicle-266": {},
     "standout-vehicle-267": {
       "description": "套装：Leonida Man；'84 Declasse Bobcat XL，装载着草坪火烈鸟。停放在 Belpoint 的巡林站旁。"
     },
-    "standout-vehicle-268": {
-      "description": "套装：超豪华"
-    },
-    "standout-vehicle-269": {
-      "description": "套装：过度改装；Übermacht FCR 1000，配有不寻常的金色边框和加厚轮胎。发现于 VCIA 拘留所内。"
-    },
-    "standout-vehicle-270": {
-      "description": "套装：Girlypop；优雅的 Calder CB69，拥有定制饰面。发现于 Tequesta 的码头旁。"
-    },
-    "standout-vehicle-271": {
-      "description": "套装：街头赛车手；Pegassi Tempesta，配有独特的自定义涂装。发现于 Tequesta Retreat 的一家酒店外。"
-    },
-    "standout-vehicle-272": {
-      "description": "套装：超豪华；引人注目的 Pfister Comet S2，属于一位房地产经纪人。发现于 Salton 一家汽车旅馆外。"
-    },
-    "standout-vehicle-273": {
-      "description": "套装：超豪华；设计独特的 Calder Dibnah，位于 Dalton Island 的码头旁。"
-    },
-    "standout-vehicle-274": {
-      "description": "套装：全地形；异常坚固的 Principe Esskey，专为越野改装并配有加厚轮胎。发现于 Southside 一家便利店内。"
-    },
-    "standout-vehicle-275": {
-      "description": "套装：名流追逐者；Albany Cavalcade XL，广告美国排名第一的情色网站。停放在 Peacock Estates 公司创始人家中。"
-    },
-    "standout-vehicle-276": {
-      "description": "套装：Mudder"
-    },
+    "standout-vehicle-268": {},
+    "standout-vehicle-269": {},
+    "standout-vehicle-270": {},
+    "standout-vehicle-271": {},
+    "standout-vehicle-272": {},
+    "standout-vehicle-273": {},
+    "standout-vehicle-274": {},
+    "standout-vehicle-275": {},
+    "standout-vehicle-276": {},
     "standout-vehicle-277": {
       "description": "套装：Leonida Man；一辆磨损严重的'78 年 Osprey Journey，显示出性冒险的痕迹。发现于 Watson Bay 的房车公园。"
     },
     "standout-vehicle-278": {
       "description": "套装：Ripped & Shredded；'77 Imponte Phoenix，改装了大型增压器和定制涂装。发现在 Watson Bay 的车库中。"
     },
-    "standout-vehicle-279": {
-      "description": "套装：Girlypop；一辆独特的 Nagasaki Street Blazer，拥有独一无二的涂装，发现停放在 Watson Bay 某栋房屋外。"
-    },
+    "standout-vehicle-279": {},
     "standout-vehicle-280": {
       "description": "套装：DriveShaft Famous；'78 Osprey Journey，里程数很高。发现在 Antigone Robertson 位于 Watson Bay 的住所中。"
     },
     "standout-vehicle-281": {
       "description": "套装：Fine Art；一辆'74 Bravado Youga，喷涂了鲜艳的花卉图案。发现于 Watson Bay 的房车公园。"
     },
-    "standout-vehicle-282": {
-      "description": "套装：Hot Rods；'56 Vapid Slamvan，配有显眼的增压器和独特涂装，发现在 Watson Bay 的海滨码头。"
-    },
+    "standout-vehicle-282": {},
     "standout-vehicle-283": {
       "description": "套装：Mudder；一辆独一无二的 Vapid Marshall，拥有鲜艳的定制车身图案，发现于 Mount Kalaga National Park 的谷仓中。"
     },
     "standout-vehicle-284": {
       "description": "套装：DriveShaft Famous；一辆不寻常的 Bravado Banshee，由 Emma Gary 改装并加固以适应越野赛道比赛。发现在 Hamlet 的废品场。"
     },
-    "standout-vehicle-285": {
-      "description": "套装：Law & Order；警用 Lure Predator L35P，遗失在 Watson Bay 的沼泽中。"
-    },
-    "standout-vehicle-286": {
-      "description": "套装：Girlypop；一辆引人注目的 Lapwing Mammatus，拥有定制设计和豪华内饰。发现在 Grassrivers 的机库内。"
-    },
-    "standout-vehicle-287": {
-      "description": "套装：Ripped & Shredded；'77 Imponte Phoenix，属于一名毒贩，被 Jason 和 Cal 从警用扣押车中偷走。"
-    },
+    "standout-vehicle-285": {},
+    "standout-vehicle-286": {},
+    "standout-vehicle-287": {},
     "random-event-203": {
       "description": "与 Pimple 和他的朋友一起进行靶场练习。"
     },
@@ -7042,9 +6192,7 @@
     "safe-080": {
       "description": "在屋内。代码：7448。另一名成员报告了密码 4138。"
     },
-    "safe-079": {
-      "description": "一名成员发现了一块手表和现金。"
-    },
+    "safe-079": {},
     "card-vice-city-narcos-015": {
       "description": "在屋内的冰箱上。"
     },
@@ -7063,9 +6211,7 @@
     "meteorite-064": {
       "description": "沿水下沟渠继续前行。"
     },
-    "hidden-package-118": {
-      "description": "$1,200 的可卡因位于唐尼沉船的后甲板舱门处。"
-    },
+    "hidden-package-118": {},
     "yellow-loot-box-140": {
       "description": "一名成员在屋内发现了珠宝。"
     },
@@ -7144,9 +6290,7 @@
     "yellow-loot-box-146": {
       "description": "在 Hillcroft Pasture 建筑墙上的黄色电话亭里。一名成员在此发现了 Skyla 卡。"
     },
-    "random-event-209": {
-      "description": "夜晚，Linda 敲门向 Chester 和 Shanese 发出关于他们吵闹音乐的最终警告。"
-    },
+    "random-event-209": {},
     "yellow-loot-box-147": {
       "description": "建筑物后面，两把椅子旁边。"
     },
@@ -7240,9 +6384,7 @@
     "yellow-loot-box-151": {
       "description": "汽油杂货店屋顶上。"
     },
-    "random-event-212": {
-      "description": "一名男子打赌你无法将他制服，并押注$1,000。完全将其制服后你可以搜刮这笔钱；若提前停止则可获得更多互动内容。"
-    },
+    "random-event-212": {},
     "magazine-083": {
       "description": "在泳池周围的地面上：扫描它即可获取露西亚发型。"
     },
@@ -7252,9 +6394,7 @@
     "card-backyard-wrestling-022": {
       "description": "蓝色移动厕所内。"
     },
-    "standout-vehicle-292": {
-      "description": "套装：街头赛车；定制'90 年安尼斯·埃勒吉，拥有独特设计，从卡普里岛的一个集装箱中回收而来。在建筑工地后部的黄色容器内：用车辆移动移动厕所和货箱，然后使用切割工具打开。"
-    },
+    "standout-vehicle-292": {},
     "yellow-loot-box-152": {
       "description": "堆满垃圾的杂物旁（带沙发）。"
     },
@@ -7480,9 +6620,7 @@
     "vehicle-spawn-055": {
       "description": "一辆非常珍贵的超级跑车，停在车库里。"
     },
-    "hidden-package-138": {
-      "description": "在南翼机库后方：走上楼梯，爬上美国国旗旁边的木箱到达办公室屋顶。床边的一个袋子内装有约 4,290 美元。"
-    },
+    "hidden-package-138": {},
     "meteorite-072": {
       "description": "在卡车事故现场后方的红色光晕处寻找它。"
     },
@@ -7702,9 +6840,7 @@
     "easter-egg-002": {
       "description": "一条巨蟒正在吞食一名渔妇；她掉落在地上的手机显示着她的最后一段视频。"
     },
-    "weapon-spawn-098": {
-      "description": "手雷、火箭发射器以及更多物品。"
-    },
+    "weapon-spawn-098": {},
     "hidden-package-135": {
       "description": "在岛屿的最顶端。只有一只火烈鸟。"
     },
@@ -7789,9 +6925,7 @@
     "card-legends-of-ratface-022": {
       "description": "在后花园里，位于狗屋（一座迷你豪宅）的顶部。"
     },
-    "scoop-container-033": {
-      "description": "里面停着一辆经典肌肉车。"
-    },
+    "scoop-container-033": {},
     "random-event-239": {
       "description": "一只嘴里叼着钱包的狂吠之犬带你找到一块价值不菲的手表。"
     },
@@ -7819,9 +6953,7 @@
     "random-event-242": {
       "description": "两个女孩请求搭车回家。"
     },
-    "random-event-243": {
-      "description": "两名穿着比基尼的女子抢劫当铺并掉入天花板下。帮助他们，然后你自己去抢吧。"
-    },
+    "random-event-243": {},
     "yellow-loot-box-198": {
       "description": "在后花园的泳池边。"
     },
@@ -7879,9 +7011,7 @@
     "easter-egg-006": {
       "description": "一座废弃工厂，拥有超自然秘密。"
     },
-    "random-event-250": {
-      "description": "帮派成员撞毁汽车并逃离警察，留下一个储物袋和一把独特枪支。"
-    },
+    "random-event-250": {},
     "random-event-251": {
       "description": "一名无家可归的女子试图偷车：帮助她或拒绝。"
     },
@@ -7945,9 +7075,7 @@
     "hidden-package-152": {
       "description": "楼下，两张病床之间。"
     },
-    "weapon-spawn-100": {
-      "description": "房子阳台上，笼子旁边。"
-    },
+    "weapon-spawn-100": {},
     "scoop-container-039": {
       "description": "壁炉后面的建筑物里。一名成员在这里发现了火箭弹药。"
     },
@@ -7990,9 +7118,7 @@
     "yellow-loot-box-212": {
       "description": "乘坐电梯到屋顶；它在左侧。"
     },
-    "random-event-256": {
-      "description": "连接 Port Gellhorn 所有尸体之间的点后，这里等待着一场神秘的遭遇。"
-    },
+    "random-event-256": {},
     "card-vice-city-manatees-019": {
       "description": "用液压搬运车移动托盘上的箱子以进入车库。"
     },
@@ -8029,9 +7155,7 @@
     "yellow-loot-box-215": {
       "description": "房屋外部，南墙旁。"
     },
-    "easter-egg-008": {
-      "description": "一个充满性玩偶的仓库。"
-    },
+    "easter-egg-008": {},
     "hidden-package-154": {
       "description": "小木屋旁边。"
     },
@@ -8152,9 +7276,7 @@
     "vehicle-request-018": {
       "description": "Wyman WAiNK 扫描：车库内。"
     },
-    "easter-egg-010": {
-      "description": "诡异的模特、自动开启的门、低语声以及建筑物内的灯光熄灭。"
-    },
+    "easter-egg-010": {},
     "hidden-package-156": {
       "description": "躺在海滩上。"
     },
@@ -8386,9 +7508,7 @@
     "yellow-loot-box-250": {
       "description": "斑马条纹建筑顶部。"
     },
-    "random-event-280": {
-      "description": "两名最终章节 MC 成员抢劫酒吧，并将一名员工从楼上窗户扔出。"
-    },
+    "random-event-280": {},
     "easter-egg-013": {
       "description": "一个可打开真实网站的二维码。"
     },
@@ -8566,9 +7686,7 @@
     "waink-curiosity-059": {
       "description": "井盖标记路径尽头：输入密码 85584013，拍摄电脑上的地址并检查所有物品。一名成员报告代码为 8554013。"
     },
-    "unique-weapon-071": {
-      "description": "在掩体中：再次按下按钮以打开设施中的一扇门，找到播放催眠图案的电视所在的房间并完成它。"
-    },
+    "unique-weapon-071": {},
     "scoop-container-055": {
       "description": "商店后方两座建筑之间。"
     },
@@ -8596,9 +7714,7 @@
     "hidden-package-167": {
       "description": "跳过筒仓旁边的围栏到托盘上；箱子在院子中间。"
     },
-    "yellow-loot-box-270": {
-      "description": "在一个蓝色箱子的下面。"
-    },
+    "yellow-loot-box-270": {},
     "card-vice-city-narcos-025": {
       "description": "在 The Ortega Rooms 酒店后屋顶的折叠椅子下。"
     },
@@ -8809,9 +7925,7 @@
     "random-event-306": {
       "description": "警察拦下一名醉驾者；走上前询问他们是否已处理妥当。"
     },
-    "safe-102": {
-      "description": "楼梯井入口处的台阶下方。"
-    },
+    "safe-102": {},
     "random-event-307": {
       "description": "一名看起来野性十足的男人正在吃鹿 carcass，身上散发着绿色臭味。靠近他时他会尖叫着逃进沼泽中。"
     },
@@ -8908,18 +8022,14 @@
     "meditation-011": {
       "description": "仅当第一次冥想（Jason 的房子）被跳过时：Lucia 随后给 Jason 发短信在此进行冥想；已解锁：第二章。"
     },
-    "unique-weapon-074": {
-      "description": "在保险柜附近的桌子上，位于 Pete 的使命《最后一英里》中。"
-    },
+    "unique-weapon-074": {},
     "meteorite-086": {
       "description": "搜索这座小岛，靠近岩石处。"
     },
     "meteorite-087": {
       "description": "在老漂流木树的树根下。"
     },
-    "random-event-315": {
-      "description": "与心灵感应者红日会面。"
-    },
+    "random-event-315": {},
     "random-event-317": {
       "description": "抢劫加油站（约 1,000 美元），并在里面发现一只笼子里的斯芬克斯猫：放它出来或留它原样均可。"
     },
@@ -9073,9 +8183,7 @@
     "random-event-330": {
       "description": "两名帮派成员试图抢劫你。"
     },
-    "yellow-loot-box-303": {
-      "description": "拖车浴室里的黑色保险箱。一名成员在其中发现了泰勒·布兰克卡片（《自由城渗透者》）。"
-    },
+    "yellow-loot-box-303": {},
     "weapon-spawn-108": {
       "description": "在谷仓内：移动附近的挖掘机上的容器以到达门。"
     },
@@ -9109,18 +8217,14 @@
     "vehicle-spawn-106": {
       "description": "需要钥匙复制器；它装有追踪器。"
     },
-    "easter-egg-020": {
-      "description": "另一只戴着帽子的成年鳄鱼藏在锁着的棚屋里。"
-    },
+    "easter-egg-020": {},
     "scoop-container-070": {
       "description": "只有一个装着现金的小黄盒子。"
     },
     "luxury-watch-028": {
       "description": "在男人使用 VR 的房子保险柜里。"
     },
-    "safe-105": {
-      "description": "在五楼办公室内。密码：2217。"
-    },
+    "safe-105": {},
     "random-event-334": {
       "description": "警察带走一个醉汉：你可以免费拿走他的车。"
     },
@@ -9175,9 +8279,7 @@
     "meteorite-092": {
       "description": "在水下设施 1 内的保险箱里。密码：80085。"
     },
-    "meteorite-093": {
-      "description": "水下设施 5 的其中一根柱子旁边。"
-    },
+    "meteorite-093": {},
     "easter-egg-023": {
       "description": "在一个黄色浮标下。"
     },
@@ -9190,15 +8292,11 @@
     "easter-egg-024": {
       "description": "在一个黄色浮标下。"
     },
-    "random-event-341": {
-      "description": "无家可归的人从历史悠久的火炮中吸食大麻。"
-    },
+    "random-event-341": {},
     "random-event-342": {
       "description": "当你停车时，有人试图偷你的车。"
     },
-    "scoop-container-075": {
-      "description": "吧台后面。"
-    },
+    "scoop-container-075": {},
     "scoop-container-076": {
       "description": "就在建筑工地正前方的船上。"
     },
@@ -9274,9 +8372,7 @@
     "yellow-loot-box-313": {
       "description": "一名成员在此找到了妮可卡片（Delights）。"
     },
-    "safe-106": {
-      "description": "代码：3476。"
-    },
+    "safe-106": {},
     "meteorite-095": {
       "description": "就在 WAiNK 点以西 (C0-B8 Engine)。"
     },
@@ -9307,12 +8403,8 @@
     "ahol-street-art-074": {
       "description": "高速公路下方。"
     },
-    "safe-108": {
-      "description": "代码：5107。"
-    },
-    "scoop-container-078": {
-      "description": "绕到枪支商店后面。一名成员在店内发现了一枚榴弹发射器。"
-    },
+    "safe-108": {},
+    "scoop-container-078": {},
     "cocaine-flamingo-005": {
       "description": "两只可卡因火烈鸟。"
     },
@@ -9388,9 +8480,7 @@
     "random-event-357": {
       "description": "警察追捕一名穿着狐狸服装的男子：给他搭便车去他的帮派据点。"
     },
-    "scoop-container-081": {
-      "description": "一名成员在里面发现了 332 美元。"
-    },
+    "scoop-container-081": {},
     "random-event-358": {
       "description": "威胁他，他会告诉你走廊里有一个保险箱。"
     },
@@ -9556,9 +8646,7 @@
     "scoop-container-083": {
       "description": "在大白楼右侧，围栏围起来的院子里，红色容器旁边。"
     },
-    "meteorite-097": {
-      "description": "深海之下。"
-    },
+    "meteorite-097": {},
     "safe-109": {
       "description": "移动托盘进入车库；保险箱需要密码。"
     },
@@ -9580,9 +8668,7 @@
     "scoop-container-084": {
       "description": "一个木制 SCOOP 货箱，位于你可以进入的大车库内。"
     },
-    "standout-vehicle-294": {
-      "description": "套装：复古风格；独特的 Declasse Bobcat，红白配色。发现于车库中。"
-    },
+    "standout-vehicle-294": {},
     "hidden-package-181": {
       "description": "在 DJ 台和架子上。"
     },
@@ -9607,9 +8693,7 @@
     "hidden-package-183": {
       "description": "公寓楼一楼：破门而入，大麻放在咖啡桌上。"
     },
-    "scoop-container-085": {
-      "description": "在货船上：堆垛两端各有一个 SCOOP 集装箱，底层行。"
-    },
+    "scoop-container-085": {},
     "vehicle-spawn-115": {
       "description": "一艘巨大的可驾驶货船，上面载有两个 SCOOP 集装箱。"
     },
@@ -9625,9 +8709,7 @@
     "random-event-362": {
       "description": "一辆卡车向你发起赛车挑战；这将解锁更多比赛。"
     },
-    "yellow-loot-box-332": {
-      "description": "一名成员在里面发现了钱。"
-    },
+    "yellow-loot-box-332": {},
     "yellow-loot-box-333": {
       "description": "车库对面，走楼梯到屋顶，一直向西：伞旁边。"
     },
@@ -9679,9 +8761,7 @@
     "hidden-package-186": {
       "description": "两袋大麻（附近有一张收藏卡）。"
     },
-    "hidden-package-187": {
-      "description": "在车库南墙通风口的里面。"
-    },
+    "hidden-package-187": {},
     "weapon-spawn-115": {
       "description": "从水面靠近：站在黄色战利品箱正旁边。"
     },
@@ -9751,9 +8831,7 @@
     "cocaine-flamingo-010": {
       "description": "在垃圾桶旁。"
     },
-    "safe-112": {
-      "description": "一个保险箱内有$9,000现金。"
-    },
+    "safe-112": {},
     "cafe-takeout-106": {
       "description": "熟食店与三明治。"
     },
@@ -9778,9 +8856,7 @@
     "yellow-loot-box-349": {
       "description": "一名成员在此发现了 Perla 卡（Delights）。"
     },
-    "random-event-369": {
-      "description": "沼泽女巫在做呼吸练习，谈论着沼泽之母，然后要求你几天后回来。"
-    },
+    "random-event-369": {},
     "safe-113": {
       "description": "一个装有 $1,000 的保险箱。"
     },
@@ -9856,9 +8932,7 @@
     "random-event-374": {
       "description": "一头牛从农夫身边跑开。"
     },
-    "scoop-container-087": {
-      "description": "在火车车厢内。"
-    },
+    "scoop-container-087": {},
     "yellow-loot-box-361": {
       "description": "绿色斑块旁，一个桶顶上。"
     },
@@ -9961,9 +9035,7 @@
     "yellow-loot-box-376": {
       "description": "在棚屋里。"
     },
-    "easter-egg-037": {
-      "description": "在阿贾克斯健身馆浴室里：扫描带有 WAiNK 的传单以开始秘密任务线。"
-    },
+    "easter-egg-037": {},
     "easter-egg-038": {
       "description": "乘坐电梯前往储物单元：其中一个里的饮料会触发一段场景。"
     },
@@ -9976,9 +9048,7 @@
     "clothing-pickups-9079": {
       "description": "位于小屋内的桌子上，周围悬挂着蟒蛇皮。"
     },
-    "standout-vehicle-297": {
-      "description": "套装：全地形；在建筑工地的 SCOOP 容器内发现。"
-    },
+    "standout-vehicle-297": {},
     "random-event-388": {
       "description": "向一名男子头上喷射灭火器，以及其他内容。"
     },
@@ -10015,9 +9085,7 @@
     "yellow-loot-box-387": {
       "description": "一名成员在此发现了 Chico Bonez 的卡片（后院摔跤）。"
     },
-    "unique-weapon-080": {
-      "description": "在乘客面包车后部的武器箱内，该车配有双尾门。"
-    },
+    "unique-weapon-080": {},
     "weapon-spawn-117": {
       "description": "在高速公路施工现场的一个箱子中。"
     },
@@ -10060,33 +9128,25 @@
     "safe-116": {
       "description": "在后办公室内。"
     },
-    "safe-117": {
-      "description": "代码：1237。"
-    },
+    "safe-117": {},
     "random-event-399": {
       "description": "当你使用望远镜时，一个装扮成大脚怪的男人会吓到你。"
     },
     "yellow-loot-box-399": {
       "description": "在码头尽头的岩石上。"
     },
-    "random-event-400": {
-      "description": "一名戴着手铐的女子从警察身边跑开，他们并未追赶她。拿走她的跑车。"
-    },
+    "random-event-400": {},
     "vehicle-spawn-122": {
       "description": "在已关闭建筑物的左侧，在一个拖车上。"
     },
     "scoop-container-099": {
       "description": "在木材场里。一名成员在里面发现了粘性炸弹。"
     },
-    "cocaine-flamingo-018": {
-      "description": "房子前面的两只火烈鸟：右边那只。"
-    },
+    "cocaine-flamingo-018": {},
     "random-event-402": {
       "description": "M7 打伤了自己的同伴之一。"
     },
-    "safe-118": {
-      "description": "代码：9665。"
-    },
+    "safe-118": {},
     "yellow-loot-box-401": {
       "description": "在梯子上。一名成员在里面发现了一张卡片。"
     },
@@ -10159,9 +9219,7 @@
     "random-event-404": {
       "description": "你的律师向你索要一些药片。"
     },
-    "safe-115": {
-      "description": "仓库的上层办公室。代码：0135。"
-    },
+    "safe-115": {},
     "random-event-403": {
       "description": "一辆撒哈拉面包车撞向汽车；救下那个人，他会回来起诉你。"
     },
@@ -10519,9 +9577,7 @@
     "random-event-433": {
       "description": "几个家伙挑战你，如果你在开车时经过就跳下大桥。注意你的行程。"
     },
-    "convenience-store-077": {
-      "description": "出售电子烟。"
-    },
+    "convenience-store-077": {},
     "cafe-takeout-109": {
       "description": "茶点和蛋糕。"
     },
@@ -10540,9 +9596,7 @@
     "yellow-loot-box-425": {
       "description": "位于最远码头桩顶。（需要携带可攀爬的船只才能到达）"
     },
-    "waink-curiosity-070": {
-      "description": "一只用记号笔画出的拉布拉多犬，正在房屋周围游荡。使用 WAiNK 扫描它。"
-    },
+    "waink-curiosity-070": {},
     "meteorite-110": {
       "description": "在锯齿状岩石旁边的水中。"
     },
@@ -10636,9 +9690,7 @@
     "luxury-watch-036": {
       "description": "在沉没游艇内的保险箱里。"
     },
-    "hidden-package-203": {
-      "description": "踢那个粉色的海豚邮箱。一名成员在这里得到了一半块可卡因。"
-    },
+    "hidden-package-203": {},
     "waink-curiosity-071": {
       "description": "扫描它即可获得一条小型随机任务线。"
     },
@@ -10684,9 +9736,7 @@
     "yellow-loot-box-419": {
       "description": "随机物品位于宝箱内。位置：广告牌顶部上方的小山丘上，距离土路约 30 英尺处。"
     },
-    "safe-120": {
-      "description": "代码：3562。珠宝和约 1,000 美元现金。"
-    },
+    "safe-120": {},
     "card-los-santos-corkers-024": {
       "description": "楼上，卧室。"
     },
@@ -11041,9 +10091,7 @@
     "yellow-loot-box-404": {
       "description": "一名成员找到了一些现金。"
     },
-    "garage-016": {
-      "description": "在第 3 章解锁：维城公寓的笔记本电脑密码为\"MuffinsQueen15\"；消息中提供了车库钥匙码 92665。之后它将变成你拥有的财产。"
-    },
+    "garage-016": {},
     "cocaine-flamingo-021": {
       "description": "在两个水坑之间。"
     },
@@ -11053,9 +10101,7 @@
     "standout-vehicle-299": {
       "description": "套装：低底盘车；额外生成 Sunrise Emperor，一辆由'85 Albany Emperor 改装而成的橙色雪花低底盘车。停放在室内。"
     },
-    "weapon-spawn-124": {
-      "description": "绕到围栏的缺口处。"
-    },
+    "weapon-spawn-124": {},
     "random-event-409": {
       "description": "它吃了一只鹿；如果你跟随它，你会昏迷。"
     },
@@ -11080,9 +10126,7 @@
     "yellow-loot-box-437": {
       "description": "车库内，靠近门把手处。"
     },
-    "unique-weapon-083": {
-      "description": "序章中的 Lucia 的手枪。位于 Little Cuba 的 Payday Loans 商店对面，屋顶通风管道内部。"
-    },
+    "unique-weapon-083": {},
     "scoop-container-109": {
       "description": "使用叉车或挖掘机将物体移开。一名成员在内部发现了步枪和弹药。"
     },
@@ -11092,9 +10136,7 @@
     "meteorite-114": {
       "description": "水下，靠近研究站附近。"
     },
-    "safe-123": {
-      "description": "左柜台后面的角落。一名成员报告密码为 8668。"
-    },
+    "safe-123": {},
     "random-event-440": {
       "description": "当你经过这家纹身店时，Lucia 会给出一个获取配套纹身的建议。如果你驶入店铺，你将获得额外的过场动画和关系奖励。"
     },
@@ -11104,9 +10146,7 @@
     "safe-124": {
       "description": "在建筑物内部。"
     },
-    "magazine-113": {
-      "description": "LTD Food Mart - Capri 的杂志架上。"
-    },
+    "magazine-113": {},
     "yellow-loot-box-443": {
       "description": "下水道排水口旁边。"
     },
@@ -11221,9 +10261,7 @@
     "yellow-loot-box-453": {
       "description": "从一楼出发，走上电梯旁边的楼梯。"
     },
-    "cocaine-flamingo-029": {
-      "description": "乘坐大楼内的电梯前往棋局所在地。"
-    },
+    "cocaine-flamingo-029": {},
     "luxury-watch-038": {
       "description": "走室外楼梯上楼，通过二楼的门进入。在第一个房间（左侧）的桌子上。"
     },
@@ -11362,21 +10400,15 @@
     "kitty-litter-lab-005": {
       "description": "从东侧的双门进入拖车公园：右侧最后一辆拖车。外面的人开火射击。"
     },
-    "kitty-litter-lab-006": {
-      "description": "从东南侧进入拖车公园并左转：带有绿色装饰的拖车和紫色烟雾，以及停在门口的手推车。"
-    },
-    "kitty-litter-lab-007": {
-      "description": "小巷旁围栏处有一辆手推车。穿过前方的守卫大门：猫图片左侧是实验室。"
-    },
+    "kitty-litter-lab-006": {},
+    "kitty-litter-lab-007": {},
     "kitty-litter-lab-008": {
       "description": "卷帘门位于大型大门后方（靠近手推车）。密码为 1999（右侧广告牌上的数字）。"
     },
     "kitty-litter-lab-009": {
       "description": "从南侧跑过停车场并打开卷帘门。"
     },
-    "kitty-litter-lab-010": {
-      "description": "公寓楼前有一辆手推车：实验室是左侧的第二扇门。"
-    },
+    "kitty-litter-lab-010": {},
     "kitty-litter-lab-011": {
       "description": "实验室大门（顶层，第二扇）已锁死：绕到右侧后方，爬上绿色垃圾箱并通过敞开的窗户进入。"
     },
@@ -11401,9 +10433,7 @@
     "kitty-litter-lab-018": {
       "description": "公寓楼外停着一辆手推车：实验室是底层侧面的白色大门。"
     },
-    "kitty-litter-lab-019": {
-      "description": "手推车停在建筑前。从停车场楼梯上去：二楼最右侧的白色门。"
-    },
+    "kitty-litter-lab-019": {},
     "kitty-litter-lab-020": {
       "description": "手推车停在卷帘门前。"
     },
@@ -11530,9 +10560,7 @@
     "yellow-loot-box-467": {
       "description": "赛马交易瞭望塔的最高层。"
     },
-    "vehicle-spawn-143": {
-      "description": "棒球场旁边的 SCOOP 容器内。"
-    },
+    "vehicle-spawn-143": {},
     "ahol-street-art-086": {
       "description": "小古巴的 Ahol 街头艺术作品展示了一个集装箱。"
     },
@@ -11773,9 +10801,7 @@
     "yellow-loot-box-480": {
       "description": "箱子在小房子前面。"
     },
-    "yellow-loot-box-481": {
-      "description": "监狱旁边的瞭望塔顶部。"
-    },
+    "yellow-loot-box-481": {},
     "ahol-street-art-090": {
       "description": "贝斯айд的一幅 Ahol 街头艺术作品，展示了一台电视。"
     },
@@ -11800,9 +10826,7 @@
     "magazine-115": {
       "description": "位于西北卧室床头柜上"
     },
-    "street-food-162": {
-      "description": "出售三明治。"
-    },
+    "street-food-162": {},
     "weapon-spawn-141": {
       "description": "在绳轮上的船前"
     },
@@ -11866,9 +10890,7 @@
     "bar-141": {
       "description": "一家设有重金属演出舞台、游泳池和狂热人群的酒吧。"
     },
-    "safe-132": {
-      "description": "密码在收银台旁，保险箱在后屋。"
-    },
+    "safe-132": {},
     "vehicle-spawn-156": {
       "description": "一辆小型裸车（无篷自行车）。"
     },
@@ -12028,9 +11050,7 @@
     "underwater-019": {
       "description": "南部边缘还有一块陨石碎片。"
     },
-    "underwater-021": {
-      "description": "一块红色的陨石碎片位于船下方。"
-    },
+    "underwater-021": {},
     "meteorite-125": {
       "description": "陨石，如果你向北走，在右手边。疯狂使用金属探测器即可找到。"
     },
@@ -12283,9 +11303,7 @@
     "yellow-loot-box-504": {
       "description": "爬梯子到屋顶，查看空调外机处。里面有现金。"
     },
-    "magazine-124": {
-      "description": "火灾瞭望塔谜题的一部分：当你阅读房间里的日记时，雾气会涌来。密码在楼上。"
-    },
+    "magazine-124": {},
     "random-event-495": {
       "description": "从上面的公寓拿到酸液，然后绕到后面有街头艺术的地方：他会跳出来。"
     },
@@ -12343,9 +11361,7 @@
     "meteorite-130": {
       "description": "这块小岛屿上的树木被连根拔起，上面有一块陨石。"
     },
-    "safe-137": {
-      "description": "在后面的房间里。密码写在书桌的一张纸上，也在后房间。"
-    },
+    "safe-137": {},
     "safe-138": {
       "description": "船舱顶部安全区域：爬上侧面的梯子，然后跳过低栏，你会看到一扇红色的门。"
     },
@@ -12454,9 +11470,7 @@
     "random-event-508": {
       "description": "有人试图从您的汽车后备箱偷窃战利品袋。"
     },
-    "clothing-pickups-003": {
-      "description": "在猪圈里找到唐尼的帽子。"
-    },
+    "clothing-pickups-003": {},
     "meteorite-132": {
       "description": "飞机尾部上。"
     },
@@ -12499,9 +11513,7 @@
     "safe-140": {
       "description": "密码（9010）在守卫身上。"
     },
-    "hidden-package-232": {
-      "description": "便利店的卫生间内。"
-    },
+    "hidden-package-232": {},
     "safe-141": {
       "description": "位于拉蒙杂货店后办公室，电脑桌左侧、书架下方。自由漫游时发现了 427 美元。"
     },
@@ -12526,9 +11538,7 @@
     "hidden-package-236": {
       "description": "在后屋的吹风机整理墙通风口附近。"
     },
-    "yellow-loot-box-521": {
-      "description": "在后面。"
-    },
+    "yellow-loot-box-521": {},
     "easter-egg-096": {
       "description": "杰森夜间在莱奥尼达湾离岸游泳时遇到一只驾驶着霓虹灯照明的摩托艇的狗。这只狗将他带到泽费尔群岛以北的一处隐蔽海滩，那里有几只其他狗狗聚集在一处照明设施附近。玩家可以与这些狗互动并使用迷你足球或 Wheee 圆盘进行 fetch 游戏。还可以在该庇护所发现一个钱包（内含$1,218）和一副模仿骑摩托艇的狗佩戴的太阳镜。"
     },
@@ -12700,9 +11710,7 @@
     "safe-162": {
       "description": "需要游戏内设定的密码：在附近寻找，可能在便签、电脑或某人身上。"
     },
-    "safe-163": {
-      "description": "需要游戏内设定的密码：在附近寻找，可能在便签、电脑或某人身上。"
-    },
+    "safe-163": {},
     "safe-164": {
       "description": "密码是以下之一：6749、8256、1561、1264、2935。"
     },
@@ -12712,9 +11720,7 @@
     "safe-166": {
       "description": "这里有两个保险箱，位于不同房间或楼层。其中一个需要游戏设定的代码：在附近寻找它，可能在便签上、电脑上或在某人身上。另一个不需要密码。"
     },
-    "safe-167": {
-      "description": "这里有两个保险箱，位于不同房间或楼层。无需密码。"
-    },
+    "safe-167": {},
     "safe-168": {
       "description": "需要一个游戏设定的代码：在附近寻找它，可能在便签上、电脑上或在某人身上。"
     },
@@ -12736,18 +11742,14 @@
     "safe-174": {
       "description": "需要一个游戏设定的代码：在附近寻找它，可能在便签上、电脑上或在某人身上。"
     },
-    "safe-175": {
-      "description": "需要一个游戏设定的代码：在附近寻找它，可能在便签上、电脑上或在某人身上。"
-    },
+    "safe-175": {},
     "safe-176": {
       "description": "这里有四个保险箱，位于不同房间或楼层中。它们需要游戏设定的密码：请就近查找该密码，可能写在纸条上、电脑里或由某个人提供。"
     },
     "safe-177": {
       "description": "无需密码。"
     },
-    "safe-178": {
-      "description": "这里有两个保险箱，位于不同房间或楼层。其中一个需要设定在游戏内的代码：请就近查找该代码，可能写在纸条上、电脑里或由某个人提供。另一个不需要密码。"
-    },
+    "safe-178": {},
     "safe-179": {
       "description": "需要一个游戏设定的代码：在附近寻找它，可能在便签上、电脑上或在某人身上。"
     },
@@ -12874,9 +11876,7 @@
     "safe-220": {
       "description": "无需密码。"
     },
-    "safe-221": {
-      "description": "无需密码。"
-    },
+    "safe-221": {},
     "safe-222": {
       "description": "无需密码。"
     },
@@ -12892,24 +11892,18 @@
     "safe-226": {
       "description": "无需密码。"
     },
-    "safe-227": {
-      "description": "这里有两个保险箱，位于不同的房间或楼层。无需密码。"
-    },
+    "safe-227": {},
     "safe-228": {
       "description": "这里有两个保险箱，位于不同的房间或楼层。无需密码。"
     },
-    "safe-229": {
-      "description": "这里有两个保险箱，位于不同的房间或楼层。无需密码。"
-    },
+    "safe-229": {},
     "safe-230": {
       "description": "这里有两个保险箱，位于不同的房间或楼层。无需密码。"
     },
     "safe-231": {
       "description": "这里有两个保险箱，位于不同的房间或楼层。无需密码。"
     },
-    "safe-232": {
-      "description": "无需密码。"
-    },
+    "safe-232": {},
     "safe-233": {
       "description": "无需密码。"
     },
@@ -12991,9 +11985,7 @@
     "safe-259": {
       "description": "无需密码。"
     },
-    "safe-260": {
-      "description": "无需密码。"
-    },
+    "safe-260": {},
     "safe-261": {
       "description": "此处有两个保险箱，位于不同房间或不同楼层。无需密码。"
     },
@@ -13012,21 +12004,13 @@
     "safe-267": {
       "description": "无需密码。"
     },
-    "safe-268": {
-      "description": "无需密码。"
-    },
+    "safe-268": {},
     "safe-269": {
       "description": "无需密码。"
     },
-    "safe-270": {
-      "description": "无需密码。"
-    },
-    "safe-271": {
-      "description": "无需密码。"
-    },
-    "safe-272": {
-      "description": "无需密码。"
-    },
+    "safe-270": {},
+    "safe-271": {},
+    "safe-272": {},
     "safe-273": {
       "description": "无需密码。"
     },
@@ -13051,9 +12035,7 @@
     "safe-280": {
       "description": "这里有三个保险箱，位于不同的房间或楼层。无需密码。"
     },
-    "safe-281": {
-      "description": "无需密码。"
-    },
+    "safe-281": {},
     "safe-282": {
       "description": "无需密码。"
     },
@@ -13123,15 +12105,11 @@
     "safe-304": {
       "description": "无需密码。"
     },
-    "safe-305": {
-      "description": "代码：031462。"
-    },
+    "safe-305": {},
     "safe-306": {
       "description": "代码：2975。"
     },
-    "safe-307": {
-      "description": "代码：3718。"
-    },
+    "safe-307": {},
     "easter-egg-102": {
       "description": "后备箱里装满了香蕉。"
     },
@@ -13192,12 +12170,8 @@
     "yellow-loot-box-534": {
       "description": "屋顶上。"
     },
-    "garage-020": {
-      "description": "这是一间可以购买的车库。价格和停车位尚未确认。"
-    },
-    "garage-021": {
-      "description": "这是一间可以购买的车库。价格和停车位尚未确认。"
-    },
+    "garage-020": {},
+    "garage-021": {},
     "random-event-544": {
       "description": "Wyman 被锁在自己的房间里，赤身裸体，而 Danny 正在修理门锁。"
     },
@@ -13372,9 +12346,7 @@
     "yellow-loot-box-542": {
       "description": "在房子屋顶的一个小隔间里"
     },
-    "scoop-container-168": {
-      "description": "建筑物后面的小巷尽头"
-    },
+    "scoop-container-168": {},
     "random-event-633": {
       "description": "另一个可以放置猩红太阳气息读取器的地点，位于 The Steel Drop 酒吧旁的海滩上：她并不总是在格雷森设置。"
     },
@@ -13528,9 +12500,7 @@
     "easter-egg-113": {
       "description": "海底的巨大骨骼。"
     },
-    "scoop-container-173": {
-      "description": "在 Gellhorn International Raceway 内部，充电站后方。"
-    },
+    "scoop-container-173": {},
     "random-event-547": {
       "description": "帮助司机运送货物，或者不帮也行。"
     },
@@ -13810,9 +12780,7 @@
     "random-event-563": {
       "description": "一个醉汉在警车旁跳舞，直到警察电击并逮捕他。"
     },
-    "hidden-package-265": {
-      "description": "飞机残骸下方的水下区域，靠近船只：跟随碎片前行。"
-    },
+    "hidden-package-265": {},
     "yellow-loot-box-572": {
       "description": "位于屋顶上。内容物为随机物品。"
     },
@@ -13864,9 +12832,7 @@
     "vehicle-spawn-202": {
       "description": "一辆无门的卡拉克在这里生成，位于储藏屋上方一点，布鲁克斯船厂右侧。"
     },
-    "standout-vehicle-302": {
-      "description": "一辆带有爱国涂装的动力辅助轮椅停在建筑物外，停放在停车场一角。"
-    },
+    "standout-vehicle-302": {},
     "hidden-package-266": {
       "description": "在岬角前的浅水中有三个包裹。"
     },
@@ -13897,9 +12863,7 @@
     "vehicle-spawn-209": {
       "description": "一辆经过修复的 50 年代低底盘赛车停在一个锁着的车库里。"
     },
-    "scoop-container-184": {
-      "description": "在船上。"
-    },
+    "scoop-container-184": {},
     "yellow-loot-box-577": {
       "description": "在屋顶上。"
     },
@@ -13921,9 +12885,7 @@
     "yellow-loot-box-581": {
       "description": "位于屋顶上。"
     },
-    "standout-vehicle-303": {
-      "description": "在 SCOOP 容器内发现。"
-    },
+    "standout-vehicle-303": {},
     "yellow-loot-box-582": {
       "description": "内含现金。"
     },
@@ -14479,9 +13441,7 @@
     "vehicle-spawn-228": {
       "description": "从大楼左侧的楼梯上去，通过一个舱门进入。"
     },
-    "scoop-container-200": {
-      "description": "在船库。"
-    },
+    "scoop-container-200": {},
     "scoop-container-201": {
       "description": "里面有燃烧瓶。使用建筑工地的推土机。"
     },
@@ -14572,9 +13532,7 @@
     "scoop-container-203": {
       "description": "一个包含两块价值 1,200 美元可卡因的 SCOOP 箱子。这也是 Boobie Time 的一个途经点：在该任务期间不要拾取它，否则会出错并丢失物品。"
     },
-    "yellow-loot-box-645": {
-      "description": "在最高建筑的顶部。一名成员在里面发现了现金。"
-    },
+    "yellow-loot-box-645": {},
     "random-event-621": {
       "description": "当你闯入一辆汽车后，车主在你偷走它时会绑架你。"
     },
@@ -14668,15 +13626,11 @@
     "random-event-625": {
       "description": "警察搜查一名男子并将毒品塞入他的口袋。拍摄他们行事的画面以救他免受逮捕。"
     },
-    "yellow-loot-box-656": {
-      "description": "在凯利县机场的货箱顶部。"
-    },
+    "yellow-loot-box-656": {},
     "vehicle-spawn-236": {
       "description": "安迪汽车修理厂前方，需要修复。"
     },
-    "easter-egg-137": {
-      "description": "检查桥下某人的手机：上面有一段视频。"
-    },
+    "easter-egg-137": {},
     "yellow-loot-box-657": {
       "description": "装卸区前，白色集装箱旁。"
     },
@@ -14734,9 +13688,7 @@
     "random-event-629": {
       "description": "三名 Final Chapter 摩托车手骑着摩托追逐你并向你射击。"
     },
-    "yellow-loot-box-665": {
-      "description": "在俯瞰机库内部的架子上：用车辆将自己提升上去。"
-    },
+    "yellow-loot-box-665": {},
     "yellow-loot-box-666": {
       "description": "在机馆二楼内部：绕着机馆走外面的楼梯到门，或者穿过主机库。"
     },
@@ -15103,9 +14055,7 @@
     "weapon-spawn-196": {
       "description": "Marbles 餐厅附近，“美国女仆”壁画旁。"
     },
-    "easter-egg-145": {
-      "description": "自由号筏，被遗弃在海上漂流。"
-    },
+    "easter-egg-145": {},
     "safe-312": {
       "description": "在录音和警报室中。内含约 700 美元。"
     },
@@ -15325,12 +14275,8 @@
     "vehicle-spawn-258": {
       "description": "停在车道上。"
     },
-    "vehicle-request-020": {
-      "description": "停在主路对面的 Nine1Nine 夜店前。"
-    },
-    "vehicle-request-021": {
-      "description": "停在经销商门前。"
-    },
+    "vehicle-request-020": {},
+    "vehicle-request-021": {},
     "unique-weapon-093": {
       "description": "独特机枪，错过即无：在第四章任务 VCIA Takedown（车辆撞击后 Francisco 被处理完毕）期间，从撞毁卡车旁的地面拾取。在你完成 Jason 的任务部分之前将其拿走。"
     },
@@ -15388,9 +14334,7 @@
     "scoop-container-318": {
       "description": "在驳船上，有粘性炸弹。"
     },
-    "scoop-container-319": {
-      "description": "装有鱼叉枪的小盒子。"
-    },
+    "scoop-container-319": {},
     "meteorite-303": {
       "description": "该位置位于岛屿上，处于一块大岩石和一块小岩石之间，钩形区域的右侧。"
     },
@@ -15445,9 +14389,7 @@
     "meteorite-311": {
       "description": "深海设施。可通过设施的地板进入。"
     },
-    "scoop-container-326": {
-      "description": "我在这找到了一个榴弹发射器。"
-    },
+    "scoop-container-326": {},
     "meteorite-312": {
       "description": "在水下，难以定位。"
     },
@@ -16558,9 +15500,7 @@
     "vehicle-spawn-263": {
       "description": "在停车场内。"
     },
-    "vehicle-request-022": {
-      "description": "寻找兰迪要求的 Truffade Thrax 的地方。"
-    },
+    "vehicle-request-022": {},
     "magazine-142": {
       "description": "Y Hotel 游泳池附近的一张桌子上。"
     },
@@ -17575,9 +16515,7 @@
     "vehicle-spawn-320": {
       "description": "在直升机停机坪上。"
     },
-    "easter-egg-185": {
-      "description": "爬到这座灯塔顶部以完成可选目标“打破第四面墙”（活动 > 游戏 > Tenebrae Lux）。"
-    },
+    "easter-egg-185": {},
     "yellow-loot-box-793": {
       "description": "在小避难所的顶端。内含现金。"
     },
@@ -17626,9 +16564,7 @@
     "random-event-749": {
       "description": "一名女子抱怨电话服务不佳，然后愤怒地离去。"
     },
-    "standout-vehicle-308": {
-      "description": "打开 SCOOP 容器即可找到它。"
-    },
+    "standout-vehicle-308": {},
     "hunting-047": {
       "description": "在尖顶雕塑的顶端。小心靠近：靠得太近它会飞走。"
     },
@@ -17839,9 +16775,7 @@
     "yellow-loot-box-857": {
       "description": "在施工场地的顶部：徒步攀登上去。"
     },
-    "random-event-773": {
-      "description": "一位晒黑女士给你一块陨石，随后发生了一些奇怪的事情。"
-    },
+    "random-event-773": {},
     "random-event-774": {
       "description": "警察向红色汽车的司机开具罚单。"
     },
@@ -18643,9 +17577,7 @@
     "random-event-840": {
       "description": "两只美洲黑熊正在搏斗，约在 2 点可见。"
     },
-    "meteorite-330": {
-      "description": "位于 Dawson Dam 水库水出口附近。"
-    },
+    "meteorite-330": {},
     "hidden-package-357": {
       "description": "桌上放着一整袋可卡因。"
     },

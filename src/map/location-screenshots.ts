@@ -7,7 +7,9 @@ interface EmbedPermission {
 
 interface ScreenshotIndex {
   revision: string
+  repository?: string
   screenshots: Record<string, string>
+  extraScreenshots?: Record<string, string>
   embeds?: Record<string, EmbedPermission>
 }
 
@@ -26,16 +28,20 @@ export async function locationScreenshot(id: string) {
 
   const index = await indexPromise
   if (!index || !/^[a-f\d]{40}$/.test(index.revision)) return
-  const filename = index.screenshots[id]
+  const repository = index.repository ?? 'fbritoferreira/gta6'
+  if (!/^[\w.-]+\/[\w.-]+$/.test(repository)) return
+  const extra = index.extraScreenshots?.[id]
+  const filename = extra ?? index.screenshots[id]
   if (!filename || !/^[\w-]+\.(webp|jpe?g|png)$/.test(filename)) return
 
-  const path = `${index.revision}/public/screenshots/${filename}`
-  const sourceUrl = `https://github.com/fbritoferreira/gta6/blob/${path}`
+  const folder = extra ? 'screenshots-extra' : 'screenshots'
+  const blob = `${repository}/blob/${index.revision}/public/${folder}/${filename}`
+  const sourceUrl = `https://github.com/${blob}`
   const permission = index.embeds?.[filename]
   const image = {
-    url: `https://raw.githubusercontent.com/fbritoferreira/gta6/${path}`,
+    url: `https://raw.githubusercontent.com/${repository}/${index.revision}/public/${folder}/${filename}`,
     sourceUrl,
-    credit: permission?.credit ?? 'Open GTA 6 Map',
+    credit: permission?.credit ?? (extra ? 'GTABase' : 'Open GTA 6 Map'),
     permissionUrl: permission?.permissionUrl,
   }
   return { sourceUrl, image }

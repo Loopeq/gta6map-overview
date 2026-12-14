@@ -25,7 +25,7 @@
     "full": "Alle Quellen und Lizenzen"
   },
   "locationCard": {
-    "openScreenshot": "Spiel-Screenshot an der Quelle öffnen",
+    "openScreenshot": "Screenshot auf der Quellseite ansehen",
     "screenshotPermission": "Nutzungsrechte",
     "miniMap": "{name} auf der Karte",
     "gallery": "Bildergalerie",
@@ -62,7 +62,7 @@
     }
   },
   "errors": {
-    "locations": "Die Kartenstandorte konnten nicht geladen werden.",
+    "locations": "Die Kartenmarkierungen konnten nicht geladen werden.",
     "webgl": "Die Karte konnte nicht gestartet werden. Prüfen Sie, ob Ihr Browser WebGL 2 unterstützt."
   }
 }

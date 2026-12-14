@@ -364,9 +364,7 @@
     "safehouse-003": {
       "description": "ポートジェルホーン、ケリー郡にあるジェイソンとルシアのモーテルルーム。第 2 クラフターのセーフハウスであり、チェックアウトでヴィースシティへ移動するまで使用される。"
     },
-    "food-and-drink-001": {
-      "description": "ロックスターが Extended Look ゲームプレイ公開時に示したロビージョーニングシーンに登場するワッフル・ダイナー。この事件はフラッシュバックとして描かれる。"
-    },
+    "food-and-drink-001": {},
     "landmark-002": {
       "description": "レオニダ・キーズにあるブライアン・ヘダーとその妻ロリが所有する船庫。ロックスターは、彼をまだ製品輸送を行っているクラシックな薬物運搬者として描写している"
     },
@@ -406,9 +404,7 @@
     "food-and-drink-002": {
       "description": "レオニダ・キーズのキーレントに見られるバー。ロックスターのレオニダ・キーズスクリーンショットに登場している"
     },
-    "nightclub-002": {
-      "description": "ポートゲルホーンのカバレット。ロックスターのポートゲルホーンスクリーンショットに登場している"
-    },
+    "nightclub-002": {},
     "landmark-013": {
       "description": "ウォーニングサンド、リーナード郡にあるショッピングモール"
     },
@@ -448,9 +444,7 @@
     "ammu-nation-001": {
       "description": "ハムレットにあるフィルのアンミネイション銃器店。"
     },
-    "garage-001": {
-      "description": "ワトソンベイにある個人用ガレージであり、武器ロッカーと盗んだ品物をフェンスに出品するための安全な場所がある。ウルティメイトエディションの一部。"
-    },
+    "garage-001": {},
     "gang-compound-001": {
       "description": "サウスサイド・ビースシティの最も騒がしいギャングの一つの本拠地である。襲撃して逃げて特殊アイテムや密輸品を入手する。ウルティメイトエディションの一部。"
     },
@@ -463,54 +457,24 @@
     "landmark-024": {
       "description": "カタルーニャ・キーにある灯台。"
     },
-    "nightclub-004": {
-      "description": "{place}は『Extended Look』で見たオセアンビーチ、バイスビーチにあるクラブ。"
-    },
-    "marina-001": {
-      "description": "{place}はキーレント、レオンダ・キーズのヨットハーバーにあり、そのクラブである。"
-    },
-    "golf-001": {
-      "description": "{place}はリーフリンクスのゴルフコースにあるヴィース＝デール郡のゴルフクラブ。"
-    },
-    "landmark-025": {
-      "description": "{place}のアムブロシアにあるアライドクリスタル製糖工場。ロックスターによれば、これは雇用を生み出し、地元のバイサー・ギャングがほぼすべてのものを提供しているという。"
-    },
-    "bar-001": {
-      "description": "{place}はクロスタウンのバーである。"
-    },
-    "police-station-001": {
-      "description": "{place}はオセアンビーチのショアフロント大通りにあるバイスビーチ警察署。"
-    },
-    "police-station-002": {
-      "description": "{place}のアムブロシア警察署。"
-    },
-    "fire-station-001": {
-      "description": "{place}はヴィースシティにある消防局。"
-    },
-    "bank-001": {
-      "description": "{place}はSW 4th Streetにあり、バイスビーチのフレエカ銀行である。金庫強盗；入手価値：$10,000 - $30,000"
-    },
+    "nightclub-004": {},
+    "marina-001": {},
+    "golf-001": {},
+    "landmark-025": {},
+    "bar-001": {},
+    "police-station-001": {},
+    "police-station-002": {},
+    "fire-station-001": {},
+    "bank-001": {},
     "bank-002": {
       "description": "現場でマークされた紙幣を持つ大型銀行。染料パックジャマーを所持しているため、現在では有効な強盗標的となった。強盗：金庫；入手価値：$75,000 - $135,000"
     },
-    "food-and-drink-003": {
-      "description": "{place}はヴィースシティのラ・ペルレにあるレストランである。"
-    },
-    "food-and-drink-004": {
-      "description": "{place}はワトソンベイにあるレストランである。"
-    },
-    "food-and-drink-005": {
-      "description": "{place}はポートゲールホーンのエビ小屋である。"
-    },
-    "food-and-drink-006": {
-      "description": "{place}はポートゲールホーンにあるレストランである。"
-    },
-    "food-and-drink-007": {
-      "description": "{place}はオセアンビーチ、バイスビーチのバーである。"
-    },
-    "food-and-drink-008": {
-      "description": "{place}はオセアンビーチのショアドライブにある海鮮料理店である。"
-    },
+    "food-and-drink-003": {},
+    "food-and-drink-004": {},
+    "food-and-drink-005": {},
+    "food-and-drink-006": {},
+    "food-and-drink-007": {},
+    "food-and-drink-008": {},
     "food-and-drink-009": {
       "description": "ショア・ドライブ、オセアンビーチにあるレストラン。"
     },
@@ -679,9 +643,7 @@
     "vehicle-mod-shop-005": {
       "description": "カスタムパーツや高級コスメを販売するモッドショップ；専門分野：ラグジュアリー"
     },
-    "food-and-drink-011": {
-      "description": "サウスサイド、バイスシティにあるファストフードレストラン。"
-    },
+    "food-and-drink-011": {},
     "public-transport-011": {
       "description": "アンブロシアの飛行場。その位置はトレーラーとスクリーンショットから推定されています。"
     },
@@ -706,12 +668,8 @@
     "public-transport-017": {
       "description": "レオナード郡にある空港。その位置はトレーラーとスクリーンショットから推定されています。"
     },
-    "public-transport-018": {
-      "description": "サンダウン、ウェーニング・サンドズにある空港。"
-    },
-    "public-transport-019": {
-      "description": "マリアーナ郡にある空港。"
-    },
+    "public-transport-018": {},
+    "public-transport-019": {},
     "convenience-store-008": {
       "description": "ハムレットにあるコンビニエンスストア。"
     },
@@ -811,9 +769,7 @@
     "tattoo-002": {
       "description": "キーレントにある刺青屋；スタイル：アメリカントラディショナル"
     },
-    "food-and-drink-013": {
-      "description": "キーレントにあるファストフード店。"
-    },
+    "food-and-drink-013": {},
     "food-and-drink-014": {
       "description": "バイスシティ・サウスサイドのレストラン。"
     },
@@ -907,12 +863,8 @@
     "bank-006": {
       "description": "現場に印字された紙幣がある小規模銀行。染料パックジャマーを持っていることで現在、強盗の標的となる有望な場所です。強盗：窓口；セキュリティ：中程度；入手価値：$5,000 - $20,000"
     },
-    "bank-007": {
-      "description": "現場に印字された紙幣がある小規模銀行。染料パックジャマーを持っていることで現在、強盗の標的となる有望な場所です。強盗：窓口；セキュリティ：中程度；入手価値：$5,000 - $20,000"
-    },
-    "bank-008": {
-      "description": "現場に印字された紙幣がある大規模銀行。染料パックジャマーを持っていることで現在、強盗の標的となる有望な場所です。強盗：窓口；セキュリティ：高レベル；入手価値：$10,000 - $30,000"
-    },
+    "bank-007": {},
+    "bank-008": {},
     "bank-009": {
       "description": "現場に印字された紙幣がある小規模銀行。染料パックジャマーを持っていることで現在、強盗の標的となる有望な場所です。強盗：窓口；セキュリティ：中程度；入手価値：$5,000 - $20,000"
     },
@@ -937,21 +889,15 @@
     "bank-016": {
       "description": "現場に印字された紙幣がある小規模銀行。染料パックジャマーを持っていることで現在、強盗の標的となる有望な場所です。強盗：窓口；セキュリティ：低レベル；入手価値：$5,000 - $15,000"
     },
-    "bank-017": {
-      "description": "現場に印字された紙幣がある大規模銀行。染料パックジャマーを持っていることで現在、強盗の標的となる有望な場所です。強盗：窓口；セキュリティ：高レベル；入手価値：$15,000 - $45,000"
-    },
-    "bank-018": {
-      "description": "現場に印字された紙幣がある小規模銀行。染料パックジャマーを持っていることで現在、強盗の標的となる有望な場所です。強盗：窓口；セキュリティ：中程度；入手価値：$5,000 - $15,000"
-    },
+    "bank-017": {},
+    "bank-018": {},
     "bank-019": {
       "description": "現場に印字された紙幣がある大型銀行。染料パックジャマーを所持しているため、現在では実行可能な強盗の標的である。；強盗：金庫室；セキュリティ：高；入手価値：$100,000 - $150,000"
     },
     "bank-020": {
       "description": "現場に印字された紙幣がある小型銀行。染料パックジャマーを所持しているため、現在では実行可能な強盗の標的である。；強盗：金庫室；セキュリティ：高；入手価値：$65,000 - $110,000"
     },
-    "bank-021": {
-      "description": "現場に印字された紙幣がある大型銀行。染料パックジャマーを所持しているため、現在では実行可能な強盗の標的である。；強盗：金庫室；セキュリティ：高；入手価値：$135,000 - $205,000"
-    },
+    "bank-021": {},
     "bank-022": {
       "description": "現場に印字された紙幣がある大型銀行。染料パックジャマーを所持しているため、現在では実行可能な強盗の標的である。；強盗：金庫室；セキュリティ：高；入手価値：$100,000 - $150,000"
     },
@@ -1240,18 +1186,12 @@
     "fence-005": {
       "description": "ブライアンは彼のロックアップに持ち込まれた麻薬、宝石、およびマークされた紙幣の代金を支払う。未開放：第 1 章；麻薬：非常に低い；宝石：非常に低い；マークされた紙幣：非常に低い"
     },
-    "fence-006": {
-      "description": "第 1 章のフェンス。"
-    },
+    "fence-006": {},
     "fence-007": {
       "description": "モーゼスは彼の自動車ショップで、低価格かつ追跡されない車両を購入し、修理やリカラーも提供します。また、個人所有として登録することも可能（手数料あり）。未開放：第 2 章"
     },
-    "fence-008": {
-      "description": "ダンクは彼のトレーラーに持ち込まれた盗品を可能な限り安い金額で購入する。未開放：第 2 章；麻薬：低；宝石：低；マークされた紙幣：非常に低い"
-    },
-    "fence-009": {
-      "description": "第 3 章以降。"
-    },
+    "fence-008": {},
+    "fence-009": {},
     "footwear-001": {
       "description": "サンダル、スニーカー、アクセサリーを取り扱う安価な靴店。"
     },
@@ -1318,18 +1258,10 @@
     "garage-009": {
       "description": "価格：$16,800；駐車スペース：1"
     },
-    "garage-010": {
-      "description": "駐車スペース：1"
-    },
-    "garage-011": {
-      "description": "駐車スペース：2"
-    },
-    "garage-012": {
-      "description": "駐車スペース：2"
-    },
-    "garage-013": {
-      "description": "駐車スペース：3"
-    },
+    "garage-010": {},
+    "garage-011": {},
+    "garage-012": {},
+    "garage-013": {},
     "haircut-004": {
       "description": "リラックスしたビーチ風の雰囲気が特徴的なカジュアルなサロン。スタイル：男女兼用"
     },
@@ -1375,102 +1307,68 @@
     "haircut-018": {
       "description": "バイカーとレンゲッドが好むクラシックなバーバードッグ。スタイル：男女兼用"
     },
-    "gang-operation-001": {
-      "description": "キングフィッシュは、ウェットマン湾のこの遠隔地にある漁小屋から麻薬を運搬している。【組織】：キングフィッシュ；セキュリティレベル：高；入手価値：$4,000 - $16,000"
-    },
+    "gang-operation-001": {},
     "gang-operation-002": {
       "description": "キングフィッシュは、サンライズ RV パークで麻薬の輸送と異種動物の繁殖を処理している。【組織】：キングフィッシュ；セキュリティレベル：高；入手価値：$23,800 - $42,200"
     },
-    "gang-operation-003": {
-      "description": "キングフィッシュは、この破損したモーテルで違法な異種動物ビジネスを行っている。【組織】：キングフィッシュ；セキュリティレベル：高；入手価値：$2,800 - $6,200"
-    },
-    "gang-operation-004": {
-      "description": "コールト＆アソシエイツは、廃墟となったキングピンボウリング場内に隠した薬物取引を運営している。【組織】：コールト＆アソシエイツ；セキュリティレベル：高；入手価値：$15,100 - $25,600"
-    },
+    "gang-operation-003": {},
+    "gang-operation-004": {},
     "gang-operation-005": {
       "description": "コールト＆アソシエイツは、バンを移動させるために使用する車両をジュン倉庫に保管している。【組織】：コールト＆アソシエイツ；セキュリティレベル：高；入手価値：$5,800 - $10,200"
     },
     "gang-operation-006": {
       "description": "コールト＆アソシエイツは、廃墟となったラ・カスカラモーテルを拠点として大規模な薬物取引と大麻栽培事業を行っている。【組織】：コールト＆アソシエイツ；セキュリティレベル：高；入手価値：$21,600 - $47,200"
     },
-    "gang-operation-007": {
-      "description": "コールト＆アソシエイツは、ブルックスボートワークスのドックを通じ処方薬を輸送している。【組織】：コールト＆アソシエイツ；セキュリティレベル：高；入手価値：$30,100 - $42,600"
-    },
+    "gang-operation-007": {},
     "gang-operation-008": {
       "description": "ヴィッキーが、この場所でコールト＆アソシエイツが麻薬を販売していると語った。【組織】：コールト＆アソシエイツ"
     },
-    "gang-operation-009": {
-      "description": "【組織】：M7"
-    },
+    "gang-operation-009": {},
     "gang-operation-010": {
       "description": "タイロンは、この敷地内に M7 が麻薬取引を行っていると言及した。【組織】：M7"
     },
-    "gang-operation-011": {
-      "description": "【組織】：La Polilla Negra"
-    },
-    "gang-operation-012": {
-      "description": "最終章でロック解除されます。"
-    },
+    "gang-operation-011": {},
+    "gang-operation-012": {},
     "gang-operation-013": {
       "description": "最終章でロック解除されます。"
     },
-    "gang-operation-014": {
-      "description": "ファイナルチャプターは、アイロンスビルディングサプライをクラブハウスおよび麻薬配給ネットワークのハブとして利用している。【ロック解除】：最終章；セキュリティレベル：高；入手価値：$9,400 - $24,600"
-    },
+    "gang-operation-014": {},
     "gang-operation-015": {
       "description": "サンフォー・サンは、このスタジオでレコーディングを行い、側面から麻薬を運搬している。【組織】：San4San；セキュリティレベル：高；入手価値：$8,000 - $18,900"
     },
-    "gang-operation-016": {
-      "description": "ここで犯罪行為が行われていることを目撃した。【組織】：San4San"
-    },
+    "gang-operation-016": {},
     "gang-operation-017": {
       "description": "この店の裏室に男が潜み込んだ。【犯罪組織】：San4San"
     },
-    "gang-operation-018": {
-      "description": "【犯罪組織】：San4San"
-    },
+    "gang-operation-018": {},
     "gang-operation-019": {
       "description": "地元の人によると、このアパート棟の周辺で遺体が見つかり続けおり、San4San が関与しているという噂がある。, 【犯罪組織】：San4San"
     },
-    "gang-operation-020": {
-      "description": "Boobie は PTT Youngin$ がこのコミュニティセンターに盗品を保管していると語った。【犯罪組織】：PTT Youngin$"
-    },
-    "gang-operation-021": {
-      "description": "【犯罪組織】：PTT Youngin$"
-    },
+    "gang-operation-020": {},
+    "gang-operation-021": {},
     "gang-operation-022": {
       "description": "【犯罪組織】：The Guardia Brothers"
     },
-    "gang-operation-023": {
-      "description": "【犯罪組織】：The Guardia Brothers"
-    },
+    "gang-operation-023": {},
     "gang-operation-024": {
       "description": "Karim は The Guardia Brothers がこの輸送施設で薬物取引を行っていると言った。【犯罪組織】：The Guardia Brothers"
     },
-    "gang-operation-025": {
-      "description": "この酒屋の裏室には隠された違法な異動動物の営業がある。, 【犯罪組織】：独立; 防衛レベル: 中, 入手価値: $5,000 - $7,000"
-    },
+    "gang-operation-025": {},
     "gang-operation-026": {
       "description": "Slator Towing Inc の敷地から違法な車検工場が運営されている。, 【犯罪組織】：独立; 防衛レベル: 高, 入手価値: $5,500 - $7,500"
     },
     "gang-operation-027": {
       "description": "刑事グループは Chatfield Storage & Logistics ドックを介して高級盗品車両の輸送を行っている。, 【犯罪組織】：独立; 防衛レベル: 高, 入手価値: $5,500 - $6,500"
     },
-    "gang-operation-028": {
-      "description": "元軍人が Leonida Carrier の倉庫を利用して違法な火器を輸出している。, 【犯罪組織】：独立; 防衛レベル: 高, 入手価値: $12,000 - $13,600"
-    },
-    "gang-operation-029": {
-      "description": "この酒屋は、違法なシガー輸入営業の表向きの店舗である。, 【犯罪組織】：独立; 防衛レベル: 低, 入手価値: $9,500 - $10,500"
-    },
+    "gang-operation-028": {},
+    "gang-operation-029": {},
     "gang-operation-030": {
       "description": "刑事グループがこのコンビニエンスストアの裏室でクリスタルメスの営業を行っている。, 【犯罪組織】：独立; 防衛レベル: 低, 入手価値: $8,100 - $14,400"
     },
     "gang-operation-031": {
       "description": "一部の刑事が、このサロンを大麻ビジネスの表向きの店舗として利用している。, 【犯罪組織】：独立; 防衛レベル: 低, 入手価値: $7,000 - $13,500"
     },
-    "gang-operation-032": {
-      "description": "独立した刑事グループによる営業。"
-    },
+    "gang-operation-032": {},
     "liquor-store-001": {
       "description": "ビール、スナック、タバコを販売する酒屋。セキュリティ：低；入手価値：$100 - $1,000"
     },
@@ -1621,111 +1519,43 @@
     "payday-loan-007": {
       "description": "現場に印字された紙幣がある貸金庫。現在、染料パックジャマーを持っているため、実行可能な強盗の標的となっています。セキュリティ：中；入手価値：$2,000 - $10,000"
     },
-    "smash-n-grab-001": {
-      "description": "小規模で低価格帯の宝石店。品揃えが豊富です。セキュリティ：低；入手価値：$1,000 - $10,000"
-    },
-    "smash-n-grab-002": {
-      "description": "カード、ドルボーン、隕石などのコレクションアイテムを買い取る貸金庫。セキュリティ：中；入手価値：$4,500 - $12,000"
-    },
-    "smash-n-grab-003": {
-      "description": "高級で小規模な宝石店。富裕層向けのラグジュアリー品揃えです。セキュリティ：中；入手価値：$9,000 - $20,000"
-    },
-    "smash-n-grab-004": {
-      "description": "カード、ドルボーン、隕石などのコレクションアイテムを買い取る貸金庫。セキュリティ：低；入手価値：$4,500 - $12,000"
-    },
-    "smash-n-grab-005": {
-      "description": "カード、ドルボーン、隕石などのコレクションアイテムを買い取る貸金庫。セキュリティ：低；入手価値：$4,500 - $12,000"
-    },
-    "smash-n-grab-006": {
-      "description": "カード、ドルボーン、隕石などのコレクションアイテムを買い取る貸金庫。セキュリティ：低；入手価値：$4,500 - $12,000"
-    },
-    "smash-n-grab-007": {
-      "description": "高級で小規模な宝石店。富裕層向けのラグジュアリー品揃えです。セキュリティ：中；入手価値：$14,000 - $25,000"
-    },
-    "smash-n-grab-008": {
-      "description": "高級で小規模な宝石店。富裕層向けのラグジュアリー品揃えです。セキュリティ：中；入手価値：$9,000 - $20,000"
-    },
-    "smash-n-grab-009": {
-      "description": "カード、ドルボーン、隕石などのコレクションアイテムを買い取る貸金庫。セキュリティ：低；入手価値：$1,000 - $10,000"
-    },
-    "smash-n-grab-010": {
-      "description": "大規模で低価格帯の宝石店。品揃えが豊富です。セキュリティ：中；入手価値：$14,000 - $25,000"
-    },
+    "smash-n-grab-001": {},
+    "smash-n-grab-002": {},
+    "smash-n-grab-003": {},
+    "smash-n-grab-004": {},
+    "smash-n-grab-005": {},
+    "smash-n-grab-006": {},
+    "smash-n-grab-007": {},
+    "smash-n-grab-008": {},
+    "smash-n-grab-009": {},
+    "smash-n-grab-010": {},
     "smash-n-grab-011": {
       "description": "大規模で低価格帯の宝石店。品揃えが豊富です。セキュリティ：中；入手価値：$4,500 - $12,000"
     },
-    "smash-n-grab-012": {
-      "description": "小規模で低価格帯の宝石店。品揃えが豊富です。セキュリティ：中；入手価値：$9,000 - $20,000"
-    },
-    "smash-n-grab-013": {
-      "description": "小規模で低価格帯の宝石店。品揃えが豊富です。セキュリティ：中；入手価値：$9,000 - $20,000"
-    },
-    "smash-n-grab-014": {
-      "description": "カード、ドルボーン、隕石などのコレクションアイテムを買い取る貸金庫。セキュリティ：低；入手価値：$1,000 - $10,000"
-    },
-    "smash-n-grab-015": {
-      "description": "小規模で低価格帯の宝石店。品揃えが豊富です。セキュリティ：低い；入手価値：$1,000〜$10,000"
-    },
-    "smash-n-grab-016": {
-      "description": "小規模で低価格帯の宝石店。品揃えが豊富です。セキュリティ：低い；入手価値：$1,000〜$10,000"
-    },
-    "smash-n-grab-017": {
-      "description": "収集品（カード、ドルボーン、隕石など）を買い取る貸金庫。セキュリティ：低い；入手価値：$4,500〜$12,000"
-    },
-    "smash-n-grab-018": {
-      "description": "収集品（カード、ドルボーン、隕石など）を買い取る貸金庫。セキュリティ：中程度；入手価値：$4,500〜$12,000"
-    },
-    "smash-n-grab-019": {
-      "description": "収集品（カード、ドルボーン、隕石など）を買い取る貸金庫。セキュリティ：低い；入手価値：$1,000〜$10,000"
-    },
-    "smash-n-grab-020": {
-      "description": "収集品（カード、ドルボーン、隕石など）を買い取る貸金庫。セキュリティ：低い；入手価値：$4,500〜$12,000"
-    },
-    "smash-n-grab-021": {
-      "description": "収集品（カード、ドルボーン、隕石など）を買い取る貸金庫。セキュリティ：低い；入手価値：$4,500〜$12,000"
-    },
-    "smash-n-grab-022": {
-      "description": "小規模で高価格帯の宝石店。富裕層向けに高級品が揃っています。セキュリティ：中程度；入手価値：$14,000〜$25,000"
-    },
-    "smash-n-grab-023": {
-      "description": "大規模で高価格帯の宝石店。富裕層向けに高級品が揃っています。セキュリティ：中程度；入手価値：$14,000〜$25,000"
-    },
-    "smash-n-grab-024": {
-      "description": "小規模で高価格帯の宝石店。富裕層向けに高級品が揃っています。セキュリティ：中程度；入手価値：$14,000〜$25,000"
-    },
-    "smash-n-grab-025": {
-      "description": "大規模で高価格帯の宝石店。富裕層向けに高級品が揃っています。セキュリティ：中程度；入手価値：$14,000〜$25,000"
-    },
-    "smash-n-grab-026": {
-      "description": "小規模で高価格帯の宝石店。富裕層向けに高級品が揃っています。セキュリティ：中程度；入手価値：$9,000〜$20,000"
-    },
-    "smash-n-grab-027": {
-      "description": "収集品（カード、ドルボーン、隕石など）を買い取る貸金庫。セキュリティ：中程度；入手価値：$4,500〜$12,000"
-    },
-    "smash-n-grab-028": {
-      "description": "大規模で低価格帯の宝石店。品揃えが豊富です。セキュリティ：中程度；入手価値：$14,000〜$25,000"
-    },
-    "smash-n-grab-029": {
-      "description": "小規模で高価格帯の宝石店。富裕層向けに高級品が揃っています。セキュリティ：中程度；入手価値：$14,000〜$25,000"
-    },
-    "smash-n-grab-030": {
-      "description": "小規模で高価格帯の宝石店。富裕層向けに高級品が揃っています。セキュリティ：中程度；入手価値：$9,000〜$20,000"
-    },
-    "smash-n-grab-031": {
-      "description": "大型の低価格帯ジュエリーショップ。品揃えが豊富です。セキュリティ：中；入手価値：$14,000 - $25,000"
-    },
-    "smash-n-grab-032": {
-      "description": "大型の高価格帯ジュエリーショップ。富裕層向けの高級品を扱っています。セキュリティ：中；入手価値：$14,000 - $25,000"
-    },
-    "smash-n-grab-033": {
-      "description": "収集品（カード、ドルボーン、隕石など）を購入する貸金庫店です。セキュリティ：低；入手価値：$1,000 - $10,000"
-    },
-    "smash-n-grab-034": {
-      "description": "収集品（カード、ドルボーン、隕石など）を購入する貸金庫店です。セキュリティ：低；入手価値：$1,000 - $10,000"
-    },
-    "smash-n-grab-035": {
-      "description": "収集品（カード、ドルボーン、隕石など）を購入する貸金庫店です。セキュリティ：中；入手価値：$4,500 - $12,000"
-    },
+    "smash-n-grab-012": {},
+    "smash-n-grab-013": {},
+    "smash-n-grab-014": {},
+    "smash-n-grab-015": {},
+    "smash-n-grab-016": {},
+    "smash-n-grab-017": {},
+    "smash-n-grab-018": {},
+    "smash-n-grab-019": {},
+    "smash-n-grab-020": {},
+    "smash-n-grab-021": {},
+    "smash-n-grab-022": {},
+    "smash-n-grab-023": {},
+    "smash-n-grab-024": {},
+    "smash-n-grab-025": {},
+    "smash-n-grab-026": {},
+    "smash-n-grab-027": {},
+    "smash-n-grab-028": {},
+    "smash-n-grab-029": {},
+    "smash-n-grab-030": {},
+    "smash-n-grab-031": {},
+    "smash-n-grab-032": {},
+    "smash-n-grab-033": {},
+    "smash-n-grab-034": {},
+    "smash-n-grab-035": {},
     "tattoo-003": {
       "description": "ライトとシェーディングの技術で知られ、顔装飾も提供しているタトゥーサロンです。スタイル：ブラック＆グレー"
     },
@@ -1759,15 +1589,11 @@
     "convenience-store-050": {
       "description": "UV室には安全箱があります。メンバーはコードが 1739 と報告しており、その中には収集品カードとレアなリボルバーが入っています。"
     },
-    "random-event-002": {
-      "description": "{place}の咆哮を聞き、沼地を追跡しました。私は籐人形を見つけ、意識を失いました。またもや沼地に遭遇"
-    },
+    "random-event-002": {},
     "random-event-003": {
       "description": "どこにもない場所で射撃練習をしている、おそらく酩酊した赤い肌男二人がいます...あなたは参加できます"
     },
-    "hidden-package-004": {
-      "description": "{place}の中"
-    },
+    "hidden-package-004": {},
     "landmark-040": {
       "description": "ベイ・ハーバーのブッチャーの家"
     },
@@ -1780,27 +1606,21 @@
     "hidden-package-007": {
       "description": "1階（階段を登って）、奥の部屋の中にある床です。黄色い箱には2枚目（ランダム）のカードが入っています"
     },
-    "race-001": {
-      "description": "{place}山の頂上付近"
-    },
+    "race-001": {},
     "pool-001": {
       "description": "衣服が無料のリゾート"
     },
     "random-event-004": {
       "description": "薬物荷物の機体が墜落しました > 収集する > NPCを殺す > カモナは近づいていますに注意してください > ドロスをベインの倉庫で売却"
     },
-    "vehicle-spawn-002": {
-      "description": "{place} - ファイタージェットを手に入れろ"
-    },
+    "vehicle-spawn-002": {},
     "hidden-package-010": {
       "description": "レオニダの田舎にある川沿いの小さな倉庫で見つかったもの"
     },
     "random-event-005": {
       "description": "花に囲まれた、菌を放出する人形型の木です。近くに長時間滞在すると、生物が登場するカットシーンがトリガーされます"
     },
-    "weapon-spawn-001": {
-      "description": "{place}の塔の上にはスナイパーライフルがあります"
-    },
+    "weapon-spawn-001": {},
     "hidden-package-013": {
       "description": "店の側面のテラスにあるベンチにあります"
     },
@@ -1855,21 +1675,15 @@
     "meteorite-003": {
       "description": "木の下に隠れています"
     },
-    "meteorite-004": {
-      "description": "{place}の横"
-    },
+    "meteorite-004": {},
     "meteorite-005": {
       "description": "キャンプ近くの木の下に近く"
     },
     "arcade-002": {
       "description": "ダイナーの側で発見されたもの"
     },
-    "basketball-031": {
-      "description": "トレーラーを移動させるまで、スコアは取れません。"
-    },
-    "basketball-039": {
-      "description": "{place}がもうあなたの安全屋ではない場合、メンバーによるとヘリコプターが必要と報告されています。"
-    },
+    "basketball-031": {},
+    "basketball-039": {},
     "basketball-047": {
       "description": "建物の屋根の上、2階に。"
     },
@@ -2059,33 +1873,15 @@
     "drone-race-006": {
       "description": "場所：ミリポート"
     },
-    "drone-race-007": {
-      "description": "場所：ドレイパー島"
-    },
-    "drone-race-008": {
-      "description": "場所：ドレイパー島"
-    },
-    "drone-race-009": {
-      "description": "場所：ドレイパー島"
-    },
-    "drone-race-010": {
-      "description": "場所：ポート・ゲルホーン"
-    },
-    "drone-race-011": {
-      "description": "場所：ポート・ゲルホーン"
-    },
-    "drone-race-012": {
-      "description": "場所：ポート・ゲルホーン"
-    },
-    "drone-race-013": {
-      "description": "場所：ウェーニング・サンズ"
-    },
-    "drone-race-014": {
-      "description": "場所：ウェーニング・サンズ"
-    },
-    "drone-race-015": {
-      "description": "場所：ウェーニング・サンズ"
-    },
+    "drone-race-007": {},
+    "drone-race-008": {},
+    "drone-race-009": {},
+    "drone-race-010": {},
+    "drone-race-011": {},
+    "drone-race-012": {},
+    "drone-race-013": {},
+    "drone-race-014": {},
+    "drone-race-015": {},
     "drone-race-016": {
       "description": "場所：アンブロジア"
     },
@@ -2095,24 +1891,14 @@
     "drone-race-018": {
       "description": "場所：アンブロジア"
     },
-    "drone-race-019": {
-      "description": "場所：ヴィースビーチ"
-    },
+    "drone-race-019": {},
     "drone-race-020": {
       "description": "パースは 1 分 41 秒。コースは被覆駐車場を二度通過する。後の広場を下り、二つ目の低い開口部に向かい、ランプの矢印と合わせ、その後曲がる。"
     },
-    "drone-race-021": {
-      "description": "場所：ヴィースビーチ"
-    },
-    "drone-race-022": {
-      "description": "場所：バックスキン・スワンプ"
-    },
-    "drone-race-023": {
-      "description": "場所：バックスキン・スワンプ"
-    },
-    "drone-race-024": {
-      "description": "場所：バックスキン・スワンプ"
-    },
+    "drone-race-021": {},
+    "drone-race-022": {},
+    "drone-race-023": {},
+    "drone-race-024": {},
     "drone-race-025": {
       "description": "場所：バルセロ"
     },
@@ -2143,21 +1929,11 @@
     "drone-race-034": {
       "description": "場所：ダルトン島"
     },
-    "drone-race-035": {
-      "description": "場所：ダルトン島"
-    },
-    "drone-race-036": {
-      "description": "場所：ダルトン島"
-    },
-    "drone-race-037": {
-      "description": "場所：ワトソン湾"
-    },
-    "drone-race-038": {
-      "description": "場所：ワトソン湾"
-    },
-    "drone-race-039": {
-      "description": "場所：ワトソン湾"
-    },
+    "drone-race-035": {},
+    "drone-race-036": {},
+    "drone-race-037": {},
+    "drone-race-038": {},
+    "drone-race-039": {},
     "drone-race-040": {
       "description": "場所：ハムレット"
     },
@@ -2167,9 +1943,7 @@
     "drone-race-042": {
       "description": "場所：ハムレット"
     },
-    "fence-010": {
-      "description": "ブレットとの最初の狩猟ミッションの後、彼らは Killtelligence SM-69 スナイパーライフルをあなたに与えます。"
-    },
+    "fence-010": {},
     "fishing-012": {
       "description": "メンバーが報告によると、これは大型カワトビ（カルスの魚のチャレンジ）用の淡水スポットであり、コビアではありません：中規模の淡水用餌を使用してください。"
     },
@@ -2182,30 +1956,16 @@
     "footwear-017": {
       "description": "スニーカーとアクセサリーに特化した靴屋。"
     },
-    "gang-operation-033": {
-      "description": "ギャング：その他の犯罪者。奥の安全箱には現金があり、隠れ家完了を達成します。"
-    },
-    "gang-operation-034": {
-      "description": "ギャング：ファイナル・チャプター MC；重要な宝物：ファイナル・チャプターショートストローショットガン、デビルズ・ロップガランテット"
-    },
-    "gang-operation-036": {
-      "description": "ギャング：その他の犯罪者；重要な宝物：キングピンヒーステンアサルトライフル、プロジェン・ロイヤルルービーエメラス"
-    },
-    "gang-operation-037": {
-      "description": "ギャング：他の犯罪者；重要な財宝：ゾディアック・ニッパー .38 ピストル"
-    },
+    "gang-operation-033": {},
+    "gang-operation-034": {},
+    "gang-operation-036": {},
+    "gang-operation-037": {},
     "gang-operation-038": {
       "description": "ギャング：他の犯罪者；重要な財宝：クロニック・ヴァトラ SMG、バピッド・カッティベーターサンドキング。メンバーが西側の upstairs オフィスにある安全箱があると報告しています。"
     },
-    "gang-operation-039": {
-      "description": "Ultimate Edition only.のみ有効です。ギャング：PTT Youngin$；重要な財宝：エリスフレッシュ DSG9 SMG、マイバツト・トロピカルマンチェズ"
-    },
-    "gang-operation-041": {
-      "description": "ギャング：他の犯罪者；重要な財宝：ホストイルスーパー400ショットガン。メンバーがすべての重要財宝を取得するには屋内にある安全箱も撃つ必要があると報告しています。"
-    },
-    "gang-operation-042": {
-      "description": "ギャング：ラ・ポリージャネグラ；重要な財宝：ラ・ポリージャネグラ VF-G1 アサルトライフル、B&G アークロイヤルクォンタム時計、カニスブラックモths カマチョ"
-    },
+    "gang-operation-039": {},
+    "gang-operation-041": {},
+    "gang-operation-042": {},
     "magazine-004": {
       "description": "それを入手するには切り刻み工具が必要です。"
     },
@@ -2242,60 +2002,32 @@
     "safe-001": {
       "description": "入ってすぐの二番目のテーブルに、コードがメモ書きで貼られています。メンバーはコード「0278」と「5594」を報告しました。"
     },
-    "safe-004": {
-      "description": "コード：6823"
-    },
+    "safe-004": {},
     "safe-006": {
       "description": "コード：6823"
     },
-    "safe-009": {
-      "description": "コード：6969"
-    },
-    "safe-011": {
-      "description": "コード：1982"
-    },
-    "safe-012": {
-      "description": "実験室のノートに赤丸で囲まれています。コード：2121"
-    },
-    "safe-015": {
-      "description": "北東隅にある小さなオフィスです。コード：0300"
-    },
-    "safe-018": {
-      "description": "コード：4124"
-    },
-    "safe-022": {
-      "description": "冷蔵庫上のメモ書きにあります。コード：4444"
-    },
+    "safe-009": {},
+    "safe-011": {},
+    "safe-012": {},
+    "safe-015": {},
+    "safe-018": {},
+    "safe-022": {},
     "safe-023": {
       "description": "裏のオフィスの後、屋根からの入り口から入ってください。また、安全室後のコンピュータにもあります。コード：9256"
     },
-    "safe-026": {
-      "description": "メンバーはコード「1122」を報告しました。"
-    },
-    "safe-027": {
-      "description": "コード：1965"
-    },
-    "safe-028": {
-      "description": "メンバーはコード「5800」を報告しました（コードは異なる場合があります）。"
-    },
-    "safe-029": {
-      "description": "メンバーはコード「8046」を報告しました。"
-    },
-    "safe-034": {
-      "description": "コード：1819。また、メンバーはコード「1819」も報告しています。"
-    },
-    "safe-035": {
-      "description": "コード：1886。"
-    },
+    "safe-026": {},
+    "safe-027": {},
+    "safe-028": {},
+    "safe-029": {},
+    "safe-034": {},
+    "safe-035": {},
     "safe-036": {
       "description": "壁面にコードが記されている。サイドルームの壁にある。,"
     },
     "safe-039": {
       "description": "コード: 6769"
     },
-    "standout-vehicle-001": {
-      "description": "セット：Ripped & Shredded; Rusted '74 Declasse Vamos once owned by outlaws Martha and Lyle. Found in an abandoned shed in Bonanza."
-    },
+    "standout-vehicle-001": {},
     "standout-vehicle-002": {
       "description": "セット：Pedal Power; One-of-a-kind Del Perro Erode. Found hanging from a bizarre wooden figure in the forest near Bonanza."
     },
@@ -2305,603 +2037,249 @@
     "standout-vehicle-004": {
       "description": "セット：Law & Order; Extra-rugged Bravado Bison 1800, modified for extreme cross-country pursuits. Found at a highway patrol station in Moreau. A stone's throw from the police station. A member reports it's inside the police station garage."
     },
-    "standout-vehicle-006": {
-      "description": "セット：All-Terrain; Custom '82 Canis Crawler owned by podcaster Nancy Buchanan. Found in the garage at her residence in Moreau. It's in the garage. A member reports the code 6156, given by the woman at the cell tower. A member reports it only spawned after opening the cell tower and reading the messages on the computer."
-    },
-    "standout-vehicle-007": {
-      "description": "セット：Leonida Man; Custom Maibatsu Manchez covered in activist stickers. Seemingly abandoned on a bridge near Grayson."
-    },
-    "standout-vehicle-010": {
-      "description": "セット：Lowriders; Stylish lowrider kept at an M7 weed operation near Millport. Built from a '65 Albany Buccaneer."
-    },
-    "standout-vehicle-011": {
-      "description": "セット：Leonida Man; '70 Vapid Reclaimer promoting Finns Diner, parked by the side of the road in Millport."
-    },
+    "standout-vehicle-006": {},
+    "standout-vehicle-007": {},
+    "standout-vehicle-010": {},
+    "standout-vehicle-011": {},
     "standout-vehicle-012": {
       "description": "セット：Fine Art; Custom '74 Bravado Youga belonging to a psychic in Grayson. Found parked on the corner of her street."
     },
-    "standout-vehicle-014": {
-      "description": "セット：Fine Art; Unique '86 Declasse Rancher with a trippy paint job, discovered in a barn near Kalaga Reservoir."
-    },
-    "standout-vehicle-015": {
-      "description": "セット：Leonida Man; '98 Declasse Burrito owned by a conspiracy theorist with suspicions about the true intentions of SERA. Parked by a home in Millport."
-    },
-    "standout-vehicle-017": {
-      "description": "セット：DriveShaft Famous; Custom '59 Albany Devanity, carefully maintained by widow Butter Collins at her farmhouse in North Leonard County."
-    },
-    "standout-vehicle-018": {
-      "description": "セット：Topper; '86 Declasse Rancher converted to advertise a tourist attraction in Manifest Canyon. In the garage of the Red Apple Orchard."
-    },
-    "standout-vehicle-019": {
-      "description": "セット：All-Terrain; '73 BF Injection modified for extra speed and traction. Discovered at Thrillbilly Mud Club."
-    },
-    "standout-vehicle-020": {
-      "description": "セット：パトリオット。Vapid Marshall が Thrillbilly Mud Club で Patriot Beer を宣伝している。Thrillbilly Mud Club のバーのそば、ほぼそのドアの前に駐車されている。"
-    },
-    "standout-vehicle-022": {
-      "description": "セット：Blinged Up。「96」年式 Pegassi Infernus にカスタムメイドが施された。Ambrosia にある家の外で発見された。"
-    },
-    "standout-vehicle-024": {
-      "description": "セット：Fine Art。「79」年式 Bravado Youga XL で、金属をインスピレーションとしたデザインを採用している。Port Gellhorn の一部のサタニストによって所有されている。この車両は Vapid Driveshaft Marshall である場合もある。"
-    },
-    "standout-vehicle-025": {
-      "description": "セット：All-Terrain。Kolts がオフロード走行用にカスタマイズしたワンオフの Vapid Caracara 4x4。Port Gellhorn の Brooks Boatworks ドックで発見された。"
-    },
-    "standout-vehicle-026": {
-      "description": "セット：Clout Chaser。Ambrosia Copperheads ライバーを施した Bravado Gauntlet Hellfire。スーパーファンのガレージ内で見つかった。"
-    },
-    "standout-vehicle-027": {
-      "description": "セット：Ripped & Shredded。カスタムライバーが施された Bravado Gauntlet Hellfire で、Final Chapter によって Ambrosia のガレージに保管されている。"
-    },
+    "standout-vehicle-014": {},
+    "standout-vehicle-015": {},
+    "standout-vehicle-017": {},
+    "standout-vehicle-018": {},
+    "standout-vehicle-019": {},
+    "standout-vehicle-020": {},
+    "standout-vehicle-022": {},
+    "standout-vehicle-024": {},
+    "standout-vehicle-025": {},
+    "standout-vehicle-026": {},
+    "standout-vehicle-027": {},
     "standout-vehicle-028": {
       "description": "セット：Ripped & Shredded。「68」年式 Classique Stallion にユニークで目立つメイドが施された。Ambrosia 近くのガレージ内で見つかった。バールに入るにはコードが必要である。2 つのメンバーは、そのバールのコードを「120113」と報告している。また、あるメンバーは、バーンのドアのコードも「120113」であると報告した。"
     },
-    "standout-vehicle-029": {
-      "description": "セット：Ripped & Shredded。Kolt & Associates に襲われた廃墟となったホテルで発見されたカスタム Vapid Dominator。追加のスラストのためにスーパーチャージされている。"
-    },
-    "standout-vehicle-030": {
-      "description": "セット：Chopper。ユニークな仕上がりを持つワンオフの LCC Avarus で、Final Chapter によって所有されている。Lake Leonida のバイカーバー近くの家の外で見つかった。The Thirsty Wolf バイカーバーから角を曲がった場所にある。"
-    },
+    "standout-vehicle-029": {},
+    "standout-vehicle-030": {},
     "standout-vehicle-031": {
       "description": "セット：Fine Art。Vandalized Nagasaki Carbon RS。Belville にあるバイカーバーの近く、木に吊り下げられた状態で発見された。"
     },
-    "standout-vehicle-032": {
-      "description": "セット：Retro。「61」年式 Sirius Sungrazer で良好な状態を保ちつつカスタム仕様が施されている。Ambrosia の工場拡張地を挟んだ住宅地で発見された。"
-    },
-    "standout-vehicle-033": {
-      "description": "セット：Chopper。Final Chapter の執行者によって所有される Western Zombie Bobber。Belville にある田舎の工場で発見された。"
-    },
-    "standout-vehicle-034": {
-      "description": "セット：Leonida Man。「84」年式 Karin Rebel を Vandalized し、Port Gellhorn の新婚夫妻が誓いを尊重しなかったために属している。数回訪れ、ゲーム内の何日かの間隔を置いて戻ってこなければ、車は現れない。"
-    },
-    "standout-vehicle-035": {
-      "description": "セット：Topper。「81」年式 Declasse Walton で、果物屋が Port Gellhorn に広告として使用している。Sarena's Bargain Store から少し下流の場所にある。"
-    },
-    "standout-vehicle-036": {
-      "description": "セット：Patriot。星条旗をイメージした仕様が施された頑丈な Vapid Caracara 4x4 で、Kolt & Associates が Port Gellhorn のガレージに保管している。"
-    },
-    "standout-vehicle-037": {
-      "description": "セット：Pedal Power。Port Gellhorn にある路地裏の記念碑の一部として白く塗られた珍しい Walter Cruiser。"
-    },
-    "standout-vehicle-038": {
-      "description": "セット：ストリートレーサー。ベルビルにある富裕な邸宅で発見された、レース準備済みのオセロット・ジュグラー"
-    },
-    "standout-vehicle-039": {
-      "description": "セット：ホットロッド。ミニチュア型ホットロッドに似た大改造の'32 ヴェイパイド・ゴルファー。リーフリンクスのガレージで見つかったもの"
-    },
-    "standout-vehicle-040": {
-      "description": "セット：ドンクス。パープル finish を持つバッキンガム・ウィンザー・ドロップから作られたユニークなドンク。サウンド4サウンド録音スタジオで発見されたもの"
-    },
-    "standout-vehicle-041": {
-      "description": "セット：ドンクス。サン4サンがラ・ペルレの邸宅に保管している、ドングー変換とカスタム finish を施したペガッシ・トルオ。ラ・ペルレ消防署から徒歩圏内にある"
-    },
-    "standout-vehicle-042": {
-      "description": "セット：ロー＆オーダー。ヴィースビーチでの VCPD 採用活動で見つかったユニークなペガッシ・テンペスタ"
-    },
-    "standout-vehicle-043": {
-      "description": "セット：スワンプスタイル。バックスキン・スワンプで全アライグマを訓練しようとする女性に属する、カスタム finish を施したユニークなエアゲーター・エアーボート 09"
-    },
-    "standout-vehicle-044": {
-      "description": "セット：ウルトラルクス。薬物王の邸宅がリアルト諸島にある駐車場で発見された、血紅色のデザインを持つカスタムプロジェン・エメラス"
-    },
-    "standout-vehicle-045": {
-      "description": "セット：ドンクス。サン4サンのガレージで発見された、目白粉ピンクに改造された'72 デクラッセ・ツループのユニークなドンク"
-    },
-    "standout-vehicle-046": {
-      "description": "セット：トッパー。ゲールホーンにある廃墟となったジュースバーを宣伝する'70 ヴェイパイド・ガナド"
-    },
-    "standout-vehicle-047": {
-      "description": "セット：ファインアート。Gellhorn Raceway 近くのパーティハウス外で見つかった、ファンタジーアートをスプレー塗装したカスタム'79 ブラバード・ユーガ XL"
-    },
-    "standout-vehicle-048": {
-      "description": "セット：オールテリテン。武装商人によってバルセロ倉庫に保管されている、ユニークな finish を持つ改造カニスカンチャモ"
-    },
-    "standout-vehicle-049": {
-      "description": "セット：ウルトラルクス。アンドリュー・ノッド所有のワックスマン諸島にある彼の豪華邸宅で見つかったカスタムトルファデ・スラックス"
-    },
+    "standout-vehicle-032": {},
+    "standout-vehicle-033": {},
+    "standout-vehicle-034": {},
+    "standout-vehicle-035": {},
+    "standout-vehicle-036": {},
+    "standout-vehicle-037": {},
+    "standout-vehicle-038": {},
+    "standout-vehicle-039": {},
+    "standout-vehicle-040": {},
+    "standout-vehicle-041": {},
+    "standout-vehicle-042": {},
+    "standout-vehicle-043": {},
+    "standout-vehicle-044": {},
+    "standout-vehicle-045": {},
+    "standout-vehicle-046": {},
+    "standout-vehicle-047": {},
+    "standout-vehicle-048": {},
+    "standout-vehicle-049": {},
     "standout-vehicle-050": {
       "description": "セット：ストリートレーサー。リックルーバにある古い建物で、グアルディア兄弟によって保管されているレース用モッドを施したワンオフベネフェクター・シャフター S"
     },
-    "standout-vehicle-051": {
-      "description": "セット：ウルトラルクス。車盗賊たちによってワックスマン諸島に隠されたプロジェン・エメラス。カスタムモッドとパープル finish を備えている"
-    },
-    "standout-vehicle-052": {
-      "description": "セット：レトロ。スターフィッシュ諸島の別荘で見つかった、追加の贅沢を目的として富裕な所有者が改造した Pfister Comet S2"
-    },
+    "standout-vehicle-051": {},
+    "standout-vehicle-052": {},
     "standout-vehicle-053": {
       "description": "セット：ロー＆オーダー。カプリ警察本部外で展示されているプロモーション用インベテロ・コケット。カプリ警察署近くの街路にある。メンバーは登録できないと報告している"
     },
-    "standout-vehicle-054": {
-      "description": "セット：リップ＆シャreddド；'65 ダンデレイ・チノ、モダンなミューズカーオーバーホールを施したまま。ルイットーバの船塢にグアルディア兄弟によって保管されている。"
-    },
-    "standout-vehicle-055": {
-      "description": "セット：レオニダマン；'71 デクラッセ・パークランド、異形ドキュメンタリーからインスピレーションを得た DIY ペイントジョブを施したまま。カプリにある住宅地で発見された。"
-    },
-    "standout-vehicle-056": {
-      "description": "セット：ホットロッドズ；キャピタルアメリカンなホットロードで、'32 ヴァPid・ハスラーとして生まれ変わったもの。カプリのビーチフロントホテルで見つかった。"
-    },
+    "standout-vehicle-054": {},
+    "standout-vehicle-055": {},
+    "standout-vehicle-056": {},
     "standout-vehicle-058": {
       "description": "セット：レオニダマン；コンペティティブエッジのための追加スピードを備えたマウバツ・ブームザムズアップグレード版。ルイットーバにあるガレージで発見された。"
     },
     "standout-vehicle-059": {
       "description": "セット：スローバック；成功したfumigation会社の所有物である'98 デクラッセ・ブルリト、カプリにある住宅地の外に駐車されている。"
     },
-    "standout-vehicle-060": {
-      "description": "セット：オールテレーン；カスタムフィニッシュを施された重厚な強化ヴァpid・サンドキングXT、ノースマリアナ郡の大型工場で見つかった。"
-    },
-    "standout-vehicle-061": {
-      "description": "セット：ガールipop；ユニークなフィニッシュとバックにインフレイラブルフラミンゴを備えた'84 デクラッセ・ボブキャットXL、ボブカティキーにある駐車場に駐車されている。"
-    },
-    "standout-vehicle-062": {
-      "description": "セット：リップ＆シャreddド；違法なチャッショプで発見された'77 インポンテ・フェニックス、カスタムデザインとスーパーチャージャーを備えている。サルトンで見つかった。"
-    },
+    "standout-vehicle-060": {},
+    "standout-vehicle-061": {},
+    "standout-vehicle-062": {},
     "standout-vehicle-063": {
       "description": "ハーンズ・リッジウェイタンク、秘密のプレジデント・ルソのバンカークエストラインの報酬である。ビッグパインにあるこのIAAバナーの車両ベイに待機している：森でコード085355を入力してハッチを開き、電源をオンにし、オフィスの録音を再生し、制御室のボタンを押すこと。ガレージには保存できないが、常にここからリスポーンする。"
     },
     "standout-vehicle-064": {
       "description": "セット：レースバイクズ；PTTヤングイン$によってカスタマイズされ、サウスサイドにある倉庫に保管されたマウバツ・マンチェーズ、ユニークなエディションの報酬である。"
     },
-    "standout-vehicle-065": {
-      "description": "セット：ホットロッドズ；'72 デクラッセ・ピカドールから組み立てられたホットロードで、カスタムフラメデコールとモッドを備えたもの。ノースマリアナ郡にある古い鉄道敷地で見つかった。他のコンテナによってブロックされたSCOOP容器の内部である：近所のブルドーザーを使ってそれらを先に移動させること。"
-    },
-    "standout-vehicle-066": {
-      "description": "セット：レトロ；ボブカティキーにある空港で発見されたラップウィング300-H、軍事車両に少し似せたように改造されている。"
-    },
+    "standout-vehicle-065": {},
+    "standout-vehicle-066": {},
     "standout-vehicle-067": {
       "description": "セット：トッパー；グラッスリバーズデザートショップによる配送に使われたブライトボックスビル、ザ・チェリーポップパーから数歩離れた場所に駐車されている。"
     },
-    "standout-vehicle-068": {
-      "description": "セット：ストリートレーサー；レース仕様まで改造されたワンオフのグランフォルマ・ゾルルスー、ピーコックエステーツにある高級住宅地で発見された。"
-    },
-    "standout-vehicle-070": {
-      "description": "セット：レトロ；ユニークなフィニッシュを備えた'72 ウェスタン・クリフハンガー、ワトソンベイにあるウォーターフロントシャックの外で見つかった。"
-    },
+    "standout-vehicle-068": {},
+    "standout-vehicle-070": {},
     "standout-vehicle-071": {
       "description": "セット：オールテレーン；カスタマイズされたストライキングカニス・カンチャコ、ラポリルネガによって改造され、ワトソンベイにある遠隔地所有地で発見された。"
     },
-    "standout-vehicle-073": {
-      "description": "セット：オールテリテン；'67 ディークランス Yosemite。オフロード用改造済み。Watson Bay の住宅の外で発見されました。"
-    },
-    "standout-vehicle-074": {
-      "description": "セット：ペダルパワー；Tuff BMX。元はスタントライダーを志す者所有。Hamlet の廃池で見つかりました。"
-    },
-    "standout-vehicle-075": {
-      "description": "セット：チョッパー；ユニークな LCC Avarus。ワンオフデザインで、Hamlet のガレージ内に見つかりました。"
-    },
-    "standout-vehicle-076": {
-      "description": "セット：ローライダー；'77 Albany Manana から改造された豪華なローライダー。M7 が Hamlet の廃車場で保管しています。"
-    },
-    "standout-vehicle-077": {
-      "description": "セット：オールテリテン；'77 BF Bandito。上質なオフロード性能のためにカスタマイズ済み。Boone Speedway で発見されました。"
-    },
-    "standout-vehicle-078": {
-      "description": "セット：レオニダ・マン；目立つカラーリングを持つカスタム Seashark Azure。Pelican Valley の所有者の近くで見つかりました。"
-    },
-    "standout-vehicle-079": {
-      "description": "セット：スワンプスタイル；生物学者が遠隔研究拠点で使用するカスタム Airgator Airboat 09。Pelican Valley で発見されました。"
-    },
-    "standout-vehicle-081": {
-      "description": "セット：クローチェイサー；Livestreamer Merman Ray が所有する Lure Predator L20S。Gambit Bay の小さな島で見つかりました。"
-    },
-    "standout-vehicle-082": {
-      "description": "セット：ファインアート；海を航行するガレオンを描いたスプレー塗りの'79 Bravado Youga XL。Key Lento のボート修理業で発見されました。"
-    },
-    "standout-vehicle-083": {
-      "description": "セット：レオニダ・マン；祝祭の雰囲気が満ちたユニークに改造された Nagasaki Tao。Key Lento の家の外で見つかりました。"
-    },
-    "standout-vehicle-084": {
-      "description": "セット：トッパー；シーフードレストランがカテリングと配送用に使用する Vapid Shifter。Shrimp & Save（そのライブラリーを広告する店舗）の外で待機中。"
-    },
-    "standout-vehicle-085": {
-      "description": "セット：トッパー；ピザ屋が配送用に使用する Declasse Akane。Key Lento で発見されました。"
-    },
-    "stunt-jump-002": {
-      "description": "チャレンジ：釣り小屋のジャンプを着陸させること。"
-    },
-    "stunt-jump-003": {
-      "description": "チャレンジ：バックカントリーラジオを聴きながらパートナーとジャンプに着陸させること。"
-    },
-    "stunt-jump-004": {
-      "description": "チャレンジ：ダブルバックフリップを着陸させること。"
-    },
-    "stunt-jump-005": {
-      "description": "チャレンジ：反対側の鉄道線上のジャンプを着陸させること。"
-    },
-    "stunt-jump-006": {
-      "description": "チャレンジ：列車の線路をバックフリップで飛び越える。"
-    },
-    "stunt-jump-007": {
-      "description": "チャレンジ：反対側の列車の線路上にジャンプする着地を行う。"
-    },
-    "stunt-jump-008": {
-      "description": "チャレンジ：バックフリップを行う。メンバーは東向きの最初の高速道路に乗るよう言う。"
-    },
-    "stunt-jump-009": {
-      "description": "Challenge: Land the jump over a train."
-    },
-    "stunt-jump-010": {
-      "description": "Challenge: Land the jump using a vehicle from the Pickups category."
-    },
-    "stunt-jump-011": {
-      "description": "Challenge: Land a front flip over the Visitor Center."
-    },
-    "stunt-jump-012": {
-      "description": "Challenge: Land a front flip."
-    },
-    "stunt-jump-013": {
-      "description": "Challenge: Land the jump going over 75mph."
-    },
-    "stunt-jump-014": {
-      "description": "Challenge: Land a double backflip using a Maibatsu Sanchez."
-    },
-    "stunt-jump-015": {
-      "description": "Challenge: Land the jump over a motorhome."
-    },
-    "stunt-jump-016": {
-      "description": "Challenge: Land the jump with your partner."
-    },
-    "stunt-jump-017": {
-      "description": "Challenge: Chain both jumps in the National Park Trail."
-    },
-    "stunt-jump-018": {
-      "description": "Challenge: Chain both jumps in the National Park Trail."
-    },
-    "stunt-jump-019": {
-      "description": "Challenge: Land a front flip."
-    },
-    "stunt-jump-020": {
-      "description": "Challenge: Land the jump going over 70mph and land a backflip."
-    },
-    "stunt-jump-021": {
-      "description": "Challenge: Land the jump going over 70mph using a vehicle from the Muscle category."
-    },
-    "stunt-jump-022": {
-      "description": "チャレンジ：インターステート 27 にジャンプを着地させる。"
-    },
-    "stunt-jump-023": {
-      "description": "チャレンジ：フロントフリップを着地させる。"
-    },
-    "stunt-jump-024": {
-      "description": "チャレンジ：マーカンブラストを使用してジャンプを着地させる。"
-    },
-    "stunt-jump-025": {
-      "description": "チャレンジ：インターステート 45 にジャンプを着地させる。"
-    },
-    "stunt-jump-026": {
-      "description": "チャレンジ：ピックアップカテゴリーの車両を使用してジャンプを着地させる。"
-    },
-    "stunt-jump-027": {
-      "description": "チャレンジ：マニフェストキャニオントレイル上の両方のジャンプを連打する。"
-    },
-    "stunt-jump-028": {
-      "description": "チャレンジ：列車の上でバックフリップを着地させる。"
-    },
-    "stunt-jump-029": {
-      "description": "チャレンジ：マニフェストキャニオントレイル上の両方のジャンプを連打する。"
-    },
+    "standout-vehicle-073": {},
+    "standout-vehicle-074": {},
+    "standout-vehicle-075": {},
+    "standout-vehicle-076": {},
+    "standout-vehicle-077": {},
+    "standout-vehicle-078": {},
+    "standout-vehicle-079": {},
+    "standout-vehicle-081": {},
+    "standout-vehicle-082": {},
+    "standout-vehicle-083": {},
+    "standout-vehicle-084": {},
+    "standout-vehicle-085": {},
+    "stunt-jump-002": {},
+    "stunt-jump-003": {},
+    "stunt-jump-004": {},
+    "stunt-jump-005": {},
+    "stunt-jump-006": {},
+    "stunt-jump-007": {},
+    "stunt-jump-008": {},
+    "stunt-jump-009": {},
+    "stunt-jump-010": {},
+    "stunt-jump-011": {},
+    "stunt-jump-012": {},
+    "stunt-jump-013": {},
+    "stunt-jump-014": {},
+    "stunt-jump-015": {},
+    "stunt-jump-016": {},
+    "stunt-jump-017": {},
+    "stunt-jump-018": {},
+    "stunt-jump-019": {},
+    "stunt-jump-020": {},
+    "stunt-jump-021": {},
+    "stunt-jump-022": {},
+    "stunt-jump-023": {},
+    "stunt-jump-024": {},
+    "stunt-jump-025": {},
+    "stunt-jump-026": {},
+    "stunt-jump-027": {},
+    "stunt-jump-028": {},
+    "stunt-jump-029": {},
     "stunt-jump-030": {
       "description": "チャレンジ：ジョビルトラブルを使用してジャンプを着地させる。"
     },
-    "stunt-jump-031": {
-      "description": "チャレンジ：バピッドマーシャルを使用してジャンプを着地させる。"
-    },
+    "stunt-jump-031": {},
     "stunt-jump-032": {
       "description": "チャレンジ：インターステートヤンキーを使用してジャンプを着地させる。"
     },
-    "stunt-jump-033": {
-      "description": "チャレンジ：3 スター Wanted レベルで 50mph を超えてジャンプを着地させる。"
-    },
-    "stunt-jump-034": {
-      "description": "チャレンジ：サンダーゴルフの上でバックフリップを着地させる。"
-    },
-    "stunt-jump-035": {
-      "description": "チャレンジ：レイオニダ湖の南にある両方のジャンプを連打する。"
-    },
-    "stunt-jump-036": {
-      "description": "チャレンジ：クアドバイクを使用してジャンプを着地させる。"
-    },
-    "stunt-jump-037": {
-      "description": "チャレンジ：センター・オブ・プライア＆パースの上でバックフリップを着地させる。"
-    },
-    "stunt-jump-038": {
-      "description": "チャレンジ：レオンイダ湖の南にあるジャンプを 2 つ連続で着地する。"
-    },
-    "stunt-jump-039": {
-      "description": "チャレンジ：マイバツ・サンチェスを使って、2 スター Wanted レベルでのジャンプを着地させる。"
-    },
+    "stunt-jump-033": {},
+    "stunt-jump-034": {},
+    "stunt-jump-035": {},
+    "stunt-jump-036": {},
+    "stunt-jump-037": {},
+    "stunt-jump-038": {},
+    "stunt-jump-039": {},
     "stunt-jump-040": {
       "description": "チャレンジ：アグロフィード＆ファームサプライの屋上でジャンプを着地させる。"
     },
-    "stunt-jump-041": {
-      "description": "スタントジャンプチャレンジ：マイバツ・サンチェスで 2 スターの Wanted レベルのままジャンプを完了する。チャレンジ：マイバツ・サンチェスを使って、2 スター Wanted レベルでのジャンプを着地させる。"
-    },
-    "stunt-jump-042": {
-      "description": "チャレンジ：マイバツ・サンチェスを使ったダブルバックフリップを着地させる。"
-    },
-    "stunt-jump-043": {
-      "description": "チャレンジ：マイバツ・サンチェスを使って、2 スター Wanted レベルでのジャンプを着地させる。"
-    },
-    "stunt-jump-044": {
-      "description": "チャレンジ：バックフリップを着地させる。"
-    },
+    "stunt-jump-041": {},
+    "stunt-jump-042": {},
+    "stunt-jump-043": {},
+    "stunt-jump-044": {},
     "stunt-jump-045": {
       "description": "チャレンジ：グロリアーナ・ブルースラジオを聴きながら、ホウー dairy の倉庫の上でジャンプを着地させる。"
     },
-    "stunt-jump-046": {
-      "description": "チャレンジ：フロントフリップを着地させる。"
-    },
-    "stunt-jump-047": {
-      "description": "チャレンジ：インターステート 97 でジャンプを着地させる。"
-    },
-    "stunt-jump-048": {
-      "description": "チャレンジ：個人所有の車両を使って、80mph を超える速度でジャンプを着地させる。"
-    },
-    "stunt-jump-049": {
-      "description": "チャレンジ：ピックアップカテゴリーの車両を使って、75mph を超える速度でジャンプを着地させる。"
-    },
+    "stunt-jump-046": {},
+    "stunt-jump-047": {},
+    "stunt-jump-048": {},
+    "stunt-jump-049": {},
     "stunt-jump-050": {
       "description": "チャレンジ：マーカン・アウトローを使ったジャンプを着地させる。"
     },
-    "stunt-jump-051": {
-      "description": "チャレンジ：マッスルカテゴリーの車両を使って、3 スター Wanted レベルでのジャンプを着地させる。"
-    },
-    "stunt-jump-052": {
-      "description": "チャレンジ：シンフォニー FM を聴きながらフロントフリップを着地させる。"
-    },
-    "stunt-jump-053": {
-      "description": "チャレンジ：個人所有の車両を使ったジャンプを着地させる。"
-    },
-    "stunt-jump-054": {
-      "description": "チャレンジ：廃棄物輸送サービスによる両方のジャンプを繋ぐ。"
-    },
-    "stunt-jump-055": {
-      "description": "チャレンジ：個人車両を使用してパートナーと共にジャンプ着地する。"
-    },
-    "stunt-jump-056": {
-      "description": "チャレンジ：フロントフリップを着地させる。"
-    },
-    "stunt-jump-057": {
-      "description": "チャレンジ：廃棄物輸送サービスによる両方のジャンプを繋ぐ。"
-    },
-    "stunt-jump-058": {
-      "description": "チャレンジ：インターステート97号線でジャンプを着地させる。"
-    },
-    "stunt-jump-059": {
-      "description": "チャレンジ：黄色いタクシーを使用してジャンプを着地させる。"
-    },
-    "stunt-jump-060": {
-      "description": "チャレンジ：距離が350フィートを超えてジャンプを着地させる。"
-    },
-    "stunt-jump-061": {
-      "description": "チャレンジ：パートナーと共にジャンプを着地させる。"
-    },
-    "stunt-jump-062": {
-      "description": "チャレンジ：ブラックホールの看板を通過するバックフリップを着地させる。"
-    },
-    "stunt-jump-063": {
-      "description": "Challenge: Land the jump with your partner using a stolen vehicle."
-    },
-    "stunt-jump-064": {
-      "description": "Challenge: Land the jump using a stolen vehicle."
-    },
-    "stunt-jump-065": {
-      "description": "チャレンジ：7777 オセアンビーチからノランセンターまで、Honey FM を聴きながら両方のジャンプを繋ぐ。"
-    },
-    "stunt-jump-066": {
-      "description": "Challenge: Land the jump with your partner."
-    },
-    "stunt-jump-067": {
-      "description": "Challenge: Land a backflip over Gellhorn International Raceway."
-    },
-    "stunt-jump-068": {
-      "description": "チャレンジ：7777 オセアンビーチからノランセンターまで、Honey FM を聴きながら両方のジャンプを繋ぐ。"
-    },
-    "stunt-jump-069": {
-      "description": "Challenge: Land the jump using a vehicle from the Pickups category."
-    },
-    "stunt-jump-070": {
-      "description": "チャレンジ：盗まれた車両を使ってジャンプを着地させる。"
-    },
-    "stunt-jump-071": {
-      "description": "チャレンジ：廃墟となった谷倉のジャンプを着地させる。"
-    },
-    "stunt-jump-072": {
-      "description": "Challenge: Land the jump using a personal vehicle."
-    },
-    "stunt-jump-073": {
-      "description": "Challenge: Land the jump using a personal vehicle."
-    },
-    "stunt-jump-074": {
-      "description": "Challenge: Land the jump over a train using a law enforcement vehicle."
-    },
-    "stunt-jump-075": {
-      "description": "Challenge: Land the jump using a stolen vehicle."
-    },
+    "stunt-jump-051": {},
+    "stunt-jump-052": {},
+    "stunt-jump-053": {},
+    "stunt-jump-054": {},
+    "stunt-jump-055": {},
+    "stunt-jump-056": {},
+    "stunt-jump-057": {},
+    "stunt-jump-058": {},
+    "stunt-jump-059": {},
+    "stunt-jump-060": {},
+    "stunt-jump-061": {},
+    "stunt-jump-062": {},
+    "stunt-jump-063": {},
+    "stunt-jump-064": {},
+    "stunt-jump-065": {},
+    "stunt-jump-066": {},
+    "stunt-jump-067": {},
+    "stunt-jump-068": {},
+    "stunt-jump-069": {},
+    "stunt-jump-070": {},
+    "stunt-jump-071": {},
+    "stunt-jump-072": {},
+    "stunt-jump-073": {},
+    "stunt-jump-074": {},
+    "stunt-jump-075": {},
     "stunt-jump-076": {
       "description": "チャレンジ：ヴィースシティ・FM を聴きながらゴッティ・チーターを使ってジャンプを着地させる。"
     },
-    "stunt-jump-077": {
-      "description": "Challenge: Land the jump with a distance over 250ft."
-    },
-    "stunt-jump-078": {
-      "description": "Challenge: Land a front flip."
-    },
-    "stunt-jump-079": {
-      "description": "チャレンジ：Sixth & Harper から Ocean Beach Plus までの両方のジャンプを繋ぐ。"
-    },
-    "stunt-jump-080": {
-      "description": "Challenge: Land the jump using a law enforcement vehicle with the siren on."
-    },
-    "stunt-jump-081": {
-      "description": "Challenge: Chain both jumps from Sixth & Harper to Ocean Beach Plus. You need to break the glass."
-    },
-    "stunt-jump-082": {
-      "description": "Challenge: Land the jump using a law enforcement vehicle with the siren on."
-    },
-    "stunt-jump-083": {
-      "description": "チャレンジ：Interstate 404 を飛び越えるバックフリップを着地させる。"
-    },
-    "stunt-jump-084": {
-      "description": "Challenge: Land the jump using a stolen vehicle."
-    },
-    "stunt-jump-085": {
-      "description": "Challenge: Land the jump over Cargo Road."
-    },
-    "stunt-jump-086": {
-      "description": "チャレンジ：4 スター Wanted レベルでジャンプを着陸させる。"
-    },
-    "stunt-jump-087": {
-      "description": "チャレンジ：Declasse Burrito を使用してジャンプを着陸させる。"
-    },
-    "stunt-jump-088": {
-      "description": "Challenge: Land the jump using a personal vehicle."
-    },
-    "stunt-jump-089": {
-      "description": "Challenge: Land the jump on West Royale Street."
-    },
-    "stunt-jump-090": {
-      "description": "Challenge: Land the jump with your partner."
-    },
-    "stunt-jump-091": {
-      "description": "Challenge: Land the jump with a distance over 150ft."
-    },
+    "stunt-jump-077": {},
+    "stunt-jump-078": {},
+    "stunt-jump-079": {},
+    "stunt-jump-080": {},
+    "stunt-jump-081": {},
+    "stunt-jump-082": {},
+    "stunt-jump-083": {},
+    "stunt-jump-084": {},
+    "stunt-jump-085": {},
+    "stunt-jump-086": {},
+    "stunt-jump-087": {},
+    "stunt-jump-088": {},
+    "stunt-jump-089": {},
+    "stunt-jump-090": {},
+    "stunt-jump-091": {},
     "stunt-jump-092": {
       "description": "チャレンジ：3 スター Wanted レベルで盗んだ車両を使用してジャンプを着陸させる。メンバーは、パートナーがいる必要があると報告した。"
     },
-    "stunt-jump-093": {
-      "description": "Challenge: Land the jump on the Mariner's Highway."
-    },
-    "stunt-jump-094": {
-      "description": "Challenge: Land the jump using a personal vehicle."
-    },
-    "stunt-jump-095": {
-      "description": "Challenge: Land the jump with your partner using a personal vehicle."
-    },
+    "stunt-jump-093": {},
+    "stunt-jump-094": {},
+    "stunt-jump-095": {},
     "stunt-jump-096": {
       "description": "チャレンジ：Goliath Global の屋根でジャンプを着陸させる。"
     },
-    "stunt-jump-097": {
-      "description": "Challenge: Land the jump using a personal vehicle."
-    },
-    "stunt-jump-098": {
-      "description": "Challenge: Land the jump inside the LPL parking lot."
-    },
-    "stunt-jump-099": {
-      "description": "Challenge: Land the jump going over 40mph using a yellow taxi."
-    },
-    "stunt-jump-100": {
-      "description": "Challenge: Land the jump using a yellow taxi."
-    },
-    "stunt-jump-101": {
-      "description": "チャレンジ：盗んだ車両を使用してパートナーと一緒にジャンプを着陸させる。"
-    },
-    "stunt-jump-102": {
-      "description": "チャレンジ：盗んだブラバド・ビソンでジャンプを着陸させる。"
-    },
-    "stunt-jump-103": {
-      "description": "チャレンジ：時速 100mph を超えてジャンプを着陸させる。"
-    },
-    "stunt-jump-104": {
-      "description": "チャレンジ：インターステート 35 でジャンプを着陸させる。"
-    },
-    "stunt-jump-105": {
-      "description": "チャレンジ：パートナーと共にバックフリップでジャンプを着陸させる。"
-    },
-    "stunt-jump-106": {
-      "description": "チャレンジ：時速 50mph を超えてジャンプを着陸させる。"
-    },
-    "stunt-jump-107": {
-      "description": "チャレンジ：距離が 80ft を超えるようにジャンプを着陸させる。"
-    },
+    "stunt-jump-097": {},
+    "stunt-jump-098": {},
+    "stunt-jump-099": {},
+    "stunt-jump-100": {},
+    "stunt-jump-101": {},
+    "stunt-jump-102": {},
+    "stunt-jump-103": {},
+    "stunt-jump-104": {},
+    "stunt-jump-105": {},
+    "stunt-jump-106": {},
+    "stunt-jump-107": {},
     "stunt-jump-108": {
       "description": "チャレンジ：4 スター Wanted レベルで、下の屋根の上からジャンプを着陸させる。"
     },
-    "stunt-jump-109": {
-      "description": "チャレンジ：バンカテゴリーの車両を使ってジャンプを着陸させる。"
-    },
-    "stunt-jump-110": {
-      "description": "チャレンジ：Dirty South Classics を聴きながら、距離が 350ft を超えるようにジャンプを着陸させる。"
-    },
-    "stunt-jump-111": {
-      "description": "Challenge: Land your jump over a metro train."
-    },
+    "stunt-jump-109": {},
+    "stunt-jump-110": {},
+    "stunt-jump-111": {},
     "stunt-jump-112": {
       "description": "チャレンジ：屋根を下ろしたコンバーチブルを使ってジャンプを着陸させる。"
     },
-    "stunt-jump-113": {
-      "description": "チャレンジ：盗んだブラバド・ビソンでジャンプを着陸させる。"
-    },
-    "stunt-jump-114": {
-      "description": "Challenge: Land your jump over a boat."
-    },
-    "stunt-jump-115": {
-      "description": "チャレンジ：橋の上からジャンプを着陸させる。"
-    },
-    "stunt-jump-116": {
-      "description": "Challenge: Land the jump using a stolen Vapid Dominator GT."
-    },
-    "stunt-jump-117": {
-      "description": "Challenge: Land your jump over a boat."
-    },
-    "stunt-jump-118": {
-      "description": "チャレンジ：カルデロネ大通りをバックフリップで飛び越える。"
-    },
-    "stunt-jump-119": {
-      "description": "チャレンジ：ボートを飛び越えるジャンプを成功させる。"
-    },
-    "stunt-jump-120": {
-      "description": "Challenge: LPL 駐車場にジャンプを成功させる。"
-    },
-    "stunt-jump-121": {
-      "description": "Challenge: HVY ブルドザーを飛び越えるジャンプを成功させる。"
-    },
-    "stunt-jump-122": {
-      "description": "チャレンジ：70mph を超えてバイクでジャンプを成功させる。"
-    },
-    "stunt-jump-123": {
-      "description": "Challenge: クワッドバイクを使ってジャンプを成功させる。"
-    },
-    "stunt-jump-124": {
-      "description": "Challenge: バックフリップを成功させる。"
-    },
-    "stunt-jump-125": {
-      "description": "Challenge: キー・レント橋の両方のジャンプを連打する。"
-    },
-    "stunt-jump-126": {
-      "description": "Challenge: サルトロック橋の両方のジャンプを連打する。"
-    },
+    "stunt-jump-113": {},
+    "stunt-jump-114": {},
+    "stunt-jump-115": {},
+    "stunt-jump-116": {},
+    "stunt-jump-117": {},
+    "stunt-jump-118": {},
+    "stunt-jump-119": {},
+    "stunt-jump-120": {},
+    "stunt-jump-121": {},
+    "stunt-jump-122": {},
+    "stunt-jump-123": {},
+    "stunt-jump-124": {},
+    "stunt-jump-125": {},
+    "stunt-jump-126": {},
     "stunt-jump-127": {
       "description": "6. チャレンジ：The Chamber 106.6 を聴きながらジャンプを成功させる。"
     },
-    "stunt-jump-128": {
-      "description": "Challenge: キー・レント橋の両方のジャンプを連打する。"
-    },
-    "stunt-jump-129": {
-      "description": "Challenge: ママモスパトリオットで4つ星の追跡レベルを持ち、ジャンプを成功させる。"
-    },
-    "stunt-jump-130": {
-      "description": "Challenge: サルトロック橋の両方のジャンプを連打する。"
-    },
+    "stunt-jump-128": {},
+    "stunt-jump-129": {},
+    "stunt-jump-130": {},
     "towable-atm-083": {
       "description": "駐車場内。"
     },
@@ -2956,18 +2334,10 @@
     "waink-curiosity-002": {
       "description": "その横に隕石の断片があります。"
     },
-    "waink-curiosity-012": {
-      "description": "エイリアン・フレンチもここにあります。"
-    },
-    "waink-curiosity-023": {
-      "description": "爬虫類の観賞用水槽があるガレージで、汚れたプラスチック製のカーテンの後ろに。スタイル誌を過ぎた先にある。メンバーは屋根上の罠から入ったと報告した。"
-    },
-    "waink-curiosity-034": {
-      "description": "建物の奥（壁画のように見える）でスキャンする。"
-    },
-    "waink-landmark-001": {
-      "description": "メンバーが暖炉の中に武器バリエーションがあることを報告している。"
-    },
+    "waink-curiosity-012": {},
+    "waink-curiosity-023": {},
+    "waink-curiosity-034": {},
+    "waink-landmark-001": {},
     "waink-landmark-017": {
       "description": "\"Let's Go Manatees\"の看板をメインエントランスの前に、スタジアム自体ではなくてスキャンする。"
     },
@@ -2986,9 +2356,7 @@
     "collectible-card-092": {
       "description": "ビクター・マルバリラカード"
     },
-    "safe-041": {
-      "description": "コード：44017"
-    },
+    "safe-041": {},
     "random-event-006": {
       "description": "廃車が道路脇にあり、すべてのドアが開いて奇妙な電子音を出している。捨てられた服の跡が近くの森へと続く。その奥深くへ進んで... 変な遭遇を発見しよう。"
     },
@@ -3055,18 +2423,14 @@
     "collectible-card-105": {
       "description": "リビングルームに。"
     },
-    "meteorite-008": {
-      "description": "{place}の近く、水入口から数フィートの距離に砂利にある隕石"
-    },
+    "meteorite-008": {},
     "hidden-package-021": {
       "description": "島の東側の南端の建物のドアの中。部屋にはビール、E コラとチップスも含まれている"
     },
     "collectible-card-106": {
       "description": "タワーの上"
     },
-    "collectible-card-107": {
-      "description": "{place}の隣りの椅子のあるバレルの上に。小さなサロンのような建物にある後庭に木製のフェンスを越えて到達する"
-    },
+    "collectible-card-107": {},
     "meteorite-009": {
       "description": "Goose Key Carcass の近く"
     },
@@ -3079,69 +2443,47 @@
     "collectible-card-110": {
       "description": "家の内側、寝室の床に"
     },
-    "book-swap-009": {
-      "description": "{place} Brenton Marshall 著 Children of Wizard Book"
-    },
+    "book-swap-009": {},
     "random-event-011": {
       "description": "夜遅く、母と娘が酒屋を強盗しようとしている。彼らの満タンバンから約$1.5K を奪うことができる。バンには追加の収納スペースもある"
     },
-    "standout-vehicle-087": {
-      "description": "{place}で赤い 1964 年 Invetero Coquette が見つかる"
-    },
+    "standout-vehicle-087": {},
     "card-los-santos-panic-001": {
       "description": "トレーラーハウスにある寝室のナイトスタンドに"
     },
     "standout-vehicle-088": {
       "description": "Brian's Isla Tropical の外側には Twinstripe Vigero がいる"
     },
-    "standout-vehicle-089": {
-      "description": "{place}で金 Pegassi Tempesta が存在する"
-    },
-    "standout-vehicle-090": {
-      "description": "{place}で金 Pegassi Gold Rush Tempesta が存在する"
-    },
+    "standout-vehicle-089": {},
+    "standout-vehicle-090": {},
     "card-los-santos-pounders-001": {
       "description": "安全箱の中"
     },
-    "card-vice-city-manatees-001": {
-      "description": "{place}の近く、誰かが一人暮らししている小さな家。NPC は防御的であり、接近すると殺そうとします"
-    },
+    "card-vice-city-manatees-001": {},
     "card-vice-city-narcos-001": {
       "description": "Vice City Narcos のバスケットボール選手である Bryson Powers を描いた新入り選手のカード"
     },
     "meteorite-010": {
       "description": "肉体的な遺体から少し離れた隕石"
     },
-    "weapon-spawn-009": {
-      "description": "{place}の階段を上って侵入プロンプトを取得します。SMS-01 スナイパーライフルはキッチンテーブルにある銃ケースにあります。この家は合計で 6 つの武器を保持しています：{gun nut} が運んでいる AR、スナイパー、ロケットランチャー、MG および 2 つのリボルバー"
-    },
-    "random-event-012": {
-      "description": "{place}からペリカンバレーでの飛行機墜落に従うと、飛行機がコカインを配達するはずだったヨットが見つかります。船内には現金とコカインがあります"
-    },
+    "weapon-spawn-009": {},
+    "random-event-012": {},
     "random-event-013": {
       "description": "飲んだ坊主が 2 つの警察官に止められ、彼らを罵倒した後、スプリンターカーに乗って愉快なドライブに出かけます"
     },
-    "random-event-014": {
-      "description": "{place}で深層国家について叫んでいるレッドネックがピカプーの荷台にお風呂場を充填しています。プレイヤーが近づくと彼はそれを噴射し、通常は何か理由で衝突して爆発しながら逃げ去ります"
-    },
+    "random-event-014": {},
     "random-event-015": {
       "description": "ここ周辺のコカイン密輸船が爆破しました。簡単に $1.2k の薬物があります。シャークに注意してください。マーカーを少し調整する必要があるかもしれませんが概ね正確です"
     },
-    "vehicle-spawn-004": {
-      "description": "{place}のヴィンテージ版 Vice City パック"
-    },
-    "garage-014": {
-      "description": "Ultimate Edition コンテンツ；駐車スペース：{number}"
-    },
+    "vehicle-spawn-004": {},
+    "garage-014": {},
     "card-vice-city-narcos-002": {
       "description": "建物の内側、ガレージの主エリアに近いオフィスにある金庫の中"
     },
     "weapon-spawn-010": {
       "description": "大きなブロック囲い内の箱の中にあります"
     },
-    "collectible-card-111": {
-      "description": "{place}の上部にいます"
-    },
+    "collectible-card-111": {},
     "meteorite-011": {
       "description": "金属構造の下で、正確な中央にあります"
     },
@@ -3307,9 +2649,7 @@
     "random-event-023": {
       "description": "銃声が聞こえ、二人のハンターが争っている。彼らはあなたをハムレット病院まで連れて行ってくれと頼む。"
     },
-    "hidden-package-026": {
-      "description": "島の西側（町が見える方）にある放棄された白いボート上の箱に $398 が入っている。"
-    },
+    "hidden-package-026": {},
     "weapon-spawn-016": {
       "description": "二人のハンターとのランダムイベント後、怪我をしたハンターを病院まで連れていった後にこのライフルを手に入れることができる。"
     },
@@ -3421,9 +2761,7 @@
     "card-delights-008": {
       "description": "家の外側の街の郵便箱の中"
     },
-    "safe-045": {
-      "description": "絵画の後ろにあります"
-    },
+    "safe-045": {},
     "card-vice-city-flamingos-003": {
       "description": "駐車場の奥、右側にあります"
     },
@@ -3571,9 +2909,7 @@
     "card-backyard-wrestling-006": {
       "description": "入り口左側の黄色いボックスの中"
     },
-    "standout-vehicle-096": {
-      "description": "オレンジ色のバークンファウンド・ガンレット"
-    },
+    "standout-vehicle-096": {},
     "card-liberty-city-penetrators-003": {
       "description": "家の左側にある黄色いボックスの中"
     },
@@ -3607,9 +2943,7 @@
     "random-event-037": {
       "description": "デモ参加者がバンの後部から熊を解放するために街道をブロックする。運転手に放出させるように説得：それは北極熊で、撃ち倒してブレトに送ることができます。"
     },
-    "hidden-package-038": {
-      "description": "トイレの中、QR コードの隣（NoFlushers のイースターエッグ）。"
-    },
+    "hidden-package-038": {},
     "meteorite-016": {
       "description": "湖畔。"
     },
@@ -3655,9 +2989,7 @@
     "random-event-044": {
       "description": "プレートが PRTYGRL のピンク色の車を別の車の下に探し出し、トランクを開けてボディを見つけます。"
     },
-    "hidden-package-040": {
-      "description": "販売用の薬物：シャッターの裏にある秘密のマリファナ栽培地（底層）、そして座席の上端にある錆びた歩道にさらにあります。"
-    },
+    "hidden-package-040": {},
     "card-vice-city-flamingos-005": {
       "description": "煙突の上にいます。"
     },
@@ -3673,9 +3005,7 @@
     "card-backyard-wrestling-007": {
       "description": "店の裏：バルコニーへ上がり、床にある小さな白いボックスを開けてください。"
     },
-    "random-event-046": {
-      "description": "警察が家への捜査のために道路を封鎖しています。"
-    },
+    "random-event-046": {},
     "card-vice-city-flamingos-006": {
       "description": "電気ボックスの近くの黄色い箱の中です。"
     },
@@ -3916,9 +3246,7 @@
     "weapon-spawn-035": {
       "description": "脱線した列車の中です。"
     },
-    "safe-051": {
-      "description": "家の内側で、寝室の隣です。"
-    },
+    "safe-051": {},
     "card-delights-011": {
       "description": "無職が玄関のベンチに置いたロックボックスの中。"
     },
@@ -3976,9 +3304,7 @@
     "random-event-066": {
       "description": "高速道路で走行中に黒煙を出している小型の飛行機を見かける。追跡して近くの丘に不時着する場所へ向かうこと。"
     },
-    "standout-vehicle-106": {
-      "description": "エミリオのガレージにあるプリンセプ・レクトロの変形車である。"
-    },
+    "standout-vehicle-106": {},
     "card-liberty-city-penetrators-005": {
       "description": "破損した白いピックアップトラックの横にある黄色い箱の中身。"
     },
@@ -3988,9 +3314,7 @@
     "random-event-067": {
       "description": "彼のピックアップトラックのホッドに立っている男が、あなたとUFOについて話している。近くのUFO遭遇の後だけ出現する可能性がある。"
     },
-    "safe-052": {
-      "description": "コードはコレクションカードの下にある。"
-    },
+    "safe-052": {},
     "ahol-street-art-004": {
       "description": "アホルのストリートアートの一部である。"
     },
@@ -4099,9 +3423,7 @@
     "meditation-007": {
       "description": "カルガ国立公園で、鉱山を眺める塔のある崖の上、カルガラ貯水池の北側。ジェイソンとルシアとしてそれぞれ一度ずつ瞑想してください。"
     },
-    "meditation-008": {
-      "description": "タラロコ西北に、滝を見下ろす川のほとりに。ジェイソンとルシアとしてそれぞれ一度ずつ瞑想してください。"
-    },
+    "meditation-008": {},
     "meditation-009": {
       "description": "ウェーニング・サンズの東側のビーチにある岩の突出部で。ジェイソンとルシアとしてそれぞれ一度ずつ瞑想してください。"
     },
@@ -4126,18 +3448,14 @@
     "card-liberty-city-penetrators-007": {
       "description": "ケースの中。"
     },
-    "random-event-076": {
-      "description": "人魚の尾を着た男がビーチに横になり、ライブ配信している。少なくとも 2 つの自撮りを許可する；さらに多く撮影するとサプライズが発生する。"
-    },
+    "random-event-076": {},
     "hidden-package-047": {
       "description": "キーラインペイントショップ内の掲示板の近くの箱の中。"
     },
     "random-event-077": {
       "description": "木と植物で作られた部族的な彫刻、鮮やかな色で塗られている。"
     },
-    "safe-053": {
-      "description": "安全コード：7869。"
-    },
+    "safe-053": {},
     "collectible-card-116": {
       "description": "壁に吊るされている。"
     },
@@ -4225,9 +3543,7 @@
     "card-vice-city-flamingos-012": {
       "description": "家の横にある黄色い箱の中身。"
     },
-    "hidden-package-049": {
-      "description": "窓の下に床の上にあり、見た目はあまりよろしくないだろう。"
-    },
+    "hidden-package-049": {},
     "card-vice-city-flamingos-013": {
       "description": "野球バットのすぐ隣。"
     },
@@ -4327,9 +3643,7 @@
     "random-event-089": {
       "description": "鎮静剤で麻痺され、コンテナの中で目覚める。そこで命をかけて戦う必要がある。"
     },
-    "safe-055": {
-      "description": "安全コード: 4242。"
-    },
+    "safe-055": {},
     "fishing-036": {
       "description": "Cal の釣りクエストの一部。"
     },
@@ -4381,9 +3695,7 @@
     "weapon-spawn-049": {
       "description": "モロトフ瓶いっぱいの箱の中。"
     },
-    "standout-vehicle-115": {
-      "description": "塗料で覆われた家の前に。"
-    },
+    "standout-vehicle-115": {},
     "standout-vehicle-116": {
       "description": "ガレージ内のドリフト仕様エレジー。"
     },
@@ -4396,12 +3708,8 @@
     "ahol-street-art-007": {
       "description": "家の階段の手前、道路側で。"
     },
-    "safe-056": {
-      "description": "放棄された家に登り、屋根の穴を通って進め。"
-    },
-    "safe-057": {
-      "description": "沈没した船の内部。"
-    },
+    "safe-056": {},
+    "safe-057": {},
     "ahol-street-art-008": {
       "description": "道路が駐車場に差し込む角にある場所。"
     },
@@ -4528,9 +3836,7 @@
     "meteorite-034": {
       "description": "ドックの下にあります。"
     },
-    "standout-vehicle-121": {
-      "description": "黒い炎デカールが施されたユニークなティール色のヴィンテージホットロッドです。「DriveShaft Famous」セットから。"
-    },
+    "standout-vehicle-121": {},
     "hidden-package-054": {
       "description": "ドックの下にあります。"
     },
@@ -4612,9 +3918,7 @@
     "card-right-wing-011": {
       "description": "ソファの上に置かれている。"
     },
-    "vehicle-request-017": {
-      "description": "駐車場に停まっている。"
-    },
+    "vehicle-request-017": {},
     "hidden-package-058": {
       "description": "廃墟となった列車車内（開口部のソファ椅子）：薬品があり、その建物の隅には大麻がある。"
     },
@@ -4711,9 +4015,7 @@
     "random-event-116": {
       "description": "元『ファイナルチャプター』メンバーが殴打され脅されています。彼を手助けし、縛りを外して完了させます。"
     },
-    "random-event-117": {
-      "description": "新婚カップルを耳にします。"
-    },
+    "random-event-117": {},
     "random-event-122": {
       "description": "コード：00-00-02。"
     },
@@ -4873,9 +4175,7 @@
     "ahol-street-art-031": {
       "description": "VCA の角にあり、電話柱によって支えられている。"
     },
-    "hidden-package-061": {
-      "description": "後方の寝室には錠剤（$260）、後方のお風呂場にも別のセットがある。"
-    },
+    "hidden-package-061": {},
     "yellow-loot-box-001": {
       "description": "ランダムな内容（カード、現金、宝石など）。未完成の建物の頂上にある。発電機の隣にあり。"
     },
@@ -4900,9 +4200,7 @@
     "hidden-package-062": {
       "description": "店舗のロッカー内。"
     },
-    "standout-vehicle-128": {
-      "description": "純金製、ガレージに隣接し2台のジェットスキーと並んでいる。キークローナーが必要で、標準的なトラッカーを備えている。"
-    },
+    "standout-vehicle-128": {},
     "magazine-053": {
       "description": "2階建て。"
     },
@@ -5026,9 +4324,7 @@
     "yellow-loot-box-019": {
       "description": "ランダムアイテム（カード、現金、ジュエリーなど）。黄色い電話ボックス。デロルド・ナザン・アルフォードのカードを発見したメンバーがいる。"
     },
-    "standout-vehicle-130": {
-      "description": "ガレージ内。"
-    },
+    "standout-vehicle-130": {},
     "hidden-package-070": {
       "description": "道路脇にある小さな洞窟の中。"
     },
@@ -5050,9 +4346,7 @@
     "magazine-058": {
       "description": "第1章でジェイソンの家から脱出する際、バーの角にあるもの。"
     },
-    "random-event-135": {
-      "description": "群衆がATVをジャンプコースの一つを飛び越える様子を見守っており、参加を誘われる：500ドルをかけてコンベンションビルの上空へ跳び越えようとする男がいる。"
-    },
+    "random-event-135": {},
     "luxury-watch-003": {
       "description": "寝室のベッド反対側の化粧台の上にあるもの。"
     },
@@ -5071,9 +4365,7 @@
     "vehicle-spawn-029": {
       "description": "フェラーリ風のレプリカ。"
     },
-    "safe-058": {
-      "description": "コード：9790。"
-    },
+    "safe-058": {},
     "yellow-loot-box-003": {
       "description": "ランダムコンテンツ（カード、現金、ジュエリーなど）。メインビルの左側のドアの中へ入ってください。"
     },
@@ -5119,15 +4411,11 @@
     "magazine-063": {
       "description": "レジの隣の棚にある雑誌：¡Bombazo!、Special Friends Force、Body Copy（ジェイソンの家と同じもの）。"
     },
-    "standout-vehicle-140": {
-      "description": "ゴールドのペガシー・トロス。"
-    },
+    "standout-vehicle-140": {},
     "random-event-139": {
       "description": "ドライブスルー窓でチーズについて激しく不満を言う女性。"
     },
-    "weapon-spawn-062": {
-      "description": "ドアに非常に近いユニークなSMG。"
-    },
+    "weapon-spawn-062": {},
     "card-backyard-wrestling-016": {
       "description": "メンバーが金銭を得たほか、バックヤードレスリングのカード（ダンニー・マクリーン）も手に入れた。"
     },
@@ -5248,9 +4536,7 @@
     "card-liberty-city-penetrators-014": {
       "description": "屋根の上：フードカートに近い階段を上ること。"
     },
-    "safe-060": {
-      "description": "家のゲームルーム内。"
-    },
+    "safe-060": {},
     "weapon-spawn-067": {
       "description": "家に入り、オーブンを検索すること。"
     },
@@ -5263,9 +4549,7 @@
     "weapon-spawn-068": {
       "description": "金属箱の中身。"
     },
-    "standout-vehicle-141": {
-      "description": "駐車場2階、中央部分。"
-    },
+    "standout-vehicle-141": {},
     "safe-061": {
       "description": "カラスが発電機を確認すると言うのを聞け：その直後には壁の空気シャフトがある。"
     },
@@ -5449,9 +4733,7 @@
     "parachuting-004": {
       "description": "タワーの上に。"
     },
-    "luxury-watch-006": {
-      "description": "ボウリング場の後室の一つの中。"
-    },
+    "luxury-watch-006": {},
     "random-event-160": {
       "description": "高速道路において、極地熊の放出を訴える活動家の集団がデモを行う。"
     },
@@ -5593,9 +4875,7 @@
     "standout-vehicle-145": {
       "description": "オフィス、プールのそばで。"
     },
-    "standout-vehicle-146": {
-      "description": "庭中に駐車された車。"
-    },
+    "standout-vehicle-146": {},
     "meteorite-048": {
       "description": "オフィスのプールテーブルの隣に。"
     },
@@ -5674,9 +4954,7 @@
     "card-los-santos-panic-013": {
       "description": "モーテルで：L3 と R3 を押し信号を拾い取り、建物内に入り、男性が浴室から与えたコード（4242）を入力して金庫を開ける。"
     },
-    "random-event-173": {
-      "description": "三台または四台の警察車と暴動隊が建物を襲撃する。"
-    },
+    "random-event-173": {},
     "hidden-package-079": {
       "description": "警備員が手すりの上に俯いている近くにある大きなコンテナにコカインが入っていた。"
     },
@@ -5749,9 +5027,7 @@
     "yellow-loot-box-063": {
       "description": "ランダムなアイテム（カード、現金、宝石など）。ここでルーク X カード（バックヤード・レスリング）を発見したメンバーがいる。フラッシュ FM ビルの屋上の非常電話ボックスに置かれている。"
     },
-    "random-event-176": {
-      "description": "男が相手を撃ち倒し、逃げ去る。"
-    },
+    "random-event-176": {},
     "magazine-070": {
       "description": "カウンターの左側の雑誌棚にある。"
     },
@@ -5791,9 +5067,7 @@
     "random-event-180": {
       "description": "コンビニエンスストアで薬物中毒者の男が友人を捕まえている。"
     },
-    "safe-062": {
-      "description": "家の中。コードが必要です。"
-    },
+    "safe-062": {},
     "yellow-loot-box-069": {
       "description": "ランダムな内容（カード、現金、ジュエリーなど）。"
     },
@@ -5917,36 +5191,24 @@
     "unique-weapon-010": {
       "description": "ボンザン沿海道路のすぐ外で泥流に挟まった青い車のトランクにあるユニークなダブルバレルショットガンです。岸を登って到達してください。"
     },
-    "unique-weapon-011": {
-      "description": "サンライトモーテルのオセアンビーチ、ショアドライブからある 2 階部屋の床にあるユニークなマイクロ SMG です。赤い屋根の下に階段を下りてください：血まみれの部屋は右にあります。"
-    },
+    "unique-weapon-011": {},
     "unique-weapon-012": {
       "description": "ビッグパイン、北マリアナ郡にあるバンカーのすぐ内側にあるユニークなキャリバー・アサルトライフルです。南西から入りください：木製の箱に寄り添っています。"
     },
     "unique-weapon-013": {
       "description": "カルラガ貯水池東側のフォレストにある小さな狩猟プラットフォームの下、地面にあるユニークなスポーツ用スナイパーライフルです。ルマックス郡の狩猟事故現場にあります。"
     },
-    "unique-weapon-014": {
-      "description": "北サイドアベニュー・ワシントンビーチのアーチーコンドミニウムズの屋根の非常に上にあるユニークな高度化されたスナイパーライフルです。"
-    },
-    "unique-weapon-015": {
-      "description": "北サイドアベニュー・ワシントンビーチで最も高い建物の屋根の北西端にある、この地区のスカルスクレイパーであるヘリポート付きの高層ビルのある場所にあるユニークなスナイパーライフルです。"
-    },
-    "unique-weapon-016": {
-      "description": "ワシントンビーチ、バイスビーチの間にある 2 つの病院の上のスカイスクレーパーの頂点にあるユニークなスナイパーライフルです。"
-    },
+    "unique-weapon-014": {},
+    "unique-weapon-015": {},
+    "unique-weapon-016": {},
     "unique-weapon-017": {
       "description": "ユニークな武器。コックローブ・エクストリーム 556 を保管している同じガレージ内で見つかったもの。"
     },
-    "unique-weapon-018": {
-      "description": "ユニークな武器。テールラロ湖西岸の小屋の上階にあり、鍵のかかっているドアの後ろに見つかったもの。"
-    },
+    "unique-weapon-018": {},
     "unique-weapon-019": {
       "description": "ユニークな武器。セント・アットウェイ諸島北側の海底峡谷の底で見つけられ、シャークケージの隣で海床に挟まった状態で見つかったもの。"
     },
-    "unique-weapon-020": {
-      "description": "ユニークな武器。ポート・バイスシティ貨物島の最北端に見つかり、黄色いコンテナの隣にあるもの。"
-    },
+    "unique-weapon-020": {},
     "unique-weapon-021": {
       "description": "ユニークな武器。ボブキャット・バイトとボブキャット・キーの間にある西側のビーチで見つけられ、半没入状態のタンクの近くにあるもの。"
     },
@@ -6037,9 +5299,7 @@
     "luxury-watch-010": {
       "description": "upstairs の寝室にあるテーブルの上で。"
     },
-    "magazine-072": {
-      "description": "Andy のガレージのテーブルの上に。"
-    },
+    "magazine-072": {},
     "yellow-loot-box-081": {
       "description": "ガレージ内。"
     },
@@ -6094,9 +5354,7 @@
     "random-event-188": {
       "description": "借金の未払いでトラップハウスから追い出された依存症者があり、そこを強盗するチャンスが生まれる。"
     },
-    "hidden-package-095": {
-      "description": "ポストに蹴ったり殴って開ける。フォーカスモードでは表示される。"
-    },
+    "hidden-package-095": {},
     "weapon-spawn-085": {
       "description": "建物の最上階の中央にある。"
     },
@@ -6292,9 +5550,7 @@
     "meteorite-055": {
       "description": "水辺近くで。"
     },
-    "safe-071": {
-      "description": "ボートの強化された金庫の中身は？"
-    },
+    "safe-071": {},
     "yellow-loot-box-107": {
       "description": "屋根の上にある。"
     },
@@ -6304,9 +5560,7 @@
     "hidden-package-104": {
       "description": "青と黄色の小屋の前門の外側、左側に：麻薬が袋詰めされている。"
     },
-    "hidden-package-105": {
-      "description": "家の横の地下室に下りて確認してみろ。"
-    },
+    "hidden-package-105": {},
     "weapon-spawn-091": {
       "description": "建物の横にある箱を壊してモロトフ・コクテイル数本を手に入れろ。"
     },
@@ -6526,9 +5780,7 @@
     "meteorite-062": {
       "description": "岩質半島先端にあり、半分埋まったコンクリートのパイプの下に隠れている。"
     },
-    "standout-vehicle-290": {
-      "description": "セット：ストックカー；レーシング livery を装着したトラックレディの Grotti Itali RSX。Gellhorn International Raceway で発見された。ここで回収車の後部で発見したメンバーがいる。"
-    },
+    "standout-vehicle-290": {},
     "yellow-loot-box-128": {
       "description": "ホテルの屋上にある。現金が見つかったと報告されている。"
     },
@@ -6577,69 +5829,41 @@
     "standout-vehicle-153": {
       "description": "セット：Mudder; バイブランスなカスタムラiveryを備えたワンオフの Vapid Marshall。Mount Kalaga National Park の農家内で見つかった。"
     },
-    "standout-vehicle-154": {
-      "description": "セット：All-Terrain; 独自の仕上げで粗悪な地形に対応するように改修された Maibatsu Caddy。Moreauにあるモーテルの外側で見つかった。"
-    },
-    "standout-vehicle-155": {
-      "description": "セット：All-Terrain; オフロード用として超厚いタイヤを装着した、ワンオフの Western Zombie Bobber。Mount Kalaga 近くの小屋の外側で見つかった。"
-    },
-    "standout-vehicle-156": {
-      "description": "セット：DriveShaft Famous; 深刻に錆びた'69 Bravado Gauntlet Custom。Sid Thompson の住居で発見された家系宝物である。Grayson にある。"
-    },
-    "standout-vehicle-157": {
-      "description": "セット：Chopper; 目立つ緑色の仕上げを備えた Western Zombie Bobber。Graysonにある住宅の裏で見つかった。"
-    },
+    "standout-vehicle-154": {},
+    "standout-vehicle-155": {},
+    "standout-vehicle-156": {},
+    "standout-vehicle-157": {},
     "standout-vehicle-158": {
       "description": "セット：Demolition Derby; ゴーストのような外観を持つ'81 Declasse Walton。Grayson にある家の裏で見つかった。"
     },
-    "standout-vehicle-159": {
-      "description": "セット：Chopper; カスタム仕上げを備えた目立つ、ワンオフの LCC Avarus。Millport にあるバーの外側で見つかった。"
-    },
+    "standout-vehicle-159": {},
     "standout-vehicle-160": {
       "description": "セット：DriveShaft Famous; カスタムラivery を備えた'79 Bravado Youga XL。Jillian Jones が Millport の住居で保管しており、多くの使用を遂げた。"
     },
     "standout-vehicle-161": {
       "description": "セット：Hot Rods; ホットロッド用モダンと独自のラivery を備えたワンオフの'55 Declasse Bobcat 500。North Leonard County にある牧場の外側で見つかった。"
     },
-    "standout-vehicle-162": {
-      "description": "セット：Retro; 独自のラivery を備えた、ワンオフの Bottcher Duster。North Kelly County にある飛行場の近くで見つかった。"
-    },
-    "standout-vehicle-163": {
-      "description": "セット：Swamp Style; ジャングル戦用に改修された Maibatsu Boomazoom。Manifest Canyon のハイキングコースで発見された。"
-    },
-    "standout-vehicle-164": {
-      "description": "セット：レオニダ・マン；大きな風船で飾られた見逃しにくいマイバツスカディ。マウントヘイルズ・カウンティクラブのガレージで見つかりました。"
-    },
-    "standout-vehicle-165": {
-      "description": "セット：ブリンジッドアップ；カスタムベンファクター・ダースタをフリーディーのバンカーに保管中、社会崩壊への備えとして。"
-    },
-    "standout-vehicle-166": {
-      "description": "セット：レオニダ・マン；ユニークな仕上げと XL ワheels を搭載した派手なマイバツスカディ。マウントヘイルズ・カウンティクラブで見つかりました。"
-    },
+    "standout-vehicle-162": {},
+    "standout-vehicle-163": {},
+    "standout-vehicle-164": {},
+    "standout-vehicle-165": {},
+    "standout-vehicle-166": {},
     "standout-vehicle-167": {
       "description": "セット：マーダー；鮮やかなカスタムライバーを施されたワンオフのヴァピッド・マルシャル、マウントカラガ国立公園の谷で発見されました。"
     },
-    "standout-vehicle-168": {
-      "description": "セット：クローチチェイサー；キャプリーシティ・ジャックアルズライバーを施したマイバツスサンチェス。ウェーニングサンドスのモトクロストラックで見つかりました。"
-    },
-    "standout-vehicle-169": {
-      "description": "セット：ブリンジッドアップ；派手なゴールド仕上げのワンオフマイバツスカディ。マウントヘイルズ・カウンティクラブで見つかりました。"
-    },
+    "standout-vehicle-168": {},
+    "standout-vehicle-169": {},
     "standout-vehicle-170": {
       "description": "セット：ストックカー；レーシング用に改造された'72 デクラッセ・ピカドール、サウスケリー郡の谷にある谷で発見されました。"
     },
     "standout-vehicle-171": {
       "description": "セット：レオニダ・マン；性的な冒険を示す使い込まれた'78 オスプレイジャーニー。ワトソンベイの RV パークで見つかりました。"
     },
-    "standout-vehicle-172": {
-      "description": "セット：ストックカー；カスタム仕上げを施したトラック準備済みのマイバツスペンブマ、アンブロシア・レースウェイで発見されました。"
-    },
+    "standout-vehicle-172": {},
     "standout-vehicle-173": {
       "description": "セット：ストックカー；パトリオティックなペイントジョブを施しレーシングに最適化されたヴァピッド・ドミナトラー ASP、アンブロシア・レースウェイ パークで見つかりました。"
     },
-    "standout-vehicle-174": {
-      "description": "セット：パトリオット；エリン・ヘンショー氏をアンブロシアの市長候補として応援するワンオフラグガー・ロイド、レイクレオニダで見つかりました。"
-    },
+    "standout-vehicle-174": {},
     "standout-vehicle-175": {
       "description": "セット：レオニダ・マン；ジャンプと広告のために贈られたユニークなマイバツスサンチェス、バーサーカーから授与されました。"
     },
@@ -6652,12 +5876,8 @@
     "standout-vehicle-178": {
       "description": "セット：デモルションダービー；'92 ウィラード・グローズが解体レース用に改造され、アンブロシアのガレージで見つかりました。"
     },
-    "standout-vehicle-179": {
-      "description": "セット：パトリオット；ユニークにパトリオティックなシツススクァーロをコルト＆アソシエーツによってポートゲルホーンの桟橋で保管中"
-    },
-    "standout-vehicle-180": {
-      "description": "セット：チョッパー；『ファイナル・チャプター』の旗を掲げる LCC Avarus。アンブロシア郊外の住宅の外に駐車されている。"
-    },
+    "standout-vehicle-179": {},
+    "standout-vehicle-180": {},
     "standout-vehicle-181": {
       "description": "セット：ホットロッドズ；ウェーニングサンドスのガレージで見つかった'68 クラシック・ステーション。エンジンとスーパーチャージャーが露出しているカスタム仕様。"
     },
@@ -6667,102 +5887,54 @@
     "standout-vehicle-183": {
       "description": "セット：パトリオット；アンブロシアのカーウォッシュで見つかった、ユニークな屋根リベリーのブラバード・ダラドーカスタム。"
     },
-    "standout-vehicle-184": {
-      "description": "セット：レトロ；キル・マッキートリックが作物を塵除けのために使用したラップウィング・マルドール。フェログスワターの農場で見つかった。"
-    },
+    "standout-vehicle-184": {},
     "standout-vehicle-185": {
       "description": "セット：デモリションダービー；アンブロシアのトレーラーで発見された、より多くの衝撃に耐えるように強化された'84 カリン・レベラル。"
     },
     "standout-vehicle-186": {
       "description": "セット：パトリオット；鮮やかな星条旗仕上げのワンオフ Vapid Caracara 4x4。アンブロシアのアリアド・クリスタルに駐車されている。"
     },
-    "standout-vehicle-187": {
-      "description": "セット：レオンイダ・マン；Dwindle Wood に駐車された、ローライダーを思わせるカスタム Maibatsu Boomazoom。"
-    },
+    "standout-vehicle-187": {},
     "standout-vehicle-188": {
       "description": "セット：パトリオット；アンブロシアのアリアド・クリスタルで見つかった、星条旗仕上げのカスタムのアイコン的'81 ジョビルト・ファントムカスタム。"
     },
-    "standout-vehicle-189": {
-      "description": "セット：レオンイダ・マン；Dwindle Wood Retirement Community で発見された、リフトアップサスペンションと XL ウォールを備えたトリックアウト Maibatsu Caddy。"
-    },
-    "standout-vehicle-190": {
-      "description": "セット：ペダルパワー；ポートジェルホーンの店舗の奥で見つかった、輝く青い塗装のカスタム Del Perro Erode。"
-    },
-    "standout-vehicle-191": {
-      "description": "セット：レオンイダ・マン；Vice Beach の海岸で発見された、ドンクコンバージョンを施したワンオフ Maibatsu Boomazoom。"
-    },
-    "standout-vehicle-192": {
-      "description": "セット：レオンイダ・マン；Dwindle Wood の住宅の外で見つかった、カスタム仕上げとスワングアズを備えたローライダー風の Maibatsu Caddy。"
-    },
-    "standout-vehicle-193": {
-      "description": "セット：パトリオット；アンブロシアのフリーマーケットに駐車された、鮮やかな爱国者仕様のユニークな Maibatsu Caddy。"
-    },
-    "standout-vehicle-194": {
-      "description": "セット：ガールipop；ウェーニングサンドスの郊外住宅に駐車された、カスタムウォールと tinted ウィンドシールドを備えたピンク色の Maibatsu Caddy。"
-    },
-    "standout-vehicle-195": {
-      "description": "セット：レースバイクズ；パフォーマンス用にモッドされたカスタム Maibatsu サンチェス。ウェーニングサンドスの殺人事件の犠牲者から所有されていた。"
-    },
-    "standout-vehicle-196": {
-      "description": "セット：Blinged Up；目立つローズゴールドの仕上げを施したアスコット・パラゴン。ウェーニングサンドズの巨大な敷地外で発見されました。"
-    },
-    "standout-vehicle-197": {
-      "description": "セット：Ultra-Luxe；セルリカ組織のリーダー、セシリア氏所有のバッキンガム・シャマル。上品でエレガントです。"
-    },
-    "standout-vehicle-198": {
-      "description": "セット：Girlypop；スタイlishなカスタム仕上げを施した'59 アルバーニ・デヴァナティィー。ウェーニングサンドズの大型敷地のガレージに駐車されています。"
-    },
+    "standout-vehicle-189": {},
+    "standout-vehicle-190": {},
+    "standout-vehicle-191": {},
+    "standout-vehicle-192": {},
+    "standout-vehicle-193": {},
+    "standout-vehicle-194": {},
+    "standout-vehicle-195": {},
+    "standout-vehicle-196": {},
+    "standout-vehicle-197": {},
+    "standout-vehicle-198": {},
     "standout-vehicle-199": {
       "description": "セット：Retro；光るシルバーの仕上げを施したカスタムラップウィング・マルドック。ワイルドホッグポイントのハンガーで発見されました。"
     },
-    "standout-vehicle-200": {
-      "description": "セット：Street Racer；モゼス・ウォータースが、自動車のビジネスを手伝ってくれた報いとして贈ったカスタムエミラー・サルタンです。"
-    },
+    "standout-vehicle-200": {},
     "standout-vehicle-201": {
       "description": "セット：Ultra-Luxe；豪華に仕立てられたバッキンガム・ジュビリー。リーフリンクズのメガマンスーンの近くで見つかりました。"
     },
     "standout-vehicle-202": {
       "description": "セット：Girlypop；輝くカスタム仕上げを施したユニークなオーバーmacht APOC。ベルビル郊外の住宅地で発見されました。"
     },
-    "standout-vehicle-203": {
-      "description": "セット：Retro；高齢のヴィジランテ、サル氏所有のカスタム'65 ダンリー・チノ。コルツとの戦いを手伝ってくれた報いとして贈られました。"
-    },
-    "standout-vehicle-204": {
-      "description": "セット：Stock Car；ゲールホーン国際レーシングウェイで見つかったバピッド・ドミネーター。虹色の仕上げを施してトラックレース用にカスタマイズされています。"
-    },
-    "standout-vehicle-205": {
-      "description": "セット：Blinged Up；目を引く赤とゴールドのデザインを施した豪華なベネファクター・ダブスタ。リーフリンクズの大型敷地のガレージで見つかりました。"
-    },
-    "standout-vehicle-206": {
-      "description": "セット：Blinged Up；XL ゴールドホイール付きのカスタムギャリヴァンター・バレア ST-D。ワシントンビーチの高級アパートビルで発見されました。"
-    },
+    "standout-vehicle-203": {},
+    "standout-vehicle-204": {},
+    "standout-vehicle-205": {},
+    "standout-vehicle-206": {},
     "standout-vehicle-207": {
       "description": "セット：Swamp Style；目立つフレイムデカールの施されたカスタムエアガトラー・エアーボート 09。バックスキン・スワンップの桟橋で見つかりました。"
     },
-    "standout-vehicle-208": {
-      "description": "セット：Race Bikes；ユニークなデザインを施したトラック走行可能なディンカ・ダブルティー。ストックヤードのサウンド4サウンドスタジオ近く駐車されています。"
-    },
-    "standout-vehicle-209": {
-      "description": "セット：Hot Rods；ツインエキゾースト付きのリトロスタイルのウェスタンゾンビ・ボッバー。ワシントンビーチのパarking lot で発見されました。"
-    },
-    "standout-vehicle-210": {
-      "description": "セット：Clout Chaser；ヴィスシティラッパー DWNPLY 氏所有のカスタムベネファクター・シュツェン。ストックヤードのペイアンドスプレーの外で見つかりました。"
-    },
-    "standout-vehicle-211": {
-      "description": "セット：Hot Rods；ホットロッドモッドとオーダーメイドライバーを施したウェスタンソヴェリエン 107。ラ・パールのガレージで見つかりました。"
-    },
-    "standout-vehicle-212": {
-      "description": "セット：ウルトラ・ルクス"
-    },
+    "standout-vehicle-208": {},
+    "standout-vehicle-209": {},
+    "standout-vehicle-210": {},
+    "standout-vehicle-211": {},
+    "standout-vehicle-212": {},
     "standout-vehicle-213": {
       "description": "セット：スワンプスタイル；エアガター空艇 09 がコワーアチービーネイティブアメリカン村の広告を表示。バックスキン・スワンプにある観覧台で見つかった。"
     },
-    "standout-vehicle-214": {
-      "description": "セット：ファインアート；ストライキングな'81年型ディクレースウォルトンをハイティアン民芸で覆い尽くした車。ラ・ペルレにあるガソリンスタンドで見つかった。"
-    },
-    "standout-vehicle-215": {
-      "description": "セット：ウルトラ・ルクス；独特のピッチャー・フルリアはストライキングなデザインを持ち、Y ホテルに滞在するゲストが所有している。"
-    },
+    "standout-vehicle-214": {},
+    "standout-vehicle-215": {},
     "standout-vehicle-216": {
       "description": "セット：リップド＆シャredded（剥がれと破損）；'65年型ベパッド・ドミネーターをモダンなアップグレードとマット仕上げで改造した車。バルセロの駐車場で見つかった。"
     },
@@ -6772,63 +5944,31 @@
     "standout-vehicle-218": {
       "description": "セット：スワンプスタイル；愛国的なエアガター空艇 09 は全アライグマの死骸で満載されている。スワンプー・サリスの外側の水域に見つかった。"
     },
-    "standout-vehicle-219": {
-      "description": "セット：ファインアート；カスタマイズされたカラフルポップアート仕上げのカルダー・ディブナフは、独特のものとしてリアルト諸島に停泊している。"
-    },
-    "standout-vehicle-220": {
-      "description": "セット：スワンプスタイル；ジャングルカモの仕上げとアメリカ国旗で飾られたユニークなマイバツス・キャッディーが、バックスキン・スワンプにある小屋旁で見つかった。"
-    },
-    "standout-vehicle-221": {
-      "description": "セット：レオニダマン；DIYペイントジョブを持つワンオフのディンカ・チャヴォスXSは、ラ・ペルレにあるアパート棟の外に駐車されている。"
-    },
-    "standout-vehicle-222": {
-      "description": "セット：スワンプスタイル；スワンプー・サリスの従業員が使用していたマイバツス・キャッディーを、荒れた地形での走行用にカスタマイズした車。"
-    },
+    "standout-vehicle-219": {},
+    "standout-vehicle-220": {},
+    "standout-vehicle-221": {},
+    "standout-vehicle-222": {},
     "standout-vehicle-223": {
       "description": "セット：ストリートレーサー；特別版GTA+報酬。"
     },
-    "standout-vehicle-224": {
-      "description": "セット：ウルトラ・ルクス；イタリアンデザインを持つカスタムモッドのゴットィー・イタリRSXは、リアルト諸島にある高級ヴィラで見つかった。"
-    },
-    "standout-vehicle-225": {
-      "description": "セット：ドングス（軽自動車）；'98年型ベパッド・スタンニアをベースにしたドングで、XLホイールとパール仕上げを持つ。ラ・ペルレにある店舗の外に見つかった。"
-    },
-    "standout-vehicle-226": {
-      "description": "セット：ブリンジッドアップ；リアルト諸島にある邸宅外で見つかる珍しい金色のマイバツス・ボーマズームはユニークな車である。"
-    },
-    "standout-vehicle-227": {
-      "description": "セット：ドングス（軽自動車）；パール仕上げとゴールドトリミングを持つ'81年型ディクレースウォルトンから作られたドングが、ロックリッジの駐車場で見つかった。"
-    },
+    "standout-vehicle-224": {},
+    "standout-vehicle-225": {},
+    "standout-vehicle-226": {},
+    "standout-vehicle-227": {},
     "standout-vehicle-228": {
       "description": "セット：ローライダー。'72 Declasse Picador を素材としたカスタムローライダー。オセアンビーチの駐車場で発見されたもの。"
     },
-    "standout-vehicle-229": {
-      "description": "セット：ジールipop。Pfister Astron で、ホットピンクのアクリルを施した。ベルビルにある家のガレージで発見されたもの。"
-    },
-    "standout-vehicle-230": {
-      "description": "セット：ジールipop。Pfister Growler を改造し、ホットピンクのカラーリングに仕上げた。リアルト諸島の富裕住宅のガレージに駐車されているもの。"
-    },
-    "standout-vehicle-231": {
-      "description": "セット：ストリートレーサー。光沢のある'90 Annis Elegy がレース用に準備されており、オセアンビーチにあるコンドミニアムの背後で発見されたもの。"
-    },
-    "standout-vehicle-232": {
-      "description": "セット：ストリートレーサー。独特な Übermacht Cypher を街のレース仕様へモッドし、エンジンが露出されている。クロスタウンのガレージで発見されたもの。"
-    },
-    "standout-vehicle-233": {
-      "description": "セット：ストリートレーサー。カスタムペイントを施した Vapid Dominator で、レース仕様に改造済み。ロックリッジの駐車場で発見されたもの。"
-    },
-    "standout-vehicle-234": {
-      "description": "セット：スワンプスタイル。ナガサキシースパローヘリコプターで、独特のスワンプテーマカラーリングが特徴。バックスキン・スワンプの桟橋で見つかったもの。"
-    },
+    "standout-vehicle-229": {},
+    "standout-vehicle-230": {},
+    "standout-vehicle-231": {},
+    "standout-vehicle-232": {},
+    "standout-vehicle-233": {},
+    "standout-vehicle-234": {},
     "standout-vehicle-235": {
       "description": "セット：ウルトラルクス。ハニカムデザインを施した改造 Progen Emerus で、ドルオスのエキゾチックカーレンタルで見つかったもの。"
     },
-    "standout-vehicle-236": {
-      "description": "セット：ジールipop。華やかなカスタムデザインの Pegassi Vitello で、ドルオスのエキゾチックカーレンタルで発見されたもの。"
-    },
-    "standout-vehicle-237": {
-      "description": "セット：ドライブシャフト・フェイマス。スタイリッシュな Western Sovereign 107 を、ゲルホンの住民ハンター・ブレイドが愛着を持ってカスタマイズした物。"
-    },
+    "standout-vehicle-236": {},
+    "standout-vehicle-237": {},
     "standout-vehicle-238": {
       "description": "セット：トッパー。配送用としてグラスラバーズのデザートショップで使用されている Brute Boxville のもの。"
     },
@@ -6838,147 +5978,79 @@
     "standout-vehicle-240": {
       "description": "セット：ブリンジッドアップ。目立つ Pegassi Tempesta を発見し、オセアンビーチにあるレストランの外で見つかったもの。"
     },
-    "standout-vehicle-241": {
-      "description": "セット：ファインアート。鮮やかなポップアートをイメージしたワンオフ Übermacht Cypher で、ベイサイドの駐車場で発見されたもの。"
-    },
+    "standout-vehicle-241": {},
     "standout-vehicle-242": {
       "description": "セット：レースバイク。星魚島のガレージで見つかったユニークな Principe Alvino V1 であり、光沢のあるメタリック仕上げが付属している。"
     },
-    "standout-vehicle-243": {
-      "description": "セット：クローチチェイサー。ヴィースシティ・ナルコスを宣伝するために使用されている Albany Cavalcade XL で、ダウンタウンの駐車場で発見されたもの。"
-    },
-    "standout-vehicle-244": {
-      "description": "セット：ペダルパワー。ユニークなゴールドの塗装を施したタフ BMX。リトル・キューバにあるパイドイローンズ店 behind に発見されました。"
-    },
-    "standout-vehicle-245": {
-      "description": "セット：ウルトラルックス。ラウルの注文で盗まれたペガッシ テンペスタ。現在はカスタムモッドと最新仕上げが装着されています。"
-    },
+    "standout-vehicle-243": {},
+    "standout-vehicle-244": {},
+    "standout-vehicle-245": {},
     "standout-vehicle-246": {
       "description": "セット：ローライダー。オセアン・ビーチの犯罪現場で見つかったクラシックなローライダー。「77 アルバニー マナナ」をベースに改造されました。"
     },
     "standout-vehicle-247": {
       "description": "セット：ガールipop。大型タイヤと目立つ塗装でリフトアップ＆カスタムされたマイバスツ ボーマズーム。"
     },
-    "standout-vehicle-248": {
-      "description": "セット：ウルトラルックス。ユニークなペガッシ ヴィッテロ。スターフィッシュ島にあるダンテ・フレッシュの邸宅で見つかり、カスタム仕上げが施されています。"
-    },
+    "standout-vehicle-248": {},
     "standout-vehicle-249": {
       "description": "セット：ブリンジッドアップ。「88 パイスター コメット」。華やかなゴールドとクリーム色のデザインでカスタマイズされました。カプリ海岸にある邸宅で見つかりました。"
     },
-    "standout-vehicle-250": {
-      "description": "セット：ウルトラルックス。豪華なリザーセンスのベンファクター ダブスタ。スターフィッシュ島にある高級住宅地で発見されました。威圧的な存在感を放っています。"
-    },
-    "standout-vehicle-251": {
-      "description": "セット：チョッパー。特徴的な緑色の仕上げを持つカスタムウェスタンナイトブレイド。サルトン倉庫で見つかりました。"
-    },
-    "standout-vehicle-252": {
-      "description": "セット：ガールipop。ホットピンクのアクセントとアンダーグロウを備えたマイバスツ ペンブーマラ。カプリのホテル駐車場で見つかりました。"
-    },
-    "standout-vehicle-253": {
-      "description": "セット：レトロ。「61 シリウス サングレーザー」。エレガントなカスタム仕上げで愛らしくレストアされました。カプリのアンティーク店外で見つかりました。"
-    },
+    "standout-vehicle-250": {},
+    "standout-vehicle-251": {},
+    "standout-vehicle-252": {},
+    "standout-vehicle-253": {},
     "standout-vehicle-254": {
       "description": "セット：レオニダ・マン。コンペティティブエッジのために追加スピードを備えたマイバスツ ボーマズーム。リトル・キューバにあるガレージで発見されました。チューニングされた状態です。"
     },
-    "standout-vehicle-255": {
-      "description": "セット：クローチチェーサー。アダルトエンターテインメント企業「ブッティバン」所有のラップウィング ニムバス。VCIA のハンガーで見つかりました。"
-    },
-    "standout-vehicle-256": {
-      "description": "セット：スルーバック。「74 ブラバド ユウガ」。長年のスコットランド重金属バンドを描いたデザインで、レジェンドロック・ファストのブランディングが施されています。VCIA のハンガーで見つかりました。"
-    },
+    "standout-vehicle-255": {},
+    "standout-vehicle-256": {},
     "standout-vehicle-257": {
       "description": "セット：リップアンドシャredded。「70 バピッド ガナド」。特徴的なライバーと露出されたエアフィルターを備えたカスタムモデル。カプリ近郊の住宅地で発見されました。"
     },
-    "standout-vehicle-258": {
-      "description": "セット：スルーバック。「74 ブラバド ユウガ」は長年にわたるスコットランド重金属バンドを描いています。VCIA のハンガーで見つかりました。"
-    },
-    "standout-vehicle-259": {
-      "description": "セット：リップアンドシャredded"
-    },
-    "standout-vehicle-260": {
-      "description": "セット：パトリオット"
-    },
-    "standout-vehicle-261": {
-      "description": "セット：レトロ"
-    },
-    "standout-vehicle-262": {
-      "description": "セット：レトロ"
-    },
-    "standout-vehicle-263": {
-      "description": "セット：オールテリエン"
-    },
-    "standout-vehicle-264": {
-      "description": "セット：クローチチェイサー；キャピトル・ジャックアルズの広告を掲載したユニークなライブラリのバップッド・カーカララ 4x4。彼らの故郷のスタジアムで見つかります。"
-    },
-    "standout-vehicle-265": {
-      "description": "セット：ウルトラルックス；パール finish のユニークな Buckingham Volatus。ダウンタウンのニュークイ Plaza を頂上に見つけます。"
-    },
-    "standout-vehicle-266": {
-      "description": "セット：ウルトラルックス；海洋カモパターンの特徴的な Buckingham Volatus（1 台限り）。VCIA ハンガーで見つかります。"
-    },
+    "standout-vehicle-258": {},
+    "standout-vehicle-259": {},
+    "standout-vehicle-260": {},
+    "standout-vehicle-261": {},
+    "standout-vehicle-262": {},
+    "standout-vehicle-263": {},
+    "standout-vehicle-264": {},
+    "standout-vehicle-265": {},
+    "standout-vehicle-266": {},
     "standout-vehicle-267": {
       "description": "セット：レオニダ・マン；'84 Declasse Bobcat XL を芝生フラミンゴで満載し、ベルポイントのレンジャーステーションに駐車されています。"
     },
-    "standout-vehicle-268": {
-      "description": "セット：ウルトラルックス"
-    },
-    "standout-vehicle-269": {
-      "description": "セット：ブリンジッドアップ；VCIA のロックアップで見つかったユニークなゴールドフレームと超厚いタイヤを備えたオーバーマイト FCR 1000。"
-    },
-    "standout-vehicle-270": {
-      "description": "セット：ガールipop；カスタム finish を施したエレガントな Calder CB69。テケスタのドックで見つかります。"
-    },
-    "standout-vehicle-271": {
-      "description": "セット：ストリートレーサー；Tequesta Retreat のホテル外に見つかった特徴的なカスタムライブラリのペガスシ・テンペスタ。"
-    },
-    "standout-vehicle-272": {
-      "description": "セット：ウルトラルックス；不動産エージェントが所有する目立つ Pfister Comet S2。サルトンにあるモテールの外で見つかります。"
-    },
-    "standout-vehicle-273": {
-      "description": "セット：ウルトラルックス；ユニークなデザインの Calder Dibnah。ダルトン島のドックで見つかります。"
-    },
-    "standout-vehicle-274": {
-      "description": "セット：オールテリエン；オフロード用として超厚いタイヤを装着した特別にモッドされた、異常に頑丈な Principe Esskey。サウスサイドのコンビニストアで見つかります。"
-    },
-    "standout-vehicle-275": {
-      "description": "セット：クローチチェイサー；アメリカ No.1 ポルノサイトの広告を掲載する Albany Cavalcade XL。ペacock エステーツの創業者の家で駐車されています。"
-    },
-    "standout-vehicle-276": {
-      "description": "セット：Mudder"
-    },
+    "standout-vehicle-268": {},
+    "standout-vehicle-269": {},
+    "standout-vehicle-270": {},
+    "standout-vehicle-271": {},
+    "standout-vehicle-272": {},
+    "standout-vehicle-273": {},
+    "standout-vehicle-274": {},
+    "standout-vehicle-275": {},
+    "standout-vehicle-276": {},
     "standout-vehicle-277": {
       "description": "セット：Leonida Man; '78 Osprey Journey はよく使われており、性的冒険の痕跡が見られます。Watson Bay の RV パークで見つかりました。"
     },
     "standout-vehicle-278": {
       "description": "セット：Ripped & Shredded; '77 Imponte Phoenix に大型スーパーチャージャーとカスタムカラーを施しました。Watson Bay のガレージで発見されました。"
     },
-    "standout-vehicle-279": {
-      "description": "セット：Girlypop; ワトソンベイの家の外に駐車されていた、ワンオフのカスタムカラーを持つユニークな長崎ストリートブレイザーです。"
-    },
+    "standout-vehicle-279": {},
     "standout-vehicle-280": {
       "description": "セット：DriveShaft Famous; マイル数が多く、アンティゴネ・ロバーツンの住居でワトソンベイで見つかりました。', '78 Osprey Journey のワンオフモデルです。"
     },
     "standout-vehicle-281": {
       "description": "セット：Fine Art; ワトソン Bay の RV パークで見つかった、鮮やかな花柄にスプレーされた'74 Bravado Youga です。"
     },
-    "standout-vehicle-282": {
-      "description": "セット：Hot Rods; '56 Vapid Slamvan に目立つスーパーチャージャーとユニークなカラーを施し、ワトソンベイのマリーナで見つかりました。"
-    },
+    "standout-vehicle-282": {},
     "standout-vehicle-283": {
       "description": "セット：Mudder; バイブレーションのあるカスタムライブラリを持つワンオフモデルで、Mount Kalaga National Park のバインで見つかりました。Vapid Marshall です。"
     },
     "standout-vehicle-284": {
       "description": "セット：DriveShaft Famous; エマ・ギャリーによって泥道レース用にリフトアップと強化されたユニークな Bravado Banshee で、Hamlet の廃棄物場で発見されました。', '78 Osprey Journey はよく使われており、性的冒険の痕跡が見られます。Watson Bay の RV パークで見つかりました。"
     },
-    "standout-vehicle-285": {
-      "description": "セット：Law & Order; ワトソンベイのスワンプに失われた警察用 Lure Predator L35P です。"
-    },
-    "standout-vehicle-286": {
-      "description": "セット：Girlypop; カスタムデザインとふわふわしたインテリアを持つ、頭を揺さぶる Lapwing Mammatus で、Grassrivers のヘンジャーで見つかりました。"
-    },
-    "standout-vehicle-287": {
-      "description": "セット：Ripped & Shredded; ジェイソンとカルによって警察の保管所から盗まれた、麻薬取引者の所有物である'77 Imponte Phoenix です。"
-    },
+    "standout-vehicle-285": {},
+    "standout-vehicle-286": {},
+    "standout-vehicle-287": {},
     "random-event-203": {
       "description": "Pimple と彼の友人と一緒に目標練習に参加しましょう。"
     },
@@ -7042,9 +6114,7 @@
     "safe-080": {
       "description": "家の内。コード：7448。別のメンバーがコード 4138 を報告した。"
     },
-    "safe-079": {
-      "description": "メンバーが発見した時計と現金。"
-    },
+    "safe-079": {},
     "card-vice-city-narcos-015": {
       "description": "家の内、冷蔵庫の上。"
     },
@@ -7063,9 +6133,7 @@
     "meteorite-064": {
       "description": "さらに進んだ水中壕。"
     },
-    "hidden-package-118": {
-      "description": "$1,200 のコカインがドニーの沈没ボートの後部デッキハッチにある。"
-    },
+    "hidden-package-118": {},
     "yellow-loot-box-140": {
       "description": "メンバーが発見した装身具は家の内にある。"
     },
@@ -7144,9 +6212,7 @@
     "yellow-loot-box-146": {
       "description": "ヒルクロフト・パスタービルディングの壁にある黄色い電話ボックス内。メンバーはここからスキャラカードを見つけました。"
     },
-    "random-event-209": {
-      "description": "夜、リンダがドアを叩いてチェスターとシャネズにノイジーな音楽について最後の警告を与えます。"
-    },
+    "random-event-209": {},
     "yellow-loot-box-147": {
       "description": "建物の裏側、2 つの椅子の隣です。"
     },
@@ -7240,9 +6306,7 @@
     "yellow-loot-box-151": {
       "description": "ガソリン総合店の屋根上。"
     },
-    "random-event-212": {
-      "description": "男が「あなたを絞め殺すことができない」と $1,000 を賭ける。完全に絞み殺すと金品を入手可能だが、早期終了でより多くの対話が可能。"
-    },
+    "random-event-212": {},
     "magazine-083": {
       "description": "プール周辺の地面にあり、スキャンするとルチアのヘアスタイルが手に入る。"
     },
@@ -7252,9 +6316,7 @@
     "card-backyard-wrestling-022": {
       "description": "青い移動式トイレ内。"
     },
-    "standout-vehicle-292": {
-      "description": "セット：ストリートレーサー；キャプリでコンテナから回収されたユニークなデザインの「'90 アニス・エレジー」。建設現場奥の黄色いコンテナ内にある：移動式トイレと箱を車両で動かし、「カットオフツール」を使用する。"
-    },
+    "standout-vehicle-292": {},
     "yellow-loot-box-152": {
       "description": "ソファがあるゴミ山の隣にあり、カードが見つかった。"
     },
@@ -7471,18 +6533,14 @@
     "unique-weapon-067": {
       "description": "ユニークな武器。Big Shots でのみ販売されています。"
     },
-    "unique-weapon-068": {
-      "description": "{place}は、Iron & Oak のみ販売されるユニークな武器。"
-    },
+    "unique-weapon-068": {},
     "ahol-street-art-057": {
       "description": "バス停のそばに。"
     },
     "vehicle-spawn-055": {
       "description": "非常に価値のあるスーパーカーで、ガレージにあります。"
     },
-    "hidden-package-138": {
-      "description": "SBW 機庫の後部：階段を上り、アメリカ国旗の隣にある木製の箱に登ります。ベッドの横にある袋には約 $4,290 が入っています。"
-    },
+    "hidden-package-138": {},
     "meteorite-072": {
       "description": "トラック事故現場の背後に赤い光を探してください。"
     },
@@ -7495,9 +6553,7 @@
     "magazine-087": {
       "description": "ドアの右側のラックに。"
     },
-    "scoop-container-024": {
-      "description": "{place}で開けます。"
-    },
+    "scoop-container-024": {},
     "ahol-street-art-058": {
       "description": "ゴミ箱のそばにあります。"
     },
@@ -7507,18 +6563,14 @@
     "yellow-loot-box-165": {
       "description": "Wenyen Deng カードを発見したメンバーがここで見つけました。"
     },
-    "random-event-222": {
-      "description": "{place}の外で、移動式スコーピーに乗っているおばあさんが人を強盗します。"
-    },
+    "random-event-222": {},
     "easter-egg-001": {
       "description": "船小屋の壁に書かれた文字があり、おそらくSkunk Ape についてです。このエリアには複数の武器が見つかります。"
     },
     "random-event-223": {
       "description": "Jimmy はバーを徘徊し、 speargun を手に客に向かって話しかけています。"
     },
-    "yellow-loot-box-167": {
-      "description": "{place}にあります。"
-    },
+    "yellow-loot-box-167": {},
     "vehicle-spawn-056": {
       "description": "水中に。"
     },
@@ -7702,9 +6754,7 @@
     "easter-egg-002": {
       "description": "巨大なピトンの半消化で魚捕り婦人被食します；彼女の地上にあるスマホは最後の動画を表示しています。"
     },
-    "weapon-spawn-098": {
-      "description": "グレネード、ロケットランチャーなど多数あります。"
-    },
+    "weapon-spawn-098": {},
     "hidden-package-135": {
       "description": "島の最頂点です。ただ一羽のフラミンゴのみ。"
     },
@@ -7789,9 +6839,7 @@
     "card-legends-of-ratface-022": {
       "description": "後庭の犬小屋（ミニチュアマンション）の上にある。"
     },
-    "scoop-container-033": {
-      "description": "クラシックなミューズカーが内部にあり、"
-    },
+    "scoop-container-033": {},
     "random-event-239": {
       "description": "口の中に財布を持つ吠える犬が貴金属の時計を導く。"
     },
@@ -7807,9 +6855,7 @@
     "random-event-240": {
       "description": "サハラバンにTボーンされた男がいる。彼は訴訟を計画しており、証人として彼と話し合い報酬を得よう。"
     },
-    "card-vice-city-manatees-018": {
-      "description": "{place}のプールテーブル付近、ジムを向かい合わせに。"
-    },
+    "card-vice-city-manatees-018": {},
     "random-event-241": {
       "description": "高速道路で街路レースへの挑戦者が現れる。"
     },
@@ -7819,12 +6865,8 @@
     "random-event-242": {
       "description": "二人の女性が帰宅用の乗り物を頼む。"
     },
-    "random-event-243": {
-      "description": "ビキニを着た二人の女性が当替屋を強盗し、天井から落下する。彼女たちを手助けして自分もその場所を強奪しよう。"
-    },
-    "yellow-loot-box-198": {
-      "description": "{place}の裏庭にあるプール辺り。"
-    },
+    "random-event-243": {},
+    "yellow-loot-box-198": {},
     "card-liberty-city-penetrators-019": {
       "description": "モテルの2階、奥室のチェストの上にある。"
     },
@@ -7834,18 +6876,14 @@
     "safe-092": {
       "description": "ガソリンスタンドの裏オフィスに。現金が入っている。"
     },
-    "hidden-package-149": {
-      "description": "{place}の前にあるボードウォーク、カバナの上にある。"
-    },
+    "hidden-package-149": {},
     "treasure-006": {
       "description": "水中で、三つの小屋の群れの下にある。"
     },
     "yellow-loot-box-199": {
       "description": "蝙蝠とカードがある囲い内にある。"
     },
-    "random-event-245": {
-      "description": "{place}岸辺のプールサイドバーから二人が強盗を行う。彼らを近くの裏通りに追跡して荷物を奪う。"
-    },
+    "random-event-245": {},
     "scoop-container-036": {
       "description": "建物の隣に。多くの宝石が入っている。"
     },
@@ -7855,9 +6893,7 @@
     "card-los-santos-panic-015": {
       "description": "バスケットボールゴールの基部にある。ロッターワイルフに注意しよう！"
     },
-    "yellow-loot-box-200": {
-      "description": "{place}のそばに。"
-    },
+    "yellow-loot-box-200": {},
     "random-event-247": {
       "description": "ビフスラップに乗せると、アプルスホットのゲームがプレイできます。"
     },
@@ -7879,9 +6915,7 @@
     "easter-egg-006": {
       "description": "パラノーマルな秘密を持つ廃墟の工場です。"
     },
-    "random-event-250": {
-      "description": "ギャングメンバーが車を衝突させ、警察から逃げるため、stash bag とユニークな銃を残しました。"
-    },
+    "random-event-250": {},
     "random-event-251": {
       "description": "ホームレス女性が車を狙って盗もうとしています：彼女を手伝うか拒否するか選択してください。"
     },
@@ -7945,9 +6979,7 @@
     "hidden-package-152": {
       "description": "下階、病院ベッドの間にあります。"
     },
-    "weapon-spawn-100": {
-      "description": "家のバルコニーで、ケージの隣にあります。"
-    },
+    "weapon-spawn-100": {},
     "scoop-container-039": {
       "description": "暖炉のある建物の後ろにあり、メンバーがロケット弾を発見しました。"
     },
@@ -7990,9 +7022,7 @@
     "yellow-loot-box-212": {
       "description": "エレベーターを使って屋根へ；左側にあります。"
     },
-    "random-event-256": {
-      "description": "ポート・ジェルホーンのすべての遺体をつなぐ線を描いた後、ここで奇妙な遭遇が待っています。"
-    },
+    "random-event-256": {},
     "card-vice-city-manatees-019": {
       "description": "パレットジャックでコンテナを動かしてガレージに入ってください。"
     },
@@ -8029,9 +7059,7 @@
     "yellow-loot-box-215": {
       "description": "家の外側、南側の壁そばに。"
     },
-    "easter-egg-008": {
-      "description": "セックスドールの倉庫が満ちている。"
-    },
+    "easter-egg-008": {},
     "hidden-package-154": {
       "description": "小さな小屋の隣りに。"
     },
@@ -8143,51 +7171,35 @@
     "random-event-263": {
       "description": "男性があなたにタバコを求めに来る。"
     },
-    "hidden-package-155": {
-      "description": "{place}の洗われたプラスチック製フラミンゴ付近。"
-    },
-    "card-vice-city-flamingos-028": {
-      "description": "{place}、折りたたみ椅子の下に置かれ、Open Door Immigration Services ビルの手後にある地面の上。"
-    },
+    "hidden-package-155": {},
+    "card-vice-city-flamingos-028": {},
     "vehicle-request-018": {
       "description": "Wyman の WAiNK スキャン：ガレージ内。"
     },
-    "easter-egg-010": {
-      "description": "不気味の悪い人形、自分自身で開くドア、囁き声、そして建物内の電灯が消えること。"
-    },
-    "hidden-package-156": {
-      "description": "{place}のビーチに横たわるもの。"
-    },
+    "easter-egg-010": {},
+    "hidden-package-156": {},
     "card-vice-city-flamingos-029": {
       "description": "大型店舗が満ち溢れた建物の奥にあるアパートの上階左側のバルコニーにある。"
     },
     "safe-095": {
       "description": "前寝室のクローゼットの中。"
     },
-    "card-vice-city-flamingos-030": {
-      "description": "{place}、Watson Bay の水塔の上にあり大きな鳥の巣の中に置かれているもの。"
-    },
+    "card-vice-city-flamingos-030": {},
     "card-delights-020": {
       "description": "葬儀場の屋根の上。"
     },
-    "yellow-loot-box-225": {
-      "description": "{place}、A/C ユニット付近の屋根：棒を跨いで登る。"
-    },
+    "yellow-loot-box-225": {},
     "card-vice-city-flamingos-031": {
       "description": "Penny Haus ビルの屋根にある螺旋階段の上部にある縁石の上に置かれた椅子の下にあり横たわるもの。"
     },
-    "hidden-package-157": {
-      "description": "{place}、川側の岩の上で平らに寝ているもの。"
-    },
+    "hidden-package-157": {},
     "yellow-loot-box-226": {
       "description": "小屋の中：メンバーがサングラスを発見した。"
     },
     "random-event-264": {
       "description": "Harper は追われているためあなたの車の中に隠れ、ガレージへの乗車を頼む。プレイヤーは彼女が犬を元に戻す手助けを求めるよう求めていると報告している。"
     },
-    "yellow-loot-box-227": {
-      "description": "{place}のボートハウス内。"
-    },
+    "yellow-loot-box-227": {},
     "yellow-loot-box-228": {
       "description": "メンバーがこの場所で D'Angelus Miles カードを発見した。"
     },
@@ -8386,9 +7398,7 @@
     "yellow-loot-box-250": {
       "description": "縞模様の建物の上。"
     },
-    "random-event-280": {
-      "description": "ファイナル・チャプター MC の 2 名がバーを強盗し、従業員を上階の窓から投げ出している。"
-    },
+    "random-event-280": {},
     "easter-egg-013": {
       "description": "リアルなウェブサイトにアクセスできる QR コード。"
     },
@@ -8527,12 +7537,8 @@
     "waink-curiosity-056": {
       "description": "WAiNK アプリでスキャンしてください（パスタグであり、実際のマンホールではありません）。"
     },
-    "waink-curiosity-057": {
-      "description": "{place} を WAiNK アプリでスキャンしてください（通路タグであり、実際のマンホール蓋ではありません）。"
-    },
-    "waink-curiosity-058": {
-      "description": "{place} を WAiNK アプリでスキャンしてください（通路タグであり、実際のマンホール盖ではありません）。"
-    },
+    "waink-curiosity-057": {},
+    "waink-curiosity-058": {},
     "card-vice-city-narcos-024": {
       "description": "2 フロアのオフィスの安全箱の中。"
     },
@@ -8542,9 +7548,7 @@
     "yellow-loot-box-263": {
       "description": "タワーの最上部です。チャール・スペアズのカードを発見したメンバーがここにあります。"
     },
-    "waink-curiosity-049": {
-      "description": "{place} を WAiNK アプリでスキャンしてください（通路タグであり、実際のマンホール盖ではありません）。"
-    },
+    "waink-curiosity-049": {},
     "yellow-loot-box-265": {
       "description": "小さな家に現金を預け、車には無料の銃があります。"
     },
@@ -8566,9 +7570,7 @@
     "waink-curiosity-059": {
       "description": "マンホールタグの道の終点：ピンコード「85584013」を入力し、コンピュータ上の住所を撮影し、すべてを確認してください。メンバーはコード「8554013」を報告しています。"
     },
-    "unique-weapon-071": {
-      "description": "バunker にあります：ボタンを押して施設のドアを開け、TV が催眠パターンを表示している部屋を見つけ、それを完了してください。"
-    },
+    "unique-weapon-071": {},
     "scoop-container-055": {
       "description": "店の背後にある2 つの建物の間です。"
     },
@@ -8596,9 +7598,7 @@
     "hidden-package-167": {
       "description": "サイロの隣のフェンスを飛び越えパレットに上がる；箱は庭の真ん中にある。"
     },
-    "yellow-loot-box-270": {
-      "description": "青い箱の下。"
-    },
+    "yellow-loot-box-270": {},
     "card-vice-city-narcos-025": {
       "description": "オルゲタ・ルームズホテルの後屋根の二階バルコニーの手すりの上。"
     },
@@ -8809,9 +7809,7 @@
     "random-event-306": {
       "description": "警官たちが酔っ払いの運転手を停止した；近づき彼らがそれを処理しているか尋ねる。"
     },
-    "safe-102": {
-      "description": "階段入口の階段下の階段がある。"
-    },
+    "safe-102": {},
     "random-event-307": {
       "description": "野生的な見せかけの男が鹿の死体を食べ、緑色の悪臭を放っている。近づく彼は叫んで沼地へ逃げる。"
     },
@@ -8908,18 +7906,12 @@
     "meditation-011": {
       "description": "最初の瞑想（ジェイソンの家）を漏らした場合のみ：Lucia がここで瞑想的なことを Jason にテキストで連絡する；ロック済み：第 2 章"
     },
-    "unique-weapon-074": {
-      "description": "安全箱の近くのテーブルの上、Pete のミッション「The Last Mile」内。"
-    },
-    "meteorite-086": {
-      "description": "{place}の小さな島を探し、岩のそばに。"
-    },
+    "unique-weapon-074": {},
+    "meteorite-086": {},
     "meteorite-087": {
       "description": "古く漂着した木根の下で。"
     },
-    "random-event-315": {
-      "description": "サイキックな赤い太陽と出会う。"
-    },
+    "random-event-315": {},
     "random-event-317": {
       "description": "ガソリンスタンドを強盗する（約$1,000）し、檻に閉じ込められたスフィンクス猫を見つけよう：解放するかしないか。"
     },
@@ -9073,9 +8065,7 @@
     "random-event-330": {
       "description": "2人のギャングがあなたを襲います。"
     },
-    "yellow-loot-box-303": {
-      "description": "トレーラーのバスルームにある黒いロックボックスです。メンバーは中に『テイラー・ブランカード（リバティシティペネトラターズ）』を見つけました。"
-    },
+    "yellow-loot-box-303": {},
     "weapon-spawn-108": {
       "description": "谷倉内：近所の掘削機を使ってコンテナを移動させ、扉にアクセスしてください。"
     },
@@ -9109,18 +8099,14 @@
     "vehicle-spawn-106": {
       "description": "キークローナーが必要です。トラッカーが搭載されています。"
     },
-    "easter-egg-020": {
-      "description": "鍵のかかった小屋に隠れている、帽子を被った大人サイズのカメの一種。"
-    },
+    "easter-egg-020": {},
     "scoop-container-070": {
       "description": "現金が入っている小さな黄色い箱のみ。"
     },
     "luxury-watch-028": {
       "description": "VR を使用する家の金庫内。"
     },
-    "safe-105": {
-      "description": "最上階にあるオフィス内。コード：2217。"
-    },
+    "safe-105": {},
     "random-event-334": {
       "description": "警察が酔っ払いの男を連行する：彼の車を無料で乗車できます。"
     },
@@ -9175,9 +8161,7 @@
     "meteorite-092": {
       "description": "水中施設 1 の内部の安全箱の中にある。コード: 80085"
     },
-    "meteorite-093": {
-      "description": "水中施設 5 の脚の一つの横に"
-    },
+    "meteorite-093": {},
     "easter-egg-023": {
       "description": "黄色い浮標の下にある"
     },
@@ -9190,15 +8174,11 @@
     "easter-egg-024": {
       "description": "黄色い浮標の下にある"
     },
-    "random-event-341": {
-      "description": "歴史的な砲門から無家賃の人々がマリファナを吸っている"
-    },
+    "random-event-341": {},
     "random-event-342": {
       "description": "車を停めたとき、人々がお前の車を狙って盗もうとする"
     },
-    "scoop-container-075": {
-      "description": "バーの後ろに"
-    },
+    "scoop-container-075": {},
     "scoop-container-076": {
       "description": "建設現場の直前にあるボートの上。"
     },
@@ -9274,9 +8254,7 @@
     "yellow-loot-box-313": {
       "description": "ここで見つかったニコルカード（Delights）。メンバーがここに発見した。"
     },
-    "safe-106": {
-      "description": "コード：3476。"
-    },
+    "safe-106": {},
     "meteorite-095": {
       "description": "WAiNK スポット（C0-B8 エンジン）の西側にある。"
     },
@@ -9307,12 +8285,8 @@
     "ahol-street-art-074": {
       "description": "高速道路の下に"
     },
-    "safe-108": {
-      "description": "コード：5107。"
-    },
-    "scoop-container-078": {
-      "description": "銃屋の裏回り。メンバーが内部でグレネードランチャーを発見しました"
-    },
+    "safe-108": {},
+    "scoop-container-078": {},
     "cocaine-flamingo-005": {
       "description": "2羽のコカインフラミンゴ"
     },
@@ -9388,9 +8362,7 @@
     "random-event-357": {
       "description": "狐のコスチュームを着た男を警官が追う：彼のギャングへ乗せてあげろ。"
     },
-    "scoop-container-081": {
-      "description": "メンバーが中に$332 を見つけた。"
-    },
+    "scoop-container-081": {},
     "random-event-358": {
       "description": "彼を脅し、彼は廊下の安全箱について話してくれる。"
     },
@@ -9556,9 +8528,7 @@
     "scoop-container-083": {
       "description": "大きな白い建物の右側、ゲート付き敷地内、赤いコンテナの隣にあります。"
     },
-    "meteorite-097": {
-      "description": "深い海底で。"
-    },
+    "meteorite-097": {},
     "safe-109": {
       "description": "パレットを動かしてガレージに入ってください；安全箱にはコードが必要です。"
     },
@@ -9580,9 +8550,7 @@
     "scoop-container-084": {
       "description": "入ることができる大きなガレージにある木製の SCOOP クレーンです。"
     },
-    "standout-vehicle-294": {
-      "description": "セット：レトロ；ユニークな Declasse Bobcat（赤と白の仕上げ）。ガレージで見つかりました。"
-    },
+    "standout-vehicle-294": {},
     "hidden-package-181": {
       "description": "DJ テーブルと棚にあります。"
     },
@@ -9607,9 +8575,7 @@
     "hidden-package-183": {
       "description": "アパートメント複合ビルの1階：ドアを突破し、草はコーヒーテーブルの上に置かれています。"
     },
-    "scoop-container-085": {
-      "description": "貨物船内：スタックの両端に各 1 つの SCOOP コンテナ（底行）。"
-    },
+    "scoop-container-085": {},
     "vehicle-spawn-115": {
       "description": "2 つの SCOOP コンテナを搭載した巨大な走行可能な貨物船です。"
     },
@@ -9625,9 +8591,7 @@
     "random-event-362": {
       "description": "トラックがレースに挑戦します；これによりより多くのレースが開錠されます。"
     },
-    "yellow-loot-box-332": {
-      "description": "メンバーが内部で現金を発見しました。"
-    },
+    "yellow-loot-box-332": {},
     "yellow-loot-box-333": {
       "description": "ガレージの反対側、階段を屋根まで上がり、完全に西へ進みます：傘の隣です。"
     },
@@ -9679,9 +8643,7 @@
     "hidden-package-186": {
       "description": "麻の袋が２つ（近くにはコレクションカードがあります）。"
     },
-    "hidden-package-187": {
-      "description": "ガレージの南壁にある換気口内。"
-    },
+    "hidden-package-187": {},
     "weapon-spawn-115": {
       "description": "水辺から近づけ：黄色い Loot Box に立ってすぐ隣に。"
     },
@@ -9751,9 +8713,7 @@
     "cocaine-flamingo-010": {
       "description": "ゴミ箱のそばに。"
     },
-    "safe-112": {
-      "description": "$9,000 が入った安全ボックス。"
-    },
+    "safe-112": {},
     "cafe-takeout-106": {
       "description": "デリー＆サンドイッチ。"
     },
@@ -9775,12 +8735,8 @@
     "yellow-loot-box-348": {
       "description": "2 階の部屋にある。"
     },
-    "yellow-loot-box-349": {
-      "description": "{place}でペルラカード（デリッツ）を発見したメンバーがいる。"
-    },
-    "random-event-369": {
-      "description": "沼の魔女は呼吸法を練習し、沼の母について話し、数日後にまた戻ってこようと呼びかける。"
-    },
+    "yellow-loot-box-349": {},
+    "random-event-369": {},
     "safe-113": {
       "description": "$1,000が入った安全箱がある。"
     },
@@ -9805,9 +8761,7 @@
     "hidden-package-190": {
       "description": "ピンク色の家の内側。"
     },
-    "random-event-372": {
-      "description": "{place}が熊に攻撃されている：逃がすために撃ち、名声を獲得しよう。"
-    },
+    "random-event-372": {},
     "yellow-loot-box-314": {
       "description": "赤いゴミ箱の後、油ドラムの上。"
     },
@@ -9856,9 +8810,7 @@
     "random-event-374": {
       "description": "農夫から逃げ出す牛。"
     },
-    "scoop-container-087": {
-      "description": "電車の中身。"
-    },
+    "scoop-container-087": {},
     "yellow-loot-box-361": {
       "description": "緑色の敷地の手前、バレルの上面に。"
     },
@@ -9961,9 +8913,7 @@
     "yellow-loot-box-376": {
       "description": "小屋内にある。"
     },
-    "easter-egg-037": {
-      "description": "アジャックスジムのお風呂場：WAiNK をスキャンして秘密のクエストラインを開始しなさい。"
-    },
+    "easter-egg-037": {},
     "easter-egg-038": {
       "description": "エレベーターで保管ユニットへ上り、その内の一つに飲み物を置くとシーンがトリガーされる。"
     },
@@ -9976,9 +8926,7 @@
     "clothing-pickups-9079": {
       "description": "吊るされたパイソンの皮がある小屋のテーブルの上にある。"
     },
-    "standout-vehicle-297": {
-      "description": "セット：全地形；建設現場内の SCOOP コンテナ内で見つかる。"
-    },
+    "standout-vehicle-297": {},
     "random-event-388": {
       "description": "火災消火器を男の頭から撃ち、さらに..."
     },
@@ -10015,9 +8963,7 @@
     "yellow-loot-box-387": {
       "description": "メンバーがチコ・ボネズのカード（バックヤードレスリング）をここで発見した。"
     },
-    "unique-weapon-080": {
-      "description": "乗客バン後部の武器ケース内。"
-    },
+    "unique-weapon-080": {},
     "weapon-spawn-117": {
       "description": "高速道路建設現場の箱の中。"
     },
@@ -10060,33 +9006,25 @@
     "safe-116": {
       "description": "後方の事務室に置かれている。"
     },
-    "safe-117": {
-      "description": "コード：1237。"
-    },
+    "safe-117": {},
     "random-event-399": {
       "description": "ビッグフットに扮した男が、望遠鏡を覗くあなたを驚かせる。"
     },
     "yellow-loot-box-399": {
       "description": "桟橋の先端にある岩の上。"
     },
-    "random-event-400": {
-      "description": "手錠を着けた女性が警官から逃げ出し、彼らは彼女を追わない。彼女のスポーツカーを手に入れろ。"
-    },
+    "random-event-400": {},
     "vehicle-spawn-122": {
       "description": "閉鎖された建物の左側にあるトレーラー上。"
     },
     "scoop-container-099": {
       "description": "木材の敷地内。メンバーが内部にステッキ爆弾を発見した。"
     },
-    "cocaine-flamingo-018": {
-      "description": "家の前にいる2羽のカモメのうち、右側のもの。"
-    },
+    "cocaine-flamingo-018": {},
     "random-event-402": {
       "description": "M7 が仲間を暴行した。"
     },
-    "safe-118": {
-      "description": "コード：9665。"
-    },
+    "safe-118": {},
     "yellow-loot-box-401": {
       "description": "階段の上。メンバーが中にカードを発見した。"
     },
@@ -10159,9 +9097,7 @@
     "random-event-404": {
       "description": "弁護士から薬を頼まれている。"
     },
-    "safe-115": {
-      "description": "倉庫の上階のオフィス。コード：0135"
-    },
+    "safe-115": {},
     "random-event-403": {
       "description": "サハラ製のバンが車に衝突する；男を助ければ、彼は訴訟のために再び乗る"
     },
@@ -10519,9 +9455,7 @@
     "random-event-433": {
       "description": "数人の男々がカップルとして通り過ぎるなら橋から飛び降りようと呼びかけます。あなたの乗り物を見守ってください。"
     },
-    "convenience-store-077": {
-      "description": "電子タバコを販売しています。"
-    },
+    "convenience-store-077": {},
     "cafe-takeout-109": {
       "description": "お茶とケーキ。"
     },
@@ -10540,9 +9474,7 @@
     "yellow-loot-box-425": {
       "description": "最も遠いpierの支柱の上に位置しています。（到達するには登れるボートを連れて来てください）"
     },
-    "waink-curiosity-070": {
-      "description": "マーカーペンで描かれたラブラドールレトリバーが家の周りを徘徊しています。WAiNK でスキャンしてください。"
-    },
+    "waink-curiosity-070": {},
     "meteorite-110": {
       "description": "鋭い岩のそばにある水中。"
     },
@@ -10636,24 +9568,16 @@
     "luxury-watch-036": {
       "description": "沈没したヨット内の安全箱にあります。"
     },
-    "hidden-package-203": {
-      "description": "ピンクのイルカ郵便ポストを蹴ってください。メンバーがコカインの半分を受け取りました。"
-    },
-    "waink-curiosity-071": {
-      "description": "{place}をスキャンして、小さな奇妙なクエストラインを取得します。"
-    },
+    "hidden-package-203": {},
+    "waink-curiosity-071": {},
     "standout-vehicle-296": {
       "description": "セット：ストリートレーサー；カスタムライバーのブラックプロジェン・エメラス（SCOOPコンテナ内にある）。カッターツールが必要です（第3章）."
     },
-    "random-event-430": {
-      "description": "{place}が盗まれる中、強盗は逃走し、あなたはマークされた紙幣を手にします。"
-    },
+    "random-event-430": {},
     "yellow-loot-box-423": {
       "description": "屋上では黄色い箱が大きなエアコンユニットの隣に金属ダクトの上に置かれています（そこに梯子があります）."
     },
-    "yellow-loot-box-422": {
-      "description": "{place}：電話ボックス。"
-    },
+    "yellow-loot-box-422": {},
     "hidden-package-202": {
       "description": "ランダムな内容物。"
     },
@@ -10663,9 +9587,7 @@
     "vehicle-spawn-101": {
       "description": "ガレージにあるカスタムドミネーターGT."
     },
-    "random-event-427": {
-      "description": "{place}を強盗にしようとしたとき、レジ係は呼吸困難の症状を示す可能性があります。彼はあなたから店舗保管庫で電子タバコを持ってきてほしいと頼み、それが彼にとって気分転換になります。その後、警察の問題なしにこの店を強盗することができます。"
-    },
+    "random-event-427": {},
     "meteorite-105": {
       "description": "沈没船遺跡周辺にある5つの断片。"
     },
@@ -10681,12 +9603,8 @@
     "easter-egg-049": {
       "description": "ナイフを持っている場合、この木を検査できます。交互動作として、ハートの中に文字列"
     },
-    "yellow-loot-box-419": {
-      "description": "{place}のロストボックス内のランダムアイテム。ビルの少し上を登った標識の上に置かれている（土道から約30フィートの位置）."
-    },
-    "safe-120": {
-      "description": "コード：3562。ジュエリーと現金$1,000程度が含まれています。"
-    },
+    "yellow-loot-box-419": {},
+    "safe-120": {},
     "card-los-santos-corkers-024": {
       "description": "upstairs、寝室に。"
     },
@@ -10831,9 +9749,7 @@
     "card-vice-city-club-de-futbol-023": {
       "description": "カビンのドアはパズルを解く必要があるまで開かない：BURG施設1のメール、そしてポップーのコンビニエンスストア後室にあるPC上の記号付きメールのゲーム内の写真を撮影する。その後Evergreenのカビンが開放される：カードは1階の棚の上に置かれている。メンバーによると、最初にポップーのコンビニエンスストアへ行きマルクス・フィールドリングからのメールを撮影する必要があります。"
     },
-    "card-vice-city-club-de-futbol-024": {
-      "description": "{place}のサッカーボールがある墓標の上。"
-    },
+    "card-vice-city-club-de-futbol-024": {},
     "card-americas-next-top-hooker-029": {
       "description": "車を使って内部に入ってください。エアコンユニットや箱に登って再び外に出ることができます。また、壁をジャンプして出てもよいです。"
     },
@@ -10858,9 +9774,7 @@
     "card-americas-next-top-hooker-030": {
       "description": "パープルドリンクも階段の最上段にあります。"
     },
-    "card-vice-city-club-de-futbol-027": {
-      "description": "{place}の床階のアパートの手すりにあり、携帯スピーカーの隣で、子供たちのサッカーネットとボールがある庭に置いています。"
-    },
+    "card-vice-city-club-de-futbol-027": {},
     "card-liberty-city-wrath-026": {
       "description": "ペリーのフードトレーラーのカウンターにあります。"
     },
@@ -10873,9 +9787,7 @@
     "card-americas-next-top-hooker-032": {
       "description": "廃墟となったガレージに入ってください：カードは2つの箱の間にある棚の上に置いています。夜間は、テレビを見ながら監視している武装した男がいるかもしれません。"
     },
-    "card-americas-next-top-hooker-033": {
-      "description": "{place}のガスステーションの裏室で、汚れたマットレスの上にあります（屋根にはありません）。"
-    },
+    "card-americas-next-top-hooker-033": {},
     "card-americas-next-top-hooker-034": {
       "description": "ガレージと家の間のカバーされた歩道の一つに車を駐車し、登ってください：それは家の屋根の上に置いています。"
     },
@@ -11023,27 +9935,19 @@
     "scoop-container-104": {
       "description": "裏通りです。"
     },
-    "vehicle-spawn-128": {
-      "description": "{place}の鍵複製器が必要です。"
-    },
+    "vehicle-spawn-128": {},
     "vehicle-spawn-102": {
       "description": "夕暮れ時、装飾された家の駐車場で。"
     },
     "yellow-loot-box-406": {
       "description": "建物の側にあるバンを使って一階に上がり、階段を登って屋根へ行き、遠い端にあるロートボックスから入手する。"
     },
-    "yellow-loot-box-405": {
-      "description": "{place}が財布を見つけた。"
-    },
+    "yellow-loot-box-405": {},
     "vehicle-spawn-103": {
       "description": "ガレージには黒と白のイタリア RSX が駐車されている。"
     },
-    "yellow-loot-box-404": {
-      "description": "{place}が現金を見つけました。"
-    },
-    "garage-016": {
-      "description": "第 3 クラプターでロック解除：ビースシティのアパートにあるノートパソコンのパスワードは「MuffinsQueen15」です；メッセージにはガレージのキーコード 92665 が記載されています。その後、あなたが所有する物件となります。"
-    },
+    "yellow-loot-box-404": {},
+    "garage-016": {},
     "cocaine-flamingo-021": {
       "description": "二つの水坑の間。"
     },
@@ -11053,9 +9957,7 @@
     "standout-vehicle-299": {
       "description": "セット：ローライダー；追加のスポーンは'85 アルバニー・エムペラーから作られたオレンジ色のスネークローライダー「サンライズ・エンパー」です。屋内駐車中。"
     },
-    "weapon-spawn-124": {
-      "description": "フェンスの穴まで歩きます。"
-    },
+    "weapon-spawn-124": {},
     "random-event-409": {
       "description": "鹿を食べます；それを追うと、意識を失います。"
     },
@@ -11080,9 +9982,7 @@
     "yellow-loot-box-437": {
       "description": "ガレージ内、ドアオープナーの近くにある。"
     },
-    "unique-weapon-083": {
-      "description": "プロローグで入手したルチアの銃。リトル・キューバのペイデイローンズ店の反対側、屋根内の換気シャフトにあり。"
-    },
+    "unique-weapon-083": {},
     "scoop-container-109": {
       "description": "フォークリフトまたはエクスカベーターを使って障害物を片付けろ。メンバーが内部からライフルと弾薬を発見したという報告がある。"
     },
@@ -11092,9 +9992,7 @@
     "meteorite-114": {
       "description": "水中、研究施設の近くにある。"
     },
-    "safe-123": {
-      "description": "左側のカウンター奥の隅にあり。メンバーはコード「8668」という情報を伝えた。"
-    },
+    "safe-123": {},
     "random-event-440": {
       "description": "このタトゥーサロンを通り過ぎると、ルチアが一致したタトゥーを取得するアイデアを提示してくれる。ショップへ車を停めれば追加カットシーンと関係ボーナスを得られる。"
     },
@@ -11104,9 +10002,7 @@
     "safe-124": {
       "description": "建物内部にある。"
     },
-    "magazine-113": {
-      "description": "LTD Food Mart - Capri の雑誌棚にあり。"
-    },
+    "magazine-113": {},
     "yellow-loot-box-443": {
       "description": "下水排水口の近くにある。"
     },
@@ -11221,9 +10117,7 @@
     "yellow-loot-box-453": {
       "description": "地下階からエレベーターの横にある階段を上る。"
     },
-    "cocaine-flamingo-029": {
-      "description": "ビル内のエレベーターでチェスゲームまで上る。"
-    },
+    "cocaine-flamingo-029": {},
     "luxury-watch-038": {
       "description": "外側の階段を上がり、 upstairs のドアを通って入る。左側に最初の部屋にテーブルの上。"
     },
@@ -11362,21 +10256,15 @@
     "kitty-litter-lab-005": {
       "description": "東側の二重ゲートを通ってトレーラーパークに入ります。右端の最後のトレーラーです。外にいる人々は銃撃を開始します。"
     },
-    "kitty-litter-lab-006": {
-      "description": "南東からトレーラーパークに入り左折：緑色の装飾が施された紫色の煙を上げるトレーラー、そのドアにある洗濯車です。"
-    },
-    "kitty-litter-lab-007": {
-      "description": "路地にあるフェンス際の洗濯車。前方に守られているゲートを通ります：猫の写真の左側に実験室があります。"
-    },
+    "kitty-litter-lab-006": {},
+    "kitty-litter-lab-007": {},
     "kitty-litter-lab-008": {
       "description": "シャッターは洗濯車の隣の大規模なゲートの背後にあります。キーパッドコード 1999（右側のビルの看板に記載されている番号）。"
     },
     "kitty-litter-lab-009": {
       "description": "南側から駐車場を走り、シャッターを開けます。"
     },
-    "kitty-litter-lab-010": {
-      "description": "アパートメントの前にある洗濯車：実験室は左端の二番目のドアです。"
-    },
+    "kitty-litter-lab-010": {},
     "kitty-litter-lab-011": {
       "description": "実験室のドア（2 階、2 つめのドア）がロックされています：右回りで裏側へ回り、緑色のゴミ箱を登り、開いている窓から入ります。"
     },
@@ -11401,9 +10289,7 @@
     "kitty-litter-lab-018": {
       "description": "アパートメントブロック外の洗濯車：実験室はブロック側の 1 階にある白いドアです。"
     },
-    "kitty-litter-lab-019": {
-      "description": "ブロック前の洗濯車：駐車場の階段を使います：2 階で最も右端にある白いドアです。"
-    },
+    "kitty-litter-lab-019": {},
     "kitty-litter-lab-020": {
       "description": "洗濯車がシャッターの前に停まっています。"
     },
@@ -11530,9 +10416,7 @@
     "yellow-loot-box-467": {
       "description": "馬取引時計塔の最上階に。"
     },
-    "vehicle-spawn-143": {
-      "description": "野球場の隣にある SCOOP コンテナ内。"
-    },
+    "vehicle-spawn-143": {},
     "ahol-street-art-086": {
       "description": "リトル・キューバのアホールストリートアート、コンテナを描いたもの。"
     },
@@ -11773,9 +10657,7 @@
     "yellow-loot-box-480": {
       "description": "ボックスは小さな家の前にあります。"
     },
-    "yellow-loot-box-481": {
-      "description": "刑務所の傍にある時計台の上にあり"
-    },
+    "yellow-loot-box-481": {},
     "ahol-street-art-090": {
       "description": "ベイサイドのストリートアートで、テレビを描いたアホールの作品。"
     },
@@ -11800,9 +10682,7 @@
     "magazine-115": {
       "description": "北西の寝室にあるベッドサイドテーブルの上"
     },
-    "street-food-162": {
-      "description": "サンドイッチの販売店"
-    },
+    "street-food-162": {},
     "weapon-spawn-141": {
       "description": "ロープホイールの前にあるボートの前"
     },
@@ -11839,9 +10719,7 @@
     "random-event-471": {
       "description": "緑色の車が道路上で暴れまわってあなたにレースの挑戦を出します"
     },
-    "easter-egg-075": {
-      "description": "{place}の探検で、ボートを使って東に移動し、幽霊船（潜水して呪われたナイフを見つける）に出会う"
-    },
+    "easter-egg-075": {},
     "hidden-package-222": {
       "description": "パワースホップのガレージ内。"
     },
@@ -11857,18 +10735,14 @@
     "yellow-loot-box-482": {
       "description": "商店内。"
     },
-    "luxury-watch-039": {
-      "description": "{place}のドメステボットに逆上し、彼は秘密室を開く。そこには高級時計と1,800ドルの現金が含まれている。"
-    },
+    "luxury-watch-039": {},
     "safe-131": {
       "description": "店内にある現金。"
     },
     "bar-141": {
       "description": "ヘビーメタルライブのためのステージがあるバー、プールがあり、野性的な客が集まる場所。"
     },
-    "safe-132": {
-      "description": "コードはレジの隣にあり、セーフティボックスは裏部屋にある。"
-    },
+    "safe-132": {},
     "vehicle-spawn-156": {
       "description": "小さな裸足のバイク。"
     },
@@ -12028,9 +10902,7 @@
     "underwater-019": {
       "description": "南端には隕石の断片もある。"
     },
-    "underwater-021": {
-      "description": "ボートの下に赤い隕石の断片がある。"
-    },
+    "underwater-021": {},
     "meteorite-125": {
       "description": "北へ進んだ場合、右手にある隕石。金属探知機を連打してね"
     },
@@ -12127,54 +10999,22 @@
     "ahol-street-art-095": {
       "description": "ダウンタウンにあるAholストリートアートで、交通コーンが表示されています。"
     },
-    "ahol-street-art-096": {
-      "description": "{place}の作品。ベイサイドにあるアームチェアの描画"
-    },
-    "ahol-street-art-097": {
-      "description": "{place}の作品。ワシントンビーチにあるコンテナの描画"
-    },
-    "ahol-street-art-098": {
-      "description": "{place}の作品。ワシントンビーチにあるコンテナの描画"
-    },
-    "ahol-street-art-099": {
-      "description": "{place}の作品。リトルキューバにあるアームチェアの描画"
-    },
-    "ahol-street-art-100": {
-      "description": "{place}の作品。ピーコックベイにある椅子の描画"
-    },
-    "ahol-street-art-101": {
-      "description": "{place}の作品。テケスタにある椅子の描画"
-    },
-    "ahol-street-art-102": {
-      "description": "{place}の作品。オセアンビーチにあるバケットの描画"
-    },
-    "ahol-street-art-103": {
-      "description": "{place}の作品。ワシントンビーチにあるバケットの描画"
-    },
-    "ahol-street-art-104": {
-      "description": "{place}の作品。ダウンタウンにある交通コーンの描画"
-    },
-    "ahol-street-art-105": {
-      "description": "{place}の作品。オセアンビーチにある交通コーンの描画"
-    },
-    "ahol-street-art-106": {
-      "description": "{place}の作品。ダウンタウンにある交通コーンの描画"
-    },
-    "ahol-street-art-107": {
-      "description": "{place}の作品。ダウンタウンにある交通コーンの描画"
-    },
-    "ahol-street-art-108": {
-      "description": "{place}の作品。ダウンタウンにあるコンテナの描画"
-    },
-    "ahol-street-art-109": {
-      "description": "{place}の作品。オセアンビーチにあるパレットの描画"
-    },
-    "ahol-street-art-110": {
-      "description": "{place}の作品。テケスタにあるテレビの描画"
-    },
-    "ahol-street-art-111": {
-      "description": "{place}の作品。ダウンタウンにあるパレットの描画"
-    },
+    "ahol-street-art-096": {},
+    "ahol-street-art-097": {},
+    "ahol-street-art-098": {},
+    "ahol-street-art-099": {},
+    "ahol-street-art-100": {},
+    "ahol-street-art-101": {},
+    "ahol-street-art-102": {},
+    "ahol-street-art-103": {},
+    "ahol-street-art-104": {},
+    "ahol-street-art-105": {},
+    "ahol-street-art-106": {},
+    "ahol-street-art-107": {},
+    "ahol-street-art-108": {},
+    "ahol-street-art-109": {},
+    "ahol-street-art-110": {},
+    "ahol-street-art-111": {},
     "random-event-490": {
       "description": "ロック：第 2 章"
     },
@@ -12283,9 +11123,7 @@
     "yellow-loot-box-504": {
       "description": "梯子を登って屋根へ行きエアコンのそばを見てみる。現金が収められていた。"
     },
-    "magazine-124": {
-      "description": "火の見塔の謎の一部：部屋にある日記を読み取ると霧が降りてくる。パスワードはタワーの上にある。"
-    },
+    "magazine-124": {},
     "random-event-495": {
       "description": "アパートから酸を取り、その後ストリートアートがある裏側へ回り込むと彼が出てきた。"
     },
@@ -12319,9 +11157,7 @@
     "meteorite-128": {
       "description": "水の隅にありながら"
     },
-    "random-event-499": {
-      "description": "{place} から始まり、Waning Sands に終わる。徒歩で 13 分未満、ダメージなし。"
-    },
+    "random-event-499": {},
     "yellow-loot-box-508": {
       "description": "屋根の上です。"
     },
@@ -12334,18 +11170,14 @@
     "random-event-500": {
       "description": "La Perle のスーパーマーケットの後門から入ります。ウォークインフリーズンからはカメラシャッター音が聞こえます。内部では、裸の男がソーセージと共にポーズをとって写真を撮っています。彼と対峙すると、店舗内のアイテムを無料で入手できます。"
     },
-    "meteorite-129": {
-      "description": "{place} の近くです。"
-    },
+    "meteorite-129": {},
     "random-event-501": {
       "description": "警官は車両窓から脱出しようとする民間人を撃つ別の警官に射殺しました。"
     },
     "meteorite-130": {
       "description": "小島にあるこの meteorite は、抜かれた木の上に置かれています。"
     },
-    "safe-137": {
-      "description": "後室です。コードは机の紙にあります（同じく後室）。"
-    },
+    "safe-137": {},
     "safe-138": {
       "description": "船の上部内部に安全です。側面の梯子を登り、手すりを飛び越えると赤いドアが見えます。"
     },
@@ -12454,9 +11286,7 @@
     "random-event-508": {
       "description": "車のトランクからロートバッグを盗もうとする人物がいます"
     },
-    "clothing-pickups-003": {
-      "description": "ピッグペン内にあるドニーの帽子を見つけます。"
-    },
+    "clothing-pickups-003": {},
     "meteorite-132": {
       "description": "飛行機の尾翼にあります。"
     },
@@ -12499,9 +11329,7 @@
     "safe-140": {
       "description": "鍵（9010）は警備員が持っている。"
     },
-    "hidden-package-232": {
-      "description": "コンビニエンスストアのトイレ内。"
-    },
+    "hidden-package-232": {},
     "safe-141": {
       "description": "ラモンズ・グロceries の後方オフィスにあり、コンピュータデスクの左側、本棚の下にある。フリーローム中に$427 を見つけた。"
     },
@@ -12526,9 +11354,7 @@
     "hidden-package-236": {
       "description": "吹くピン整理機壁の換気口にある裏部屋にいます。"
     },
-    "yellow-loot-box-521": {
-      "description": "奥にあります。"
-    },
+    "yellow-loot-box-521": {},
     "easter-egg-096": {
       "description": "レオニダ湾で夜、オフショアスイミング中にジェイソンはネオンライトを灯したジェットスキーに乗る犬に出会いました。この犬がジェイソンの北にあるゼファー諸島の孤立したビーチに連れて行きます。そこには数頭の他の犬たちが点灯されたシェルター近くで集まっています。ジェイソンはこの犬たちとインタラクションし、ミニフットボールや Wheee Discs を使って fetch ゲームを遊ぶことができます。また、シェルター内では 1,218 ドルが入った財布と、ジェットスキーに乗る犬が着用しているようなサングラスを見つけることもできます。"
     },
@@ -12700,9 +11526,7 @@
     "safe-162": {
       "description": "ゲーム内で設定されているコードが必要です。近所、メモ、コンピュータ、または人物のいずれかに見つけてください。"
     },
-    "safe-163": {
-      "description": "ゲーム内で設定されているコードが必要です。近所、メモ、コンピュータ、または人物のいずれかに見つけてください。"
-    },
+    "safe-163": {},
     "safe-164": {
       "description": "コードは以下のいずれかです：6749、8256、1561、1264、2935。"
     },
@@ -12712,9 +11536,7 @@
     "safe-166": {
       "description": "ここには 2 つの安全箱があります。異なる部屋や階にあります。一つはゲーム内で設定されたコードが必要です：近くを探し、メモ、コンピュータ、または人物から探すこと。もう一方は無理です。"
     },
-    "safe-167": {
-      "description": "ここには 2 つの安全箱があります。異なる部屋や階にあります。コードなしで開けます。"
-    },
+    "safe-167": {},
     "safe-168": {
       "description": "ゲーム内で設定されたコードが必要です：近くを探し、メモ、コンピュータ、または人物から探すこと。"
     },
@@ -12736,18 +11558,14 @@
     "safe-174": {
       "description": "ゲーム内で設定されたコードが必要です：近くを探し、メモ、コンピュータ、または人物から探すこと。"
     },
-    "safe-175": {
-      "description": "ゲーム内で設定されたコードが必要です：近くを探し、メモ、コンピュータ、または人物から探すこと。"
-    },
+    "safe-175": {},
     "safe-176": {
       "description": "ここには 4 つの安全箱があります。異なる部屋や階にあります。すべてはゲーム内で設定されたコードが必要です：近くを探し、メモ、コンピュータ、または人物から探すこと。"
     },
     "safe-177": {
       "description": "コードなしで開けます。"
     },
-    "safe-178": {
-      "description": "ここには 2 つの安全箱があります。異なる部屋や階にあります。一つはゲーム内で設定されたコードが必要です：近くを探し、メモ、コンピュータ、または人物から探すこと。もう一方は無理です。"
-    },
+    "safe-178": {},
     "safe-179": {
       "description": "ゲーム内で設定されたコードが必要です：近くを探し、メモ、コンピュータ、または人物から探すこと。"
     },
@@ -12874,9 +11692,7 @@
     "safe-220": {
       "description": "コード不要。"
     },
-    "safe-221": {
-      "description": "コード不要。"
-    },
+    "safe-221": {},
     "safe-222": {
       "description": "コード不要。"
     },
@@ -12892,24 +11708,18 @@
     "safe-226": {
       "description": "コード不要。"
     },
-    "safe-227": {
-      "description": "ここでは 2 つの金庫があります。異なる部屋や階にあります。コードは必要ありません。"
-    },
+    "safe-227": {},
     "safe-228": {
       "description": "ここには、異なる部屋や階にある安全箱が2つあります。鍵は不要です。"
     },
-    "safe-229": {
-      "description": "ここには、異なる部屋や階にある安全箱が2つあります。鍵は不要です。"
-    },
+    "safe-229": {},
     "safe-230": {
       "description": "ここには、異なる部屋や階にある安全箱が2つあります。鍵は不要です。"
     },
     "safe-231": {
       "description": "ここには、異なる部屋や階にある安全箱が2つあります。鍵は不要です。"
     },
-    "safe-232": {
-      "description": "鍵は不要です。"
-    },
+    "safe-232": {},
     "safe-233": {
       "description": "鍵は不要です。"
     },
@@ -12991,9 +11801,7 @@
     "safe-259": {
       "description": "コードは不要です。"
     },
-    "safe-260": {
-      "description": "コードは不要です。"
-    },
+    "safe-260": {},
     "safe-261": {
       "description": "ここでは 2 つの安全箱があります。異なる部屋や階にあります。コードは不要です。"
     },
@@ -13012,21 +11820,13 @@
     "safe-267": {
       "description": "コードは不要です。"
     },
-    "safe-268": {
-      "description": "コードは不要です。"
-    },
+    "safe-268": {},
     "safe-269": {
       "description": "コードは不要です。"
     },
-    "safe-270": {
-      "description": "コードは不要です。"
-    },
-    "safe-271": {
-      "description": "コードは不要です。"
-    },
-    "safe-272": {
-      "description": "コードは不要です。"
-    },
+    "safe-270": {},
+    "safe-271": {},
+    "safe-272": {},
     "safe-273": {
       "description": "コードは不要です。"
     },
@@ -13051,9 +11851,7 @@
     "safe-280": {
       "description": "ここには、異なる部屋や階にある 3 つの安全箱があります。鍵は不要です。"
     },
-    "safe-281": {
-      "description": "鍵は不要です。"
-    },
+    "safe-281": {},
     "safe-282": {
       "description": "鍵は不要です。"
     },
@@ -13123,15 +11921,11 @@
     "safe-304": {
       "description": "コードは不要です。"
     },
-    "safe-305": {
-      "description": "コード：031462。"
-    },
+    "safe-305": {},
     "safe-306": {
       "description": "コード：2975。"
     },
-    "safe-307": {
-      "description": "コード：3718。"
-    },
+    "safe-307": {},
     "easter-egg-102": {
       "description": "トランクにはバナナが詰まっています。"
     },
@@ -13192,12 +11986,8 @@
     "yellow-loot-box-534": {
       "description": "屋根の上"
     },
-    "garage-020": {
-      "description": "購入可能なガレージです。価格と駐車スペースは未確認です。"
-    },
-    "garage-021": {
-      "description": "購入可能なガレージです。価格と駐車スペースは未確認です。"
-    },
+    "garage-020": {},
+    "garage-021": {},
     "random-event-544": {
       "description": "ウェイマンが部屋から鍵を閉められ、裸のままダンニーにドアの修理を頼まれている。"
     },
@@ -13372,9 +12162,7 @@
     "yellow-loot-box-542": {
       "description": "家の屋根の上、小さなコンパートメントにある。"
     },
-    "scoop-container-168": {
-      "description": "建物の裏の狭い通路を下ってある。"
-    },
+    "scoop-container-168": {},
     "random-event-633": {
       "description": "スカーレットサン読取装置の設置場所。The Steel Drop バーのあるビーチに：彼女はいつもグレイソンでセットアップしない"
     },
@@ -13528,9 +12316,7 @@
     "easter-egg-113": {
       "description": "海底にある巨大な骨格。"
     },
-    "scoop-container-173": {
-      "description": "ゲルホーン・インターナショナル・レーシングウェイ内、充電ステーションの背後に位置します。"
-    },
+    "scoop-container-173": {},
     "random-event-547": {
       "description": "ドライバーが荷物を運ぶのを手伝ってください、あるいは手助けしないでください。"
     },
@@ -13810,9 +12596,7 @@
     "random-event-563": {
       "description": "酔っ払いの男が警察車の上で踊り、警官からテセ（電撃パトス）を受け逮捕される。"
     },
-    "hidden-package-265": {
-      "description": "飛行機事故現場の下流に船がある：破片を追って進め。"
-    },
+    "hidden-package-265": {},
     "yellow-loot-box-572": {
       "description": "屋上にある。内容はランダムである。"
     },
@@ -13864,9 +12648,7 @@
     "vehicle-spawn-202": {
       "description": "ブークス・ボートワークスの右、スタッシュハウスの少し上にあるドアレスのカラカラカはここから生成される。"
     },
-    "standout-vehicle-302": {
-      "description": "パトリオットカラーのリヴァリーを施したモビリティスクーターが建物の外、駐車場のコナーに駐車されている。"
-    },
+    "standout-vehicle-302": {},
     "hidden-package-266": {
       "description": "岬の前にある浅い水の中に 3 つのパッケージがある。"
     },
@@ -13897,9 +12679,7 @@
     "vehicle-spawn-209": {
       "description": "ロックされたガレージ内の 50 年代のリスタローダーが修復されている。"
     },
-    "scoop-container-184": {
-      "description": "ボートの上にある。"
-    },
+    "scoop-container-184": {},
     "yellow-loot-box-577": {
       "description": "屋根の上である。"
     },
@@ -13921,9 +12701,7 @@
     "yellow-loot-box-581": {
       "description": "屋根に。"
     },
-    "standout-vehicle-303": {
-      "description": "SCOOP コンテナの中に見つかります。"
-    },
+    "standout-vehicle-303": {},
     "yellow-loot-box-582": {
       "description": "現金を含んでいます。"
     },
@@ -14095,9 +12873,7 @@
     "magazine-133": {
       "description": "ガソリンポンプを向かい合う雑誌スタンドの中身。"
     },
-    "random-event-586": {
-      "description": "{place}で、ハトがラッコを捕食している。"
-    },
+    "random-event-586": {},
     "vehicle-spawn-216": {
       "description": "ガレージ内にある、Uncle Jack's Liquorの塗装と貨物を積んだVapid Shifterバン。"
     },
@@ -14107,9 +12883,7 @@
     "vehicle-spawn-217": {
       "description": "ヘリポートに駐機されたマヴェリックヘリコプター。"
     },
-    "yellow-loot-box-602": {
-      "description": "{place}の背後にある。"
-    },
+    "yellow-loot-box-602": {},
     "scoop-container-191": {
       "description": "バンカーの上、森の中で。"
     },
@@ -14131,9 +12905,7 @@
     "treasure-058": {
       "description": "桟橋基部の下で水中にある。金属探知機を使用する。"
     },
-    "random-event-587": {
-      "description": "{place}のトラックが故障し、あなたは彼女のために3つの荷物を配達することになる。各停留所は失敗に終わる：アパートでは荷物が発見され、邸宅では所有者がライオンをあなたに向ける。彼女の上司と警察も手助けしない。"
-    },
+    "random-event-587": {},
     "hidden-package-270": {
       "description": "マカフィーの果物・野菜店のテーブルの上に置かれている。"
     },
@@ -14479,9 +13251,7 @@
     "vehicle-spawn-228": {
       "description": "建物の左側の階段を降り、ハッチから入ってください。"
     },
-    "scoop-container-200": {
-      "description": "ボート保管所の近く。"
-    },
+    "scoop-container-200": {},
     "scoop-container-201": {
       "description": "モロトフ瓶が内部にある。建設現場のブルドーザーを使用してください。"
     },
@@ -14572,9 +13342,7 @@
     "scoop-container-203": {
       "description": "2つの$1,200のコカインブロックが入ったSCOUP箱。また、ブービータイムというミッションも止まる場所：その任務中に拾うとクラッシュして失ってしまうので注意。"
     },
-    "yellow-loot-box-645": {
-      "description": "最も高い建物の頂上にある。メンバーがそこで現金を見つけ出した。"
-    },
+    "yellow-loot-box-645": {},
     "random-event-621": {
       "description": "車を破って乗っ取ると、所有者がそれを盗んだ後にあなたを誘拐します。"
     },
@@ -14668,15 +13436,11 @@
     "random-event-625": {
       "description": "警察が男性を検索し、ポケットに薬を差し込みます。彼を逮捕から救うためにその行為を撮影してください"
     },
-    "yellow-loot-box-656": {
-      "description": "ケリー郡空港のコンテナの上にいます"
-    },
+    "yellow-loot-box-656": {},
     "vehicle-spawn-236": {
       "description": "アンディのオートギャラージの前に、修復が必要です。"
     },
-    "easter-egg-137": {
-      "description": "橋の下にある誰かの携帯電話を確認してください：ビデオが記録されています。"
-    },
+    "easter-egg-137": {},
     "yellow-loot-box-657": {
       "description": "荷役エリアの前、白いコンテナのそばに。"
     },
@@ -14734,9 +13498,7 @@
     "random-event-629": {
       "description": "ファイナル・チャプターのバイカー 3 人がバイクに乗って追いかけてきて射撃する。"
     },
-    "yellow-loot-box-665": {
-      "description": "ハングアの内部を見下ろす棚の上：車両を使ってそこへ上昇せよ。"
-    },
+    "yellow-loot-box-665": {},
     "yellow-loot-box-666": {
       "description": "ハングア内の 2 階：ハングアの外周にある階段からドアまで、またはメイン・ハングアを通って進め。"
     },
@@ -14959,9 +13721,7 @@
     "random-event-636": {
       "description": "第2章で初めて強盗場所を探す際に、ここを通過するバンを発見できるかもしれません。それを追跡してください：それはラ・カスカラモーテルの違法活動への道です。"
     },
-    "scoop-container-210": {
-      "description": "{place}をブロックしているものがいる：トラックまたはフォークリフトで移動させろ。"
-    },
+    "scoop-container-210": {},
     "random-event-637": {
       "description": "車を盗め：数メートル走ると自動運転になり、セキュリティシステムが解除される。"
     },
@@ -14971,9 +13731,7 @@
     "easter-egg-143": {
       "description": "Little Cuba のこの複合ビルのアパートメントにあり（Tyrone が Acid ロバリーで使った同じ複合ビルだが、異なる部屋番号）。"
     },
-    "scoop-container-211": {
-      "description": "{place}内のメンバーが粘性爆弾を発見した。"
-    },
+    "scoop-container-211": {},
     "yellow-loot-box-686": {
       "description": "ガレージの車下り ramp の下に地面にある。"
     },
@@ -14983,9 +13741,7 @@
     "weapon-spawn-181": {
       "description": "UTV に取り付けられている。"
     },
-    "hidden-package-290": {
-      "description": "{place}を蹴って現金や薬品またはランダムなカードを手に入れろ。"
-    },
+    "hidden-package-290": {},
     "yellow-loot-box-687": {
       "description": "鉄道貨車内にある。"
     },
@@ -14995,9 +13751,7 @@
     "yellow-loot-box-688": {
       "description": "屋上隅にある少し高いプラットフォームの上にある。"
     },
-    "yellow-loot-box-689": {
-      "description": "{place}内には $80 が発見された。"
-    },
+    "yellow-loot-box-689": {},
     "yellow-loot-box-690": {
       "description": "タワーの上部にある黄色い箱がもう一つある。"
     },
@@ -15055,9 +13809,7 @@
     "weapon-spawn-186": {
       "description": "ボウリングレーンの奥にある作業台の上です。"
     },
-    "vehicle-spawn-249": {
-      "description": "{place}の北端にある、ラッピングされたL35Pボート。"
-    },
+    "vehicle-spawn-249": {},
     "weapon-spawn-187": {
       "description": "保干庫の後部にある工具箱の上。"
     },
@@ -15094,18 +13846,14 @@
     "random-event-648": {
       "description": "女性があなたにタバコを求め、M7のメンバーについて話し、注意することを言う。"
     },
-    "weapon-spawn-194": {
-      "description": "{place}の後部で、壁に寄り添って置かれている。"
-    },
+    "weapon-spawn-194": {},
     "magazine-140": {
       "description": "ブレンドコーヒーハウスにある本。"
     },
     "weapon-spawn-196": {
       "description": "マルブルズレストラン付近、「メイド・イン・アメリカ」の壁画のそば。"
     },
-    "easter-egg-145": {
-      "description": "『フリーダム・ラフト』。漂流し、海に捨てられたもの。"
-    },
+    "easter-egg-145": {},
     "safe-312": {
       "description": "記録室と警報室内にある。約 700 ドル分を収容している。"
     },
@@ -15325,12 +14073,8 @@
     "vehicle-spawn-258": {
       "description": "ドライブウェイに駐車されている。"
     },
-    "vehicle-request-020": {
-      "description": "メイン道路を挟んだ Nine1Nine クラブの前で駐車されている。"
-    },
-    "vehicle-request-021": {
-      "description": "ディーラーの前に駐車されている。"
-    },
+    "vehicle-request-020": {},
+    "vehicle-request-021": {},
     "unique-weapon-093": {
       "description": "ユニークな機関銃、入手不可：チャプター4のミッション「VCIA タケダウ」中にトラックが衝突しフランシスコが処理された後、地面に落ちたトラックの隣から拾う。ジェイソンの任務を完了する前に取得すること。"
     },
@@ -15388,9 +14132,7 @@
     "scoop-container-318": {
       "description": "ボートの上にある接着爆弾"
     },
-    "scoop-container-319": {
-      "description": "内側に魚銃が入った小さな箱"
-    },
+    "scoop-container-319": {},
     "meteorite-303": {
       "description": "この場所は島にあり、大きな岩と小さな岩の間に位置し、フック型のセクションのちょうど右側にあります。"
     },
@@ -15445,9 +14187,7 @@
     "meteorite-311": {
       "description": "深海施設。施設の床から入ることができます。"
     },
-    "scoop-container-326": {
-      "description": "ここにグレネードランチャーを見つけた。"
-    },
+    "scoop-container-326": {},
     "meteorite-312": {
       "description": "水中、位置を特定するのが難しい。"
     },
@@ -15496,21 +14236,15 @@
     "scoop-container-334": {
       "description": "ガレージの奥で見つかった。"
     },
-    "scoop-container-335": {
-      "description": "{place} スティック爆弾が入った容器。"
-    },
-    "scoop-container-336": {
-      "description": "{place} にDinka Donk Verusが含まれている。"
-    },
+    "scoop-container-335": {},
+    "scoop-container-336": {},
     "meteorite-320": {
       "description": "2番目の高い山の頂上のゴミ箱にある。"
     },
     "scoop-container-338": {
       "description": "Aunt Zolas Soul Foodの向かい側の建物の裏にあり、"
     },
-    "doubloon-090": {
-      "description": "{place} の非常に近くにあるもう一つのゴールド・ドゥーブルーン。引き続きスキャンを続けること。"
-    },
+    "doubloon-090": {},
     "meteorite-321": {
       "description": "木製のポールの下底にあります。"
     },
@@ -15520,9 +14254,7 @@
     "doubloon-092": {
       "description": "特定が難しい：この付近で金属探知機を使用してください。"
     },
-    "scoop-container-339": {
-      "description": "{place} の北東にあり、コンテナの奥にある金貨と黄色い箱が見つかった。"
-    },
+    "scoop-container-339": {},
     "scoop-container-340": {
       "description": "オーバーパスの下部、黄色い輸送コンテナの近くにあります。"
     },
@@ -15532,9 +14264,7 @@
     "scoop-container-342": {
       "description": "駐車場のコンテナ山の中にあります。"
     },
-    "scoop-container-343": {
-      "description": "{place} に車両が入った貨物コンテナ。"
-    },
+    "scoop-container-343": {},
     "scoop-container-344": {
       "description": "レンガ敷きの近くにある建物の裏"
     },
@@ -16015,231 +14745,81 @@
     "scoop-container-225": {
       "description": "カッティングオフツールで開く。"
     },
-    "scoop-container-226": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-227": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-228": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-229": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-230": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-231": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-232": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-233": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-234": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-235": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-236": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-237": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-238": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-239": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-240": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-241": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-242": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-243": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-244": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-245": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-246": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-247": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-248": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-249": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-250": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-251": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-252": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-253": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-254": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-255": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-256": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-257": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-258": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-259": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-260": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-261": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-262": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-263": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-264": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-265": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-266": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-267": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-268": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-269": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-272": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-273": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-274": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-275": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-276": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-277": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-278": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-279": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-280": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-281": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-282": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-283": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-284": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-285": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-286": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-288": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-289": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-290": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-291": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-292": {
-      "description": "{place}をカッターで開きます。"
-    },
-    "scoop-container-293": {
-      "description": "{place}をカッターツールで開く。"
-    },
-    "scoop-container-294": {
-      "description": "{place}をカッターツールで開く。"
-    },
-    "scoop-container-295": {
-      "description": "{place}をカッターツールで開く。"
-    },
-    "scoop-container-296": {
-      "description": "{place}をカッターツールで開く。"
-    },
-    "scoop-container-297": {
-      "description": "{place}をカッターツールで開く。"
-    },
-    "scoop-container-298": {
-      "description": "{place}をカッターツールで開く。"
-    },
-    "scoop-container-299": {
-      "description": "{place}をカッターツールで開く。"
-    },
-    "scoop-container-300": {
-      "description": "{place}をカッターツールで開く。"
-    },
-    "scoop-container-303": {
-      "description": "{place}をカッターツールで開く。"
-    },
-    "scoop-container-305": {
-      "description": "{place}をカッターツールで開く。"
-    },
-    "scoop-container-306": {
-      "description": "{place}をカッターツールで開く。"
-    },
+    "scoop-container-226": {},
+    "scoop-container-227": {},
+    "scoop-container-228": {},
+    "scoop-container-229": {},
+    "scoop-container-230": {},
+    "scoop-container-231": {},
+    "scoop-container-232": {},
+    "scoop-container-233": {},
+    "scoop-container-234": {},
+    "scoop-container-235": {},
+    "scoop-container-236": {},
+    "scoop-container-237": {},
+    "scoop-container-238": {},
+    "scoop-container-239": {},
+    "scoop-container-240": {},
+    "scoop-container-241": {},
+    "scoop-container-242": {},
+    "scoop-container-243": {},
+    "scoop-container-244": {},
+    "scoop-container-245": {},
+    "scoop-container-246": {},
+    "scoop-container-247": {},
+    "scoop-container-248": {},
+    "scoop-container-249": {},
+    "scoop-container-250": {},
+    "scoop-container-251": {},
+    "scoop-container-252": {},
+    "scoop-container-253": {},
+    "scoop-container-254": {},
+    "scoop-container-255": {},
+    "scoop-container-256": {},
+    "scoop-container-257": {},
+    "scoop-container-258": {},
+    "scoop-container-259": {},
+    "scoop-container-260": {},
+    "scoop-container-261": {},
+    "scoop-container-262": {},
+    "scoop-container-263": {},
+    "scoop-container-264": {},
+    "scoop-container-265": {},
+    "scoop-container-266": {},
+    "scoop-container-267": {},
+    "scoop-container-268": {},
+    "scoop-container-269": {},
+    "scoop-container-272": {},
+    "scoop-container-273": {},
+    "scoop-container-274": {},
+    "scoop-container-275": {},
+    "scoop-container-276": {},
+    "scoop-container-277": {},
+    "scoop-container-278": {},
+    "scoop-container-279": {},
+    "scoop-container-280": {},
+    "scoop-container-281": {},
+    "scoop-container-282": {},
+    "scoop-container-283": {},
+    "scoop-container-284": {},
+    "scoop-container-285": {},
+    "scoop-container-286": {},
+    "scoop-container-288": {},
+    "scoop-container-289": {},
+    "scoop-container-290": {},
+    "scoop-container-291": {},
+    "scoop-container-292": {},
+    "scoop-container-293": {},
+    "scoop-container-294": {},
+    "scoop-container-295": {},
+    "scoop-container-296": {},
+    "scoop-container-297": {},
+    "scoop-container-298": {},
+    "scoop-container-299": {},
+    "scoop-container-300": {},
+    "scoop-container-303": {},
+    "scoop-container-305": {},
+    "scoop-container-306": {},
     "doubloon-001": {
       "description": "海底にある金貨、水深約 92 メートル。"
     },
@@ -16543,9 +15123,7 @@
     "weapon-spawn-206": {
       "description": "後方のテーブルの上にある。"
     },
-    "weapon-spawn-207": {
-      "description": "{place}の家の裏、工具箱の隣。"
-    },
+    "weapon-spawn-207": {},
     "landmark-062": {
       "description": "記念碑的な壁。"
     },
@@ -16558,9 +15136,7 @@
     "vehicle-spawn-263": {
       "description": "駐車場にある。"
     },
-    "vehicle-request-022": {
-      "description": "Randy が頼んでいる Truffade Thrax を見つける場所。"
-    },
+    "vehicle-request-022": {},
     "magazine-142": {
       "description": "Y Hotel のプール近くのテーブルの上。"
     },
@@ -17575,9 +16151,7 @@
     "vehicle-spawn-320": {
       "description": "ヘリポートに。"
     },
-    "easter-egg-185": {
-      "description": "この灯台の上へ登り、オプションタスク「第四面を壊す」をチェックする（アクティビティ > ゲーム > テネブラエ・ルクス）。"
-    },
+    "easter-egg-185": {},
     "yellow-loot-box-793": {
       "description": "小さなシェルターの上に。現金が含まれている。"
     },
@@ -17626,9 +16200,7 @@
     "random-event-749": {
       "description": "女性が電話でサービスが悪いと苦情を言い、怒って去ります。"
     },
-    "standout-vehicle-308": {
-      "description": "SCOOP コンテナを開いて見つかります。"
-    },
+    "standout-vehicle-308": {},
     "hunting-047": {
       "description": "槍の彫刻の先にある。注意深く近づけ：近すぎると飛んでいきます。"
     },
@@ -17647,27 +16219,21 @@
     "yellow-loot-box-794": {
       "description": "サイトオフィスのすぐ外、ポータルーのそばです。"
     },
-    "random-event-754": {
-      "description": "{place}の弁護士が麻薬を探している：法的アドバイスや人生の話のために彼に錠剤を与えろ。"
-    },
+    "random-event-754": {},
     "vehicle-spawn-323": {
       "description": "レッド、サウスサイドにある茶色の家にて。"
     },
     "random-event-755": {
       "description": "高架橋に駐車された車に乗った若者三人が高速道路へタイヤを投げつける。"
     },
-    "easter-egg-187": {
-      "description": "{place}でダイビングスーツを取得し、クジラを見に行け。"
-    },
+    "easter-egg-187": {},
     "hunting-049": {
       "description": "赤と黄色の色素を持たない珍しいイグアナで、電気青い色をしている。生成ポイント。"
     },
     "random-event-757": {
       "description": "蛇が車のトランクに隠れている。"
     },
-    "easter-egg-188": {
-      "description": "{place}での再登場：ドッグ・スタチュエー（犬像）の後部にある小さなぬいぐるみに乗って乗車する。"
-    },
+    "easter-egg-188": {},
     "clothing-sportswear-001": {
       "description": "アルファスポーツの衣類店。"
     },
@@ -17677,21 +16243,15 @@
     "parking-garage-031": {
       "description": "5階建てのパarking garage。"
     },
-    "standout-vehicle-310": {
-      "description": "{place}車両スポット。"
-    },
+    "standout-vehicle-310": {},
     "vehicle-spawn-325": {
       "description": "ブラバード・バンシー（二重ストライプ：青または赤）が、クイーンズクリームショップのあるワトソンベイのキャピテンピアビル近くで駐車している。"
     },
-    "meteorite-325": {
-      "description": "{place}内から飛び込み：ヘリコopterか飛行機から降りて入る。"
-    },
+    "meteorite-325": {},
     "hunting-050": {
       "description": "モットルッド・ダックの群れには、まだ歩ける沼地の一部に単独でモザイク・ダックが含まれることが多い。"
     },
-    "helipad-056": {
-      "description": "{place}の外観バーにあるヘリポート。"
-    },
+    "helipad-056": {},
     "vehicle-spawn-326": {
       "description": "マリアナ県警バイソン1800：登録と保管できる唯一の警察車両です。建設トラックまたは平らな車として生成される可能性があります：出現するまで自動保存を再読み込みしてください。"
     },
@@ -17839,9 +16399,7 @@
     "yellow-loot-box-857": {
       "description": "建設現場の最上階にある。足で登って進め。"
     },
-    "random-event-773": {
-      "description": "{place}のサンタンの女性が meteorite を渡しますが、その後奇妙なことが起こります。"
-    },
+    "random-event-773": {},
     "random-event-774": {
       "description": "赤い車の運転手に対して警察が切符を提示します。"
     },
@@ -17851,42 +16409,32 @@
     "food-and-drink-038": {
       "description": "Ajax Gym 内のカフェとジュースカウンター。"
     },
-    "hidden-package-335": {
-      "description": "{place}のフラミンゴの隣にある郵便ポスト：撃ち倒して開けます。メンバーが中から収集用カードを発見しました（Julian Hall）。"
-    },
+    "hidden-package-335": {},
     "bar-143": {
       "description": "Ajax Gym の屋根上のバー。"
     },
     "vehicle-spawn-334": {
       "description": "ここから生成されます。Gellhorn Raceway のオートバイレースに便利です。"
     },
-    "yellow-loot-box-801": {
-      "description": "{place}の退去通知があるアパートの寝室にある小さなロックボックス。"
-    },
+    "yellow-loot-box-801": {},
     "vehicle-spawn-335": {
       "description": "あなたが彼を助けた場合、Felipe があなたに残す車。"
     },
     "standout-vehicle-311": {
       "description": "カスタムデザインのワンオフ Buckingham Supervolito。Neo Paloma アパート（Tequesta）の屋根で見つかります。"
     },
-    "yellow-loot-box-802": {
-      "description": "{place}の橋近くの倒木付近。メンバーが中から収集用カードを発見しました。"
-    },
+    "yellow-loot-box-802": {},
     "easter-egg-192": {
       "description": "トイレにある「止まれ！流さないで！」というポスターに QR コードがあります。スキャンするとメッセージを送信されます。"
     },
-    "scoop-container-353": {
-      "description": "{place}の内部にステッキ爆弾が入った木製の箱。"
-    },
+    "scoop-container-353": {},
     "yellow-loot-box-803": {
       "description": "ガレージの棚にある、レンチの隣にあります。メンバーが中から収集用カードを発見しました。"
     },
     "random-event-775": {
       "description": "橋の上で二人の人がジャンプを挑戦します。あなたが跳び、車も近ければ、彼らはそれを盗んで近くの給油站到めます。"
     },
-    "hidden-package-336": {
-      "description": "{place}の沈没船付近：パレットの下にあるコカイン輸送品。"
-    },
+    "hidden-package-336": {},
     "yellow-loot-box-804": {
       "description": "屋上の第一救助ボックスにあります。メンバーが中から収集カードを見つけました。"
     },
@@ -18643,9 +17191,7 @@
     "random-event-840": {
       "description": "二頭のアメリカンブラックベアが戦っている様子です（約 2 時頃）。"
     },
-    "meteorite-330": {
-      "description": "ドーソンダムの上流出口付近の貯水池水門近くにあります。"
-    },
+    "meteorite-330": {},
     "hidden-package-357": {
       "description": "テーブルの上に完全なコカインの袋があります。"
     },
@@ -19327,15 +17873,11 @@
     "hidden-package-384": {
       "description": "オフィスエリアのキッチンにいます。"
     },
-    "random-event-886": {
-      "description": "{place}（例：チンパンジーを救出するサイドミッション中）: あなたが戻ってくると、運転席に眠っている男がいる。目覚めさせ、彼を手伝うかどうかが選択できる"
-    },
+    "random-event-886": {},
     "random-event-9001": {
       "description": "カップルはあなたが橋から飛び降りることを挑戦した。もしやったら、彼らはあなたの車を盗んで約1マイル離れた場所に放置する"
     },
-    "clothing-pickups-041": {
-      "description": "{place}の外にあるサンバイザーに吊り下がっている"
-    },
+    "clothing-pickups-041": {},
     "clothing-pickups-042": {
       "description": "スケート Ramp の角にある金属製のプラットフォームの上で、家の屋根につながっている"
     },
