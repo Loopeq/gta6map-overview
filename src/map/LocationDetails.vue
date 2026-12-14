@@ -25,8 +25,7 @@ const model = computed(() => vehicleModel(marker.value.id))
 
 const screenshot = ref<Awaited<ReturnType<typeof locationScreenshot>>>()
 const images = computed(() => {
-  const local: { url: string; sourceUrl?: string; credit?: string; permissionUrl?: string }[] =
-    (marker.value.images ?? []).map((image) => ({ url: new URL(image, baseUrl).href }))
+  const local = (marker.value.images ?? []).map((image) => ({ url: new URL(image, baseUrl).href }))
   return screenshot.value ? [screenshot.value.image, ...local] : local
 })
 const slide = ref(0)
@@ -78,15 +77,7 @@ onBeforeUnmount(() => {
       class="gallery" role="group" :aria-label="t('locationCard.gallery')"
       @keydown.left.prevent="step(-1)" @keydown.right.prevent="step(1)"
     >
-      <template v-if="activeImage">
-        <img :key="activeImage.url" :src="activeImage.url" :alt="detail.name || detail.type" decoding="async" referrerpolicy="no-referrer" @error="markImageUnavailable" />
-        <div v-if="activeImage.credit" class="screenshot-credit">
-          <a :href="activeImage.sourceUrl" target="_blank" rel="noopener noreferrer">{{ activeImage.credit }}</a>
-          <template v-if="activeImage.permissionUrl">
-            · <a :href="activeImage.permissionUrl" target="_blank" rel="noopener noreferrer">{{ t('locationCard.screenshotPermission') }}</a>
-          </template>
-        </div>
-      </template>
+      <img v-if="activeImage" :key="activeImage.url" :src="activeImage.url" :alt="detail.name || detail.type" decoding="async" referrerpolicy="no-referrer" @error="markImageUnavailable" />
       <div v-else class="placeholder">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <rect x="3" y="3" width="18" height="18" rx="2" />
@@ -169,17 +160,6 @@ h2:focus { outline: none; }
 }
 .gallery img { position: absolute; width: 100%; height: 100%; object-fit: contain; }
 .gallery a { color: inherit; text-underline-offset: 3px; }
-.screenshot-credit {
-  position: absolute;
-  inset-block-start: 6px;
-  inset-inline-end: 6px;
-  max-width: calc(100% - 12px);
-  padding: 2px 6px;
-  border-radius: 6px;
-  background: #18212de6;
-  color: #fff;
-  font-size: 11px;
-}
 .placeholder { display: grid; place-content: center; justify-items: center; gap: 6px; padding: 12px; text-align: center; }
 .placeholder, .marker-type { color: var(--panel-muted); }
 .gallery-arrow { position: absolute; top: 50%; transform: translateY(-50%); }

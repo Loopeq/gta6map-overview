@@ -31,7 +31,7 @@ const gridOrigin = 3072
 const nativeZoomZero = Math.log2(worldSize / 256)
 export const zoomOffset = 4
 export const minZoom = zoomOffset - 1
-export const maxZoom = zoomOffset + 7
+export const maxZoom = zoomOffset + 9
 export function toLngLat(x: number, y: number): Coordinate {
   return new MercatorCoordinate((x + gridOrigin) / worldSize, (y + gridOrigin) / worldSize, 0).toLngLat().toArray()
 }
