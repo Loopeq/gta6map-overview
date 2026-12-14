@@ -1,0 +1,68 @@
+{
+  "document": {
+    "title": "GTA 6 — 莱昂尼达互动地图",
+    "description": "GTA 6 中莱昂尼达的互动地图"
+  },
+  "settings": {
+    "title": "地图设置",
+    "theme": "地图主题",
+    "sounds": "界面音效",
+    "light": "浅色",
+    "dark": "深色",
+    "language": "语言"
+  },
+  "map": {
+    "title": "莱昂尼达地图",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "attribution": "来源",
+    "close": "关闭"
+  },
+  "mapSources": {
+    "author": "© 2026 fbritoferreira 及贡献者",
+    "changes": "地图瓦片未作修改。部分地图数据经过筛选或调整，标记坐标已转换为本地图的网格坐标。",
+    "imagery": "游戏图像归 Rockstar Games / Take-Two Interactive 所有，不适用地图数据许可证。",
+    "full": "所有来源和许可证"
+  },
+  "locationCard": {
+    "openScreenshot": "在来源页面查看游戏截图",
+    "screenshotPermission": "使用权限",
+    "miniMap": "{name}在地图上的位置",
+    "gallery": "图片库",
+    "noImages": "暂无图片",
+    "imageUnavailable": "无法加载此图片",
+    "previous": "上一张图片",
+    "next": "下一张图片",
+    "slide": "{current} / {total}"
+  },
+  "sidebar": {
+    "search": "搜索地点或分类",
+    "showAll": "显示全部",
+    "hideAll": "隐藏全部",
+    "only": "仅显示",
+    "other": "其他",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "showGroup": "显示此分类的全部内容",
+    "hideGroup": "隐藏此分类的全部内容",
+    "expand": "展开",
+    "collapse": "收起",
+    "groups": {
+      "important": "重要",
+      "robberies": "抢劫",
+      "activities": "活动",
+      "stunts": "特技",
+      "collectibles": "收藏品",
+      "cards": "收藏卡牌",
+      "vehicles": "汽车与交通",
+      "weapons": "武器",
+      "style": "服饰",
+      "food": "餐饮",
+      "places": "地点"
+    }
+  },
+  "errors": {
+    "locations": "无法加载地图地点。",
+    "webgl": "无法启动地图。请确认浏览器支持 WebGL 2。"
+  }
+}

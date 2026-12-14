@@ -1,0 +1,68 @@
+{
+  "document": {
+    "title": "GTA 6 — Interactive Leonida map",
+    "description": "Interactive map of Leonida from GTA 6"
+  },
+  "settings": {
+    "title": "Map settings",
+    "theme": "Map theme",
+    "sounds": "Interface sounds",
+    "light": "Light",
+    "dark": "Dark",
+    "language": "Language"
+  },
+  "map": {
+    "title": "Map of Leonida",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "attribution": "Sources",
+    "close": "Close"
+  },
+  "mapSources": {
+    "author": "© 2026 fbritoferreira and contributors",
+    "changes": "The tiles are unchanged. Some map data was selected or adapted, and marker coordinates were converted to this map’s grid.",
+    "imagery": "Game imagery belongs to Rockstar Games / Take-Two Interactive and is not covered by the map-data licence.",
+    "full": "All sources and licences"
+  },
+  "locationCard": {
+    "openScreenshot": "View game screenshot at source",
+    "screenshotPermission": "Usage rights",
+    "miniMap": "{name} on the map",
+    "gallery": "Image gallery",
+    "noImages": "No images yet",
+    "imageUnavailable": "Could not load this image",
+    "previous": "Previous image",
+    "next": "Next image",
+    "slide": "{current} / {total}"
+  },
+  "sidebar": {
+    "search": "Search places or categories",
+    "showAll": "Show all",
+    "hideAll": "Hide all",
+    "only": "Only",
+    "other": "Other",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "showGroup": "Show all in this category",
+    "hideGroup": "Hide all in this category",
+    "expand": "Expand",
+    "collapse": "Collapse",
+    "groups": {
+      "important": "Important",
+      "robberies": "Robberies",
+      "activities": "Activities",
+      "stunts": "Stunts",
+      "collectibles": "Collectibles",
+      "cards": "Collectible cards",
+      "vehicles": "Cars and travel",
+      "weapons": "Weapons",
+      "style": "Style",
+      "food": "Food & drink",
+      "places": "Places"
+    }
+  },
+  "errors": {
+    "locations": "Could not load the map locations.",
+    "webgl": "Could not start the map. Check that your browser supports WebGL 2."
+  }
+}

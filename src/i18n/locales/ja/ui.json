@@ -1,0 +1,68 @@
+{
+  "document": {
+    "title": "GTA 6 — レオニダ・インタラクティブマップ",
+    "description": "GTA 6 のレオニダのインタラクティブマップ"
+  },
+  "settings": {
+    "title": "マップ設定",
+    "theme": "マップのテーマ",
+    "sounds": "操作音",
+    "light": "ライト",
+    "dark": "ダーク",
+    "language": "言語"
+  },
+  "map": {
+    "title": "レオニダの地図",
+    "zoomIn": "拡大",
+    "zoomOut": "縮小",
+    "attribution": "出典",
+    "close": "閉じる"
+  },
+  "mapSources": {
+    "author": "© 2026 fbritoferreira とコントリビューター",
+    "changes": "地図タイルは変更していません。地図データの一部を選定・加工し、マーカーの座標をこの地図の座標系に変換しました。",
+    "imagery": "ゲーム内の画像は Rockstar Games / Take-Two Interactive に帰属し、地図データのライセンスの対象外です。",
+    "full": "すべての出典とライセンス"
+  },
+  "locationCard": {
+    "openScreenshot": "配布元でゲームのスクリーンショットを開く",
+    "screenshotPermission": "利用条件",
+    "miniMap": "地図上の{name}",
+    "gallery": "画像ギャラリー",
+    "noImages": "画像はまだありません",
+    "imageUnavailable": "画像を読み込めませんでした",
+    "previous": "前の画像",
+    "next": "次の画像",
+    "slide": "{current} / {total}"
+  },
+  "sidebar": {
+    "search": "場所やカテゴリを検索",
+    "showAll": "すべて表示",
+    "hideAll": "すべて非表示",
+    "only": "のみ",
+    "other": "その他",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "showGroup": "このカテゴリをすべて表示",
+    "hideGroup": "このカテゴリをすべて非表示",
+    "expand": "展開",
+    "collapse": "折りたたむ",
+    "groups": {
+      "important": "重要",
+      "robberies": "強盗",
+      "activities": "アクティビティ",
+      "stunts": "スタント",
+      "collectibles": "コレクション",
+      "cards": "コレクションカード",
+      "vehicles": "車と交通",
+      "weapons": "武器",
+      "style": "スタイル",
+      "food": "食べ物・飲み物",
+      "places": "場所"
+    }
+  },
+  "errors": {
+    "locations": "マップの地点を読み込めませんでした。",
+    "webgl": "マップを起動できませんでした。ブラウザが WebGL 2 をサポートしているか確認してください。"
+  }
+}

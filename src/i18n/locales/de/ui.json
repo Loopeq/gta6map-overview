@@ -1,0 +1,68 @@
+{
+  "document": {
+    "title": "GTA 6 — Interaktive Leonida-Karte",
+    "description": "Interaktive Karte von Leonida aus GTA 6"
+  },
+  "settings": {
+    "title": "Karteneinstellungen",
+    "theme": "Kartenthema",
+    "sounds": "Bedientöne",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "language": "Sprache"
+  },
+  "map": {
+    "title": "Karte von Leonida",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "attribution": "Quellen",
+    "close": "Schließen"
+  },
+  "mapSources": {
+    "author": "© 2026 fbritoferreira und Mitwirkende",
+    "changes": "Die Kartenkacheln sind unverändert. Kartendaten wurden teilweise ausgewählt oder angepasst und die Markerkoordinaten in das Raster dieser Karte umgerechnet.",
+    "imagery": "Spielbilder gehören Rockstar Games / Take-Two Interactive. Die Lizenz der Kartendaten gilt nicht für diese Bilder.",
+    "full": "Alle Quellen und Lizenzen"
+  },
+  "locationCard": {
+    "openScreenshot": "Spiel-Screenshot an der Quelle öffnen",
+    "screenshotPermission": "Nutzungsrechte",
+    "miniMap": "{name} auf der Karte",
+    "gallery": "Bildergalerie",
+    "noImages": "Noch keine Bilder",
+    "imageUnavailable": "Dieses Bild konnte nicht geladen werden",
+    "previous": "Vorheriges Bild",
+    "next": "Nächstes Bild",
+    "slide": "{current} / {total}"
+  },
+  "sidebar": {
+    "search": "Orte oder Kategorien suchen",
+    "showAll": "Alle anzeigen",
+    "hideAll": "Alle ausblenden",
+    "only": "Nur",
+    "other": "Sonstige",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "showGroup": "Alle in dieser Kategorie anzeigen",
+    "hideGroup": "Alle in dieser Kategorie ausblenden",
+    "expand": "Ausklappen",
+    "collapse": "Einklappen",
+    "groups": {
+      "important": "Wichtig",
+      "robberies": "Raubüberfälle",
+      "activities": "Aktivitäten",
+      "stunts": "Stunts",
+      "collectibles": "Sammlerstücke",
+      "cards": "Sammelkarten",
+      "vehicles": "Autos und Verkehr",
+      "weapons": "Waffen",
+      "style": "Stil",
+      "food": "Essen & Trinken",
+      "places": "Orte"
+    }
+  },
+  "errors": {
+    "locations": "Die Kartenstandorte konnten nicht geladen werden.",
+    "webgl": "Die Karte konnte nicht gestartet werden. Prüfen Sie, ob Ihr Browser WebGL 2 unterstützt."
+  }
+}

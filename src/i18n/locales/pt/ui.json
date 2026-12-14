@@ -1,0 +1,68 @@
+{
+  "document": {
+    "title": "GTA 6 — Mapa interativo de Leonida",
+    "description": "Mapa interativo de Leonida em GTA 6"
+  },
+  "settings": {
+    "title": "Configurações do mapa",
+    "theme": "Tema do mapa",
+    "sounds": "Sons da interface",
+    "light": "Claro",
+    "dark": "Escuro",
+    "language": "Idioma"
+  },
+  "map": {
+    "title": "Mapa de Leonida",
+    "zoomIn": "Aproximar",
+    "zoomOut": "Afastar",
+    "attribution": "Fontes",
+    "close": "Fechar"
+  },
+  "mapSources": {
+    "author": "© 2026 fbritoferreira e colaboradores",
+    "changes": "Os mosaicos do mapa não foram alterados. Parte dos dados foi selecionada ou adaptada, e as coordenadas dos marcadores foram convertidas para a grade deste mapa.",
+    "imagery": "As imagens do jogo pertencem à Rockstar Games / Take-Two Interactive e não são cobertas pela licença dos dados do mapa.",
+    "full": "Todas as fontes e licenças"
+  },
+  "locationCard": {
+    "openScreenshot": "Ver a captura do jogo na fonte",
+    "screenshotPermission": "Direitos de uso",
+    "miniMap": "{name} no mapa",
+    "gallery": "Galeria de imagens",
+    "noImages": "Ainda não há imagens",
+    "imageUnavailable": "Não foi possível carregar esta imagem",
+    "previous": "Imagem anterior",
+    "next": "Próxima imagem",
+    "slide": "{current} / {total}"
+  },
+  "sidebar": {
+    "search": "Pesquisar lugares ou categorias",
+    "showAll": "Mostrar tudo",
+    "hideAll": "Ocultar tudo",
+    "only": "Somente",
+    "other": "Outros",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "showGroup": "Mostrar tudo nesta categoria",
+    "hideGroup": "Ocultar tudo nesta categoria",
+    "expand": "Expandir",
+    "collapse": "Recolher",
+    "groups": {
+      "important": "Importante",
+      "robberies": "Assaltos",
+      "activities": "Atividades",
+      "stunts": "Acrobacias",
+      "collectibles": "Colecionáveis",
+      "cards": "Cartões colecionáveis",
+      "vehicles": "Carros e transporte",
+      "weapons": "Armas",
+      "style": "Estilo",
+      "food": "Comida e bebida",
+      "places": "Locais"
+    }
+  },
+  "errors": {
+    "locations": "Não foi possível carregar os locais do mapa.",
+    "webgl": "Não foi possível iniciar o mapa. Verifique se o seu navegador oferece suporte a WebGL 2."
+  }
+}

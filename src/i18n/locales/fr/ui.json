@@ -1,0 +1,72 @@
+{
+  "document": {
+    "title": "GTA 6 — Carte interactive de Leonida",
+    "description": "Carte interactive de Leonida dans GTA 6"
+  },
+  "settings": {
+    "title": "Paramètres de la carte",
+    "theme": "Thème de la carte",
+    "sounds": "Sons de l’interface",
+    "light": "Clair",
+    "dark": "Sombre",
+    "language": "Langue"
+  },
+  "map": {
+    "title": "Carte de Leonida",
+    "zoomIn": "Zoom avant",
+    "zoomOut": "Zoom arrière",
+    "attribution": "Sources",
+    "close": "Fermer"
+  },
+  "mapSources": {
+    "author": "© 2026 fbritoferreira et les contributeurs",
+    "changes": "Les tuiles n’ont pas été modifiées. Certaines données ont été sélectionnées ou adaptées, et les coordonnées des repères ont été converties dans la grille de cette carte.",
+    "imagery": "Les images du jeu appartiennent à Rockstar Games / Take-Two Interactive. Elles ne sont pas couvertes par la licence des données cartographiques.",
+    "full": "Toutes les sources et licences"
+  },
+  "locationCard": {
+    "openScreenshot": "Voir la capture du jeu à la source",
+    "screenshotPermission": "Droits d’utilisation",
+    "miniMap": "{name} sur la carte",
+    "gallery": "Galerie d’images",
+    "noImages": "Aucune image pour le moment",
+    "imageUnavailable": "Impossible de charger cette image",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "slide": "{current} / {total}",
+    "location": "Emplacement",
+    "coordinates": "Coordonnées de la carte : X {x} · Y {y}",
+    "description": "Description",
+    "noDescription": "Aucune description pour le moment."
+  },
+  "sidebar": {
+    "search": "Rechercher des lieux ou des catégories",
+    "showAll": "Tout afficher",
+    "hideAll": "Tout masquer",
+    "only": "Seul",
+    "other": "Autre",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "showGroup": "Tout afficher dans cette catégorie",
+    "hideGroup": "Tout masquer dans cette catégorie",
+    "expand": "Déplier",
+    "collapse": "Replier",
+    "groups": {
+      "important": "Important",
+      "robberies": "Hold-ups",
+      "activities": "Activités",
+      "stunts": "Cascades",
+      "collectibles": "Collection",
+      "cards": "Cartes à collectionner",
+      "vehicles": "Voitures et transports",
+      "weapons": "Armes",
+      "style": "Style",
+      "food": "Nourriture & boissons",
+      "places": "Lieux"
+    }
+  },
+  "errors": {
+    "locations": "Impossible de charger les lieux de la carte.",
+    "webgl": "Impossible de démarrer la carte. Vérifiez que votre navigateur prend en charge WebGL 2."
+  }
+}

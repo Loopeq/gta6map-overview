@@ -1,0 +1,66 @@
+@font-face {
+  font-family: Oswald;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../assets/fonts/oswald-600-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: Oswald;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../assets/fonts/oswald-600-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+:root {
+  --panel-heading-font: Oswald, system-ui, sans-serif;
+  --panel-bg: #f7f8fa;
+  --panel-text: #1b2430;
+  --panel-muted: #526170;
+  --panel-border: #d7dce4;
+  --panel-accent: #1c7541;
+}
+
+[data-map-theme="dark"],
+.panel-dark {
+  --panel-bg: #151d29;
+  --panel-text: #e7eef9;
+  --panel-muted: #a4b0bf;
+  --panel-border: #394557;
+  --panel-accent: #61bf83;
+  color-scheme: dark;
+}
+
+:root,
+[data-map-theme="dark"],
+.panel-dark {
+  --panel-subtle: color-mix(in srgb, var(--panel-bg), var(--panel-text) 5%);
+  --panel-hover: color-mix(in srgb, var(--panel-bg), var(--panel-text) 9%);
+  --panel-active: color-mix(in srgb, var(--panel-bg), var(--panel-text) 14%);
+}
+
+.panel-icon-button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  background: var(--panel-bg);
+  color: var(--panel-text);
+  cursor: pointer;
+}
+
+.panel-icon-button:hover { background: var(--panel-hover); }
+.panel-icon-button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  button :is(.app-icon, .blip-badge, svg) { transition: scale 145ms ease-out; }
+  button:not(:disabled):active :is(.app-icon, .blip-badge, svg) { scale: 1.12; }
+}
