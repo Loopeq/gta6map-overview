@@ -20,10 +20,9 @@ function initialTheme(): 'light' | 'dark' {
   const style = new URLSearchParams(location.search).get('style')
   if (style === 'day' || style === 'night') return style === 'night' ? 'dark' : 'light'
   try {
-    return localStorage.getItem(themeKey) === 'dark' ? 'dark' : 'light'
-  } catch {
-    return 'light'
-  }
+    if (localStorage.getItem(themeKey) === 'light') return 'light'
+  } catch {}
+  return 'dark'
 }
 
 const theme = ref(initialTheme())

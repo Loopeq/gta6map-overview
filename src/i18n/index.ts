@@ -35,8 +35,7 @@ function initialLocale(): MapLocale {
     if (isMapLocale(stored)) return stored
   } catch {}
 
-  const browser = navigator.language.toLowerCase().split('-')[0]
-  return isMapLocale(browser) ? browser : 'en'
+  return 'en'
 }
 
 export const i18n = createI18n({ legacy: false, locale: initialLocale(), fallbackLocale: 'en', messages })
