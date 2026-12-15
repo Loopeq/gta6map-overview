@@ -32,7 +32,8 @@ const images = computed(() => {
   return [...screenshots.value, ...local].filter((image) => !unavailable.value.has(image.url))
 })
 const activeImage = computed(() => images.value[slide.value])
-const activeSource = computed(() => screenshots.value.find((image) => image.url === activeImage.value?.url))
+const linkedScreenshots = computed(() => screenshots.value.filter((image) => image.credit !== 'Open GTA 6 Map'))
+const activeSource = computed(() => linkedScreenshots.value.find((image) => image.url === activeImage.value?.url))
 function markImageUnavailable(event: Event) {
   if (!(event.currentTarget instanceof HTMLImageElement)) return
   unavailable.value.add(event.currentTarget.src)
@@ -89,7 +90,7 @@ onBeforeUnmount(() => {
           <path d="m21 15-5-5L5 21" />
         </svg>
         <span>{{ t(unavailable.size ? 'locationCard.imageUnavailable' : 'locationCard.noImages') }}</span>
-        <a v-if="screenshots[0]" :href="screenshots[0].sourceUrl" target="_blank" rel="noopener noreferrer">{{ t('locationCard.openScreenshot') }}</a>
+        <a v-if="linkedScreenshots[0]" :href="linkedScreenshots[0].sourceUrl" target="_blank" rel="noopener noreferrer">{{ t('locationCard.openScreenshot') }}</a>
       </div>
       <template v-if="images.length > 1">
         <button type="button" class="panel-icon-button gallery-arrow previous" :aria-label="t('locationCard.previous')" @click="step(-1)">

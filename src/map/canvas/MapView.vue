@@ -66,7 +66,7 @@ async function installMapData(target: GLMap, { categories, locations, districts 
   if (signal.aborted) return
 
   overlays = installOverlays(target, {
-    districts, visibleLocations, visibleKeys: props.visibleKeys, selectedId: selectedId(), districtName, geographicName, signal,
+    districts, byId, visibleLocations, visibleKeys: props.visibleKeys, selectedId: selectedId(), districtName, geographicName, signal,
   })
   interactions = bindLocationInteractions(target, {
     byId, selectedId, signal,

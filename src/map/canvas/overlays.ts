@@ -10,13 +10,11 @@ import { addGeographicLayers, geographicFeatures, geographicLabelLayout, geograp
 import { toLngLat } from './projection'
 
 export const locationLayers = { source: 'locations', pins: 'pins', clusters: 'clusters', selection: 'pin-selection' }
+const selectionSource = 'selected-location'
 const hasVehicleCutout: ExpressionSpecification = ['==', ['get', 'vehicleCutout'], true]
-const selectedPinFilter = (id: string): ExpressionSpecification => ['==', ['get', 'id'], id]
 
-function pinIconSize(activeId = ''): ExpressionSpecification {
-  const sizeAt = (size: number): number | ExpressionSpecification =>
-    activeId ? ['case', selectedPinFilter(activeId), size * 1.16, size] : size
-  return ['interpolate', ['linear'], ['zoom'], minZoom, sizeAt(0.62), zoomOffset + 4, sizeAt(1)]
+function pinIconSize(scale = 1): ExpressionSpecification {
+  return ['interpolate', ['linear'], ['zoom'], minZoom, 0.62 * scale, zoomOffset + 4, scale]
 }
 
 function locationFeature({ id, kind, x, y }: Location, key: string): Feature<Point> {
@@ -58,6 +56,7 @@ function districtFeatures(districts: District[]): FeatureCollection<MultiPolygon
 
 interface OverlayOptions {
   districts: District[]
+  byId: ReadonlyMap<string, Location>
   visibleLocations: ReturnType<typeof prepareLocations>['visibleLocations']
   visibleKeys: Set<string>
   selectedId: string
@@ -67,12 +66,16 @@ interface OverlayOptions {
 }
 
 export function installOverlays(target: GLMap, options: OverlayOptions) {
-  const { districts, visibleLocations, visibleKeys, selectedId, districtName, geographicName, signal } = options
+  const { districts, byId, visibleLocations, visibleKeys, selectedId, districtName, geographicName, signal } = options
   const districtLabels = (): FeatureCollection<Point> => ({
     type: 'FeatureCollection', features: districts.map(({ key, x, y }) => ({
       type: 'Feature', properties: { name: districtName(key) }, geometry: { type: 'Point', coordinates: toLngLat(x, y) },
     })),
   })
+  const selectionData = (id: string): FeatureCollection<Point> => {
+    const location = byId.get(id)
+    return { type: 'FeatureCollection', features: location ? [locationFeature(location, subKey(location.kind, location.type))] : [] }
+  }
   const { source, clusters, pins, selection } = locationLayers
 
   installSprites(target, signal)
@@ -101,13 +104,20 @@ export function installOverlays(target: GLMap, options: OverlayOptions) {
       'icon-allow-overlap': true, 'icon-ignore-placement': true } })
   target.addLayer({ id: pins, type: 'symbol', source, filter: ['!', ['has', 'point_count']], layout: {
     'icon-image': ['get', 'icon'],
-    'icon-size': pinIconSize(selectedId),
+    'icon-size': pinIconSize(),
     'icon-anchor': 'center',
     'symbol-sort-key': ['case', hasVehicleCutout, 1, 0],
     'icon-allow-overlap': true, 'icon-ignore-placement': true,
   } })
+  target.addSource(selectionSource, { type: 'geojson', data: selectionData(selectedId) })
+  target.addLayer({ id: 'selected-pin-icon', type: 'symbol', source: selectionSource, layout: {
+    'icon-image': ['get', 'icon'],
+    'icon-size': pinIconSize(1.16),
+    'icon-anchor': 'center',
+    'icon-allow-overlap': true, 'icon-ignore-placement': true,
+  } })
   const hideSelectionRing = window.matchMedia('(max-width: 600px), (hover: none) and (pointer: coarse)')
-  target.addLayer({ id: selection, type: 'symbol', source, filter: selectedPinFilter(selectedId), layout: {
+  target.addLayer({ id: selection, type: 'symbol', source: selectionSource, layout: {
     visibility: hideSelectionRing.matches ? 'none' : 'visible',
     'icon-image': ['case', hasVehicleCutout, selectedVehicleImage, selectedPinImage],
     'icon-size': pinIconSize(),
@@ -127,8 +137,7 @@ export function installOverlays(target: GLMap, options: OverlayOptions) {
       target.getSource<GeoJSONSource>(source)?.setData(visibleLocations(keys))
     },
     setSelectedId(id: string) {
-      if (target.getLayer(pins)) target.setLayoutProperty(pins, 'icon-size', pinIconSize(id))
-      if (target.getLayer(selection)) target.setFilter(selection, selectedPinFilter(id))
+      target.getSource<GeoJSONSource>(selectionSource)?.setData(selectionData(id))
     },
   }
 }
