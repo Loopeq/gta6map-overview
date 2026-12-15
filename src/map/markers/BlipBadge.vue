@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
 import { blipUrl } from './blip-icons'
-import { loadVehiclePhoto } from './vehicle-photos'
+import { loadVehiclePhoto } from '../media/vehicle-photos'
 
 const props = withDefaults(defineProps<{
   itemKey: string

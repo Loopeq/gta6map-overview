@@ -1,0 +1,32 @@
+{
+	admin off
+	auto_https off
+	persist_config off
+}
+
+:8080 {
+	root * /srv/mapgta6
+	encode gzip
+	header X-Content-Type-Options nosniff
+
+	@assets {
+		path /assets/*
+		file
+	}
+	header @assets Cache-Control "public, max-age=31536000, immutable"
+
+	@tiles {
+		path /open-gta6/tiles/* /open-gta6/tiles-low/*
+		file
+	}
+	header @tiles Cache-Control "public, max-age=3600"
+
+	@mutable not path /assets/* /open-gta6/tiles/* /open-gta6/tiles-low/*
+	header @mutable Cache-Control "no-cache"
+
+	@modules path *.mjs
+	header @modules >Content-Type application/javascript
+
+	respond /healthz "ok" 200
+	file_server
+}

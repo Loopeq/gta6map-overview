@@ -1,4 +1,4 @@
-const blipFiles = import.meta.glob<string>('../assets/map-blips/*.webp', {
+const blipFiles = import.meta.glob<string>('../../assets/map-blips/*.webp', {
   eager: true, query: '?url', import: 'default',
 })
 
@@ -143,5 +143,5 @@ export function blipName(itemKey: string): string {
 
 export function blipUrl(itemKey: string): string {
   const name = blipName(itemKey)
-  return blipFiles[`../assets/map-blips/${name}.webp`] ?? blipFiles[`../assets/map-blips/${fallback}.webp`] ?? ''
+  return blipFiles[`../../assets/map-blips/${name}.webp`] ?? blipFiles[`../../assets/map-blips/${fallback}.webp`] ?? ''
 }

@@ -1,7 +1,7 @@
 import type { Map as GLMap } from 'maplibre-gl'
 import { blipUrl } from './blip-icons'
 import { clusterRingColors, markerColor } from './marker-palette'
-import { loadVehicleCutout } from './vehicle-cutouts'
+import { loadVehicleCutout } from '../media/vehicle-cutouts'
 
 const ink = '#18292c'
 const paper = '#fff3d4'

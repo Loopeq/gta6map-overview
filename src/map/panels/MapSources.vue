@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import AppIcon from '../ui/AppIcon.vue'
-import { baseUrl, mapLicenseUrl, mapSourceUrl } from './open-gta6'
-import { vehicleCutoutSource } from './vehicle-cutouts'
-import { vehiclePhotoSource } from './vehicle-photos'
+import AppIcon from '../../ui/AppIcon.vue'
+import { baseUrl, mapLicenseUrl, mapSourceUrl } from '../data/paths'
+import { vehicleCutoutSource } from '../media/vehicle-cutouts'
+import { vehiclePhotoSource } from '../media/vehicle-photos'
 
 const { t } = useI18n({ useScope: 'global' })
 const dialog = ref<HTMLDialogElement>()

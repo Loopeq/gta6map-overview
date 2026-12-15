@@ -1,16 +1,16 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
-import MapView from './map/MapView.vue'
-import MapSidebar from './map/MapSidebar.vue'
-import LocationDetails from './map/LocationDetails.vue'
-import MapSources from './map/MapSources.vue'
+import MapView from './map/canvas/MapView.vue'
+import MapSidebar from './map/panels/MapSidebar.vue'
+import LocationDetails from './map/panels/LocationDetails.vue'
+import MapSources from './map/panels/MapSources.vue'
 import ThemeToggle from './ui/ThemeToggle.vue'
 import LanguageSwitcher from './ui/LanguageSwitcher.vue'
 import SoundToggle from './ui/SoundToggle.vue'
 import AppIcon from './ui/AppIcon.vue'
-import type { Category, LocationSelection } from './map/open-gta6'
-import { subKey } from './map/categories'
+import type { Category, LocationSelection } from './map/data/types'
+import { subKey } from './map/data/categories'
 import { clickUiControl, hoverUiControl, unlockUiSound } from './ui/sounds'
 
 const { t } = useI18n({ useScope: 'global' })

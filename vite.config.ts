@@ -27,10 +27,7 @@ function splitMapCatalogues(): Plugin {
   }
 }
 
-const pagesBase = process.env.PAGES_BASE_PATH || '/'
-
 export default defineConfig({
-  base: pagesBase.endsWith('/') ? pagesBase : `${pagesBase}/`,
   plugins: [splitMapCatalogues(), vue()],
   server: {
     host: '0.0.0.0',

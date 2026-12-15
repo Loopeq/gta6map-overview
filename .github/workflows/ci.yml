@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Build and check container
+    runs-on: ubuntu-latest
+    env:
+      MAPGTA6_IMAGE: mapgta6:ci
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Build production image
+        run: docker build --file docker/Dockerfile --tag "$MAPGTA6_IMAGE" .
+
+      - name: Smoke-test Compose deployment
+        shell: bash
+        run: |
+          docker compose -f docker/docker-compose.yml up --detach --pull never --wait --wait-timeout 30
+          base=http://127.0.0.1:8080
+          curl --fail --silent --show-error --output /dev/null "$base/"
+          curl --fail --silent --show-error --output /dev/null "$base/data/open-gta6-map.json"
+          curl --fail --silent --show-error --output /dev/null "$base/data/location-screenshots.json"
+          curl --fail --silent --show-error --output /dev/null "$base/open-gta6/tiles-low/day/-2/-2,0,0.webp"
+          worker=$(docker compose -f docker/docker-compose.yml exec -T mapgta6 \
+            sh -c 'basename /srv/mapgta6/assets/maplibre-gl-worker-*.mjs')
+          mime=$(curl --fail --silent --show-error --output /dev/null --write-out '%{content_type}' "$base/assets/$worker")
+          test "$mime" = application/javascript
+
+      - name: Container logs
+        if: failure()
+        run: docker compose -f docker/docker-compose.yml logs
+
+      - name: Stop Compose deployment
+        if: always()
+        run: docker compose -f docker/docker-compose.yml down

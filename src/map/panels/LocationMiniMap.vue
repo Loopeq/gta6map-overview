@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { mapPreviewTiles, waterColor, type MapTheme } from './open-gta6'
-import BlipBadge from './BlipBadge.vue'
+import { mapPreviewTiles, waterColor } from '../canvas/tiles'
+import type { MapTheme } from '../data/types'
+import BlipBadge from '../markers/BlipBadge.vue'
 
 const props = defineProps<{ x: number; y: number; name: string; itemKey: string; vehicleModel?: string; color: string; theme: MapTheme }>()
 const emit = defineEmits<{ 'open-sources': [event: MouseEvent] }>()

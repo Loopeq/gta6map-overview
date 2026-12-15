@@ -1,5 +1,5 @@
 import { computed, shallowRef, watch, type Ref } from 'vue'
-import type { Location } from '../map/open-gta6'
+import type { Location } from '../map/data/types'
 
 interface LocationLabel { name: string; type: string }
 interface MapLabels {

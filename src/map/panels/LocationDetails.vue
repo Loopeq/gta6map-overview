@@ -1,14 +1,15 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { useLocationDescription, useMapTranslations } from '../i18n/map-content'
-import { subKey } from './categories'
-import { locationScreenshot } from './location-screenshots'
-import { markerColor } from './marker-palette'
-import { vehicleModel } from './vehicle-photos'
-import { baseUrl, type LocationSelection, type MapTheme } from './open-gta6'
-import AppIcon from '../ui/AppIcon.vue'
-import BlipBadge from './BlipBadge.vue'
+import { useLocationDescription, useMapTranslations } from '../../i18n/map-content'
+import { subKey } from '../data/categories'
+import { locationScreenshots } from '../media/location-screenshots'
+import { markerColor } from '../markers/marker-palette'
+import { vehicleModel } from '../media/vehicle-photos'
+import { baseUrl } from '../data/paths'
+import type { LocationSelection, MapTheme } from '../data/types'
+import AppIcon from '../../ui/AppIcon.vue'
+import BlipBadge from '../markers/BlipBadge.vue'
 import LocationMiniMap from './LocationMiniMap.vue'
 
 const props = defineProps<{ selection: LocationSelection; theme: MapTheme }>()
@@ -23,19 +24,19 @@ const itemKey = computed(() => subKey(marker.value.kind, marker.value.type))
 const color = computed(() => markerColor(marker.value.kind))
 const model = computed(() => vehicleModel(marker.value.id))
 
-const screenshot = ref<Awaited<ReturnType<typeof locationScreenshot>>>()
-const images = computed(() => {
-  const local = (marker.value.images ?? []).map((image) => ({ url: new URL(image, baseUrl).href }))
-  return screenshot.value ? [screenshot.value.image, ...local] : local
-})
+const screenshots = ref<Awaited<ReturnType<typeof locationScreenshots>>>([])
 const slide = ref(0)
 const unavailable = ref(new Set<string>())
-const activeImage = computed(() => {
-  const image = images.value[slide.value]
-  return image && !unavailable.value.has(image.url) ? image : undefined
+const images = computed(() => {
+  const local = (marker.value.images ?? []).map((image) => ({ url: new URL(image, baseUrl).href }))
+  return [...screenshots.value, ...local].filter((image) => !unavailable.value.has(image.url))
 })
+const activeImage = computed(() => images.value[slide.value])
+const activeSource = computed(() => screenshots.value.find((image) => image.url === activeImage.value?.url))
 function markImageUnavailable(event: Event) {
-  if (event.currentTarget instanceof HTMLImageElement) unavailable.value.add(event.currentTarget.src)
+  if (!(event.currentTarget instanceof HTMLImageElement)) return
+  unavailable.value.add(event.currentTarget.src)
+  if (slide.value >= images.value.length) slide.value = 0
 }
 const slideNumber = computed(() => t('locationCard.slide', { current: slide.value + 1, total: images.value.length }))
 
@@ -50,7 +51,10 @@ let previousFocus: HTMLElement | null = null
 onMounted(() => {
   if (document.activeElement instanceof HTMLElement) previousFocus = document.activeElement
   title.value?.focus({ preventScroll: true })
-  void locationScreenshot(marker.value.id).then((result) => { screenshot.value = result })
+  void locationScreenshots(marker.value.id).then((result) => {
+    screenshots.value = result
+    if (result.length) slide.value = 0
+  })
 })
 onBeforeUnmount(() => {
   if (panel.value?.contains(document.activeElement)) previousFocus?.focus({ preventScroll: true })
@@ -84,8 +88,8 @@ onBeforeUnmount(() => {
           <circle cx="8.5" cy="8.5" r="1.5" />
           <path d="m21 15-5-5L5 21" />
         </svg>
-        <span v-if="images.length || !screenshot">{{ t(images.length ? 'locationCard.imageUnavailable' : 'locationCard.noImages') }}</span>
-        <a v-if="screenshot" :href="screenshot.sourceUrl" target="_blank" rel="noopener noreferrer">{{ t('locationCard.openScreenshot') }}</a>
+        <span>{{ t(unavailable.size ? 'locationCard.imageUnavailable' : 'locationCard.noImages') }}</span>
+        <a v-if="screenshots[0]" :href="screenshots[0].sourceUrl" target="_blank" rel="noopener noreferrer">{{ t('locationCard.openScreenshot') }}</a>
       </div>
       <template v-if="images.length > 1">
         <button type="button" class="panel-icon-button gallery-arrow previous" :aria-label="t('locationCard.previous')" @click="step(-1)">
@@ -97,6 +101,7 @@ onBeforeUnmount(() => {
         <span class="slide-index" role="status">{{ slideNumber }}</span>
       </template>
     </div>
+    <a v-if="activeSource" class="photo-source" :href="activeSource.sourceUrl" :aria-label="`${t('locationCard.openScreenshot')}: ${activeSource.credit}`" target="_blank" rel="noopener noreferrer">{{ activeSource.credit }}</a>
 
     <p v-if="description" class="description">{{ description }}</p>
     <ul v-if="selection.members.length" class="members">
@@ -159,7 +164,8 @@ h2:focus { outline: none; }
   background: var(--panel-subtle);
 }
 .gallery img { position: absolute; width: 100%; height: 100%; object-fit: contain; }
-.gallery a { color: inherit; text-underline-offset: 3px; }
+.gallery a, .photo-source { color: inherit; text-underline-offset: 3px; }
+.photo-source { align-self: flex-start; margin-block-start: -8px; font-size: 12px; }
 .placeholder { display: grid; place-content: center; justify-items: center; gap: 6px; padding: 12px; text-align: center; }
 .placeholder, .marker-type { color: var(--panel-muted); }
 .gallery-arrow { position: absolute; top: 50%; transform: translateY(-50%); }

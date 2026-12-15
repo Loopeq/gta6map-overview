@@ -1,12 +1,12 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import type { Category } from './open-gta6'
-import { categoryDetails, categoryGroups, promotedSubtypeKeys, subtypeTypeKey } from './categories'
-import { markerColor } from './marker-palette'
-import { useMapTranslations } from '../i18n/map-content'
-import BlipBadge from './BlipBadge.vue'
-import AppIcon from '../ui/AppIcon.vue'
+import type { Category } from '../data/types'
+import { categoryDetails, categoryGroups, promotedSubtypeKeys, subtypeTypeKey } from '../data/categories'
+import { markerColor } from '../markers/marker-palette'
+import { useMapTranslations } from '../../i18n/map-content'
+import BlipBadge from '../markers/BlipBadge.vue'
+import AppIcon from '../../ui/AppIcon.vue'
 
 const props = defineProps<{
   categories: Record<string, Category>

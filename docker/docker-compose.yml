@@ -1,0 +1,15 @@
+name: mapgta6
+
+services:
+  mapgta6:
+    image: ${MAPGTA6_IMAGE:-ghcr.io/nebulaappscorp/gta_map.site:latest}
+    ports:
+      - "${MAPGTA6_HOST:-127.0.0.1}:${MAPGTA6_PORT:-8080}:8080"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

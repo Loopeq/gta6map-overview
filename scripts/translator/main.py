@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Fill missing map and UI translations with a local Ollama model."""
 
 import argparse
 import json
@@ -116,7 +115,7 @@ def translate_batch(host, model, language, jobs):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Fill missing map and UI translations with a local Ollama model.")
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--lang", action="append", choices=LANGUAGES, help="repeat to select multiple languages (default: all)")
     parser.add_argument("--scope", choices=("ui", "map", "all"), default="all")

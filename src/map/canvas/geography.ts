@@ -1,6 +1,7 @@
 import type { FeatureCollection, Point } from 'geojson'
 import type { Map as GLMap, SymbolLayerSpecification } from 'maplibre-gl'
-import { minZoom, toLngLat, zoomOffset } from './open-gta6'
+import { minZoom, zoomOffset } from './camera'
+import { toLngLat } from './projection'
 
 type GeographyKind = 'county' | 'land' | 'water'
 type Scale = 'overview' | 'region' | 'area' | 'local' | 'street' | 'point'
